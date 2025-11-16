@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Document xmlns:p="property" Id="BH5cr6azPGONp30zsQnZuw" LanguageVersion="2022.5.0-0633-g5ed1cd7651" Version="0.128">
-  <NugetDependency Id="GzbYazjJ5WNMiNJES4peBP" Location="VL.CoreLib" Version="2022.5.0-0573-g50e6e701c2" />
+<Document xmlns:p="property" xmlns:r="reflection" Id="BH5cr6azPGONp30zsQnZuw" LanguageVersion="2025.7.1-0101-ge364e43d33" Version="0.128">
+  <NugetDependency Id="GzbYazjJ5WNMiNJES4peBP" Location="VL.CoreLib" Version="2025.7.1-0101-ge364e43d33" />
   <Patch Id="GwoJFsZ1pWmMtcj5qIbVPp">
     <Canvas Id="EYBdsYtxsX8MqjOqPOi7Uy" DefaultCategory="Mapping" CanvasType="FullCategory">
       <!--
@@ -98,6 +98,7 @@
                     <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                     <Choice Kind="ProcessAppFlag" Name="ProjectionGridCell" />
                   </p:NodeReference>
+                  <Pin Id="PTYK7y0XYkpOlmyuYKVuTn" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="Jir4n9utC4aQQQ1Lbq6a8o" Name="Left SoftEdge" Kind="InputPin" />
                   <Pin Id="QjvyJsMFgB0OmCXDly39pF" Name="Right SoftEdge" Kind="InputPin" />
                   <Pin Id="D8utHuDWofrP8bPrWzKPNZ" Name="Top SoftEdge" Kind="InputPin" />
@@ -118,6 +119,7 @@
                 <CategoryReference Kind="RecordType" Name="Int2" NeedsToBeDirectParent="true" />
               </p:NodeReference>
               <Pin Id="MYL0QCzFhxgL2AMAr2vZVu" Name="Input" Kind="StateInputPin" />
+              <Pin Id="EBfRtwKmYLQL30KyYgushi" Name="Output" Kind="OutputPin" IsHidden="true" />
               <Pin Id="JSYwSDnnlFtNeytdGA2pdy" Name="X" Kind="OutputPin" />
             </Node>
             <Node Bounds="320,674,31,26" Id="KWPg4fz26TlOiUDD5RcIQC">
@@ -127,6 +129,7 @@
                 <CategoryReference Kind="RecordType" Name="Int2" NeedsToBeDirectParent="true" />
               </p:NodeReference>
               <Pin Id="EljvYhe0eVUQUovkfzaeDG" Name="Input" Kind="StateInputPin" />
+              <Pin Id="MbDhHFfVpj7OITYacWASe8" Name="Output" Kind="OutputPin" IsHidden="true" />
               <Pin Id="AzATerjxHgoMsC82ewYw8n" Name="Y" Kind="OutputPin" />
             </Node>
             <ControlPoint Id="GUHKkfc4MUgM3Er4itl0iw" Bounds="290,644" />
@@ -138,6 +141,7 @@
                 <CategoryReference Kind="RecordType" Name="Int2" NeedsToBeDirectParent="true" />
               </p:NodeReference>
               <Pin Id="GD17BLofvTHNxhWHDnx8P4" Name="Input" Kind="StateInputPin" />
+              <Pin Id="HHnneehlKD2LInHwyMMMDE" Name="Output" Kind="OutputPin" IsHidden="true" />
               <Pin Id="Pr8kdFutb0uMMU7VUn6QxY" Name="X" Kind="OutputPin" />
             </Node>
             <Node Bounds="444,577,31,26" Id="NwadxlELJM2MQIEfgFJedF">
@@ -147,6 +151,7 @@
                 <CategoryReference Kind="RecordType" Name="Int2" NeedsToBeDirectParent="true" />
               </p:NodeReference>
               <Pin Id="JeXFtfUrosyLVYImkbYh8a" Name="Input" Kind="StateInputPin" />
+              <Pin Id="NYRvUrH76frK9lEWUOgm9l" Name="Output" Kind="OutputPin" IsHidden="true" />
               <Pin Id="RTL7Y2xdkcGLn6jYl6hFY2" Name="Y" Kind="OutputPin" />
             </Node>
             <Node Bounds="276,731,25,19" Id="G6ckF6ZUQ2EQXC7EAEGhrQ">
@@ -297,6 +302,7 @@
                 <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                 <Choice Kind="ProcessAppFlag" Name="ScreenGrid" />
               </p:NodeReference>
+              <Pin Id="C3KSLv0dknPOu1P2MHGOOL" Name="Node Context" Kind="InputPin" IsHidden="true" />
               <Pin Id="CZG5kgoKC8IPR1BluXz8sP" Name="Screen Count" Kind="InputPin" />
               <Pin Id="UEqUm3ZHTxlLqde3z1FXTt" Name="SoftEdge Parameters" Kind="InputPin" />
               <Pin Id="JhBZgl3BMcEOYf5oqfdxHc" Name="Croppings" Kind="OutputPin" />
@@ -308,6 +314,7 @@
                 <CategoryReference Kind="RecordType" Name="ShadingParameters (Grid)" NeedsToBeDirectParent="true" />
               </p:NodeReference>
               <Pin Id="P3Bm1I7Sz6NPPAJtBGPzCa" Name="Input" Kind="StateInputPin" />
+              <Pin Id="AtYUWJbuPq5QPspk3YCCKe" Name="Output" Kind="OutputPin" IsHidden="true" />
               <Pin Id="MX09UhcvBS5PUYLNaV9M9U" Name="Shading" Kind="OutputPin" />
               <Pin Id="KvqWac7NvVyMO9hRqVmwp9" Name="Content Cropping" Kind="OutputPin" />
             </Node>
@@ -579,6 +586,7 @@
                       <CategoryReference Kind="RecordType" Name="Int2" NeedsToBeDirectParent="true" />
                     </p:NodeReference>
                     <Pin Id="SB8Vi5xnnk8PVGygzRvC5l" Name="Input" Kind="StateInputPin" />
+                    <Pin Id="VVHv445zN4JOnOyxXG0m1y" Name="Output" Kind="OutputPin" IsHidden="true" />
                     <Pin Id="CSLYRJUN5ixOXXlCPGFDGG" Name="X" Kind="OutputPin" />
                   </Node>
                   <Node Bounds="531,297,31,26" Id="CJUydDFqCBgPSrUp81kByI">
@@ -588,6 +596,7 @@
                       <CategoryReference Kind="RecordType" Name="Int2" NeedsToBeDirectParent="true" />
                     </p:NodeReference>
                     <Pin Id="PPeF8M8NW0ENY4oTPWeMyb" Name="Input" Kind="StateInputPin" />
+                    <Pin Id="DnN4MdvZlqGP7mzFiolVGo" Name="Output" Kind="OutputPin" IsHidden="true" />
                     <Pin Id="Er8G17EXquTM8E0lYyiIOZ" Name="Y" Kind="OutputPin" />
                   </Node>
                   <Node Bounds="483,354,25,19" Id="SPcA562ArRdPz9C6wFK8dB">
@@ -666,6 +675,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="RenderView" />
                 </p:NodeReference>
+                <Pin Id="IP2c227F4p4Ov85ohLONW0" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="NxfvcRRqGU5M0dQldPw9Tt" Name="View" Kind="InputPin" />
                 <Pin Id="PgXCv8q983SLuM4cffuov2" Name="Projection" Kind="InputPin" />
                 <Pin Id="Hib922hQyPRPYgXw44DQv6" Name="Near Plane" Kind="InputPin" />
@@ -845,6 +855,7 @@
                   <CategoryReference Kind="RecordType" Name="SoftEdgeParams" NeedsToBeDirectParent="true" />
                 </p:NodeReference>
                 <Pin Id="BjiJHXX4goGLdcZDJo5FZk" Name="Input" Kind="StateInputPin" />
+                <Pin Id="OTks4j52qprMzqJDWOn0hA" Name="Output" Kind="OutputPin" IsHidden="true" />
                 <Pin Id="DBG94NovVtnNY3YF2zGYQ8" Name="Overlap" Kind="OutputPin" />
                 <Pin Id="NZUNRugEIypL1zh9mrLSYZ" Name="Soft Overlap" Kind="OutputPin" />
                 <Pin Id="USmB7bNb9GNOHd1a6rg7X0" Name="Gamma" Kind="OutputPin" />
@@ -950,6 +961,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="MeshRenderer" />
                 </p:NodeReference>
+                <Pin Id="HrhQ5KoDrVePUXggpIeBet" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="SidwCvwm51kP8VIWfgr2rD" Name="Effect Instance" Kind="InputPin" />
                 <Pin Id="OLn86oCrsmiO09GoNsaQHq" Name="Blend State" Kind="InputPin" />
                 <Pin Id="NQq1mG25iMBO233Ukqle4Q" Name="Rasterizer State" Kind="InputPin" />
@@ -1243,6 +1255,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="TextureCroppingRenderer" />
                 </p:NodeReference>
+                <Pin Id="Eu3orqO68TnL70x22xDtn7" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="InXQKVML9AHLqyIvm2VLRX" Name="Debug Enabled" Kind="InputPin" />
                 <Pin Id="R3CHjXVUVUKPhVFUrB6YB7" Name="Color" Kind="InputPin" />
                 <Pin Id="T5IPaqv05BVMoJBbVd9ymQ" Name="Name" Kind="InputPin" />
@@ -1318,6 +1331,7 @@
                       <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                       <Choice Kind="ProcessAppFlag" Name="Polygon" />
                     </p:NodeReference>
+                    <Pin Id="MqgXVujOWuNNI4piFXaxBy" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="SPuRqZo821bN1rT6TL83DJ" Name="Points" Kind="InputPin" />
                     <Pin Id="L0on1SjcyTcQTvEysinvsA" Name="Closed" Kind="InputPin" DefaultValue="True" />
                     <Pin Id="IxopWhGE9VgO9PrHtcjAmF" Name="Paint" Kind="InputPin" />
@@ -1330,6 +1344,7 @@
                       <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                       <Choice Kind="ProcessAppFlag" Name="Stroke" />
                     </p:NodeReference>
+                    <Pin Id="GUewljlRBKvL7YaLFvcbXd" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="VXtOTECtFJQMRetbNbwvv4" Name="Input" Kind="InputPin" />
                     <Pin Id="NrukVGgebRoPudvI4yx8G6" Name="Color" Kind="InputPin" DefaultValue="0.06999993, 0.1071995, 1, 1" />
                     <Pin Id="NVOTV5PfzYPPQe7aCrcQLK" Name="Stroke Width" Kind="InputPin" DefaultValue="0.0021" />
@@ -1343,6 +1358,7 @@
                       <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                       <Choice Kind="ProcessAppFlag" Name="SkiaRenderer" />
                     </p:NodeReference>
+                    <Pin Id="A8AYbMkSjoXMzv16VwiGSH" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="UFPSEeAuQRYLMHenSWE0Zu" Name="Input" Kind="InputPin" />
                     <Pin Id="EHfNf7oHgv6MK0MWi5m9S1" Name="Space" Kind="InputPin" />
                     <Pin Id="M8mbY90jmXaPh47dHuhlfe" Name="Output" Kind="OutputPin" />
@@ -1352,11 +1368,13 @@
                       <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                       <Choice Kind="ProcessAppFlag" Name="WithinSpace" />
                     </p:NodeReference>
+                    <Pin Id="TwlYE94SqFhPw20yC8P1Tq" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="JUfIuSOrrHePVm3Uu1PLlt" Name="Input" Kind="InputPin" />
                     <Pin Id="NY41HNwVF6yOpt0lxaBcq9" Name="Sizing" Kind="InputPin" />
                     <Pin Id="SwMXyBD6tqrLDmZTq8JsfL" Name="Width" Kind="InputPin" DefaultValue="1" />
                     <Pin Id="Lw34FYAWPSjOnuhVZ30Fkx" Name="Height" Kind="InputPin" DefaultValue="1" />
                     <Pin Id="F3etnHIUV4pLkdoDGwEgdT" Name="Origin" Kind="InputPin" DefaultValue="TopLeft" />
+                    <Pin Id="UvsLoXHqC73LjCdjHeiGWM" Name="State Output" Kind="OutputPin" IsHidden="true" />
                     <Pin Id="V0jXkxCH3EwOkCz5bdg0vP" Name="Output" Kind="OutputPin" />
                   </Node>
                   <Node Bounds="620,1124,46,19" Id="H5RjyesmDJ2OJYcO1sHEBy">
@@ -1405,6 +1423,7 @@
                     <p:OuterCategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                   </CategoryReference>
                 </p:NodeReference>
+                <Pin Id="Cr97AM3cResOcSUqUdj90o" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="Kd5PlHRcK56PzXjfgw7761" Name="Input" Kind="InputPin" />
                 <Pin Id="EETcpXO8ci6QGSczshW4wW" Name="Input 2" Kind="InputPin" />
                 <Pin Id="Jb7q1QJwqy5OJDB5CTpi7F" Name="Output" Kind="OutputPin" />
@@ -1535,6 +1554,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="MeshRenderer" />
                 </p:NodeReference>
+                <Pin Id="QOi7Lbyw95NQHwkJo3LXP3" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="MFfVL1YlmLLPZHDzDiFa5U" Name="Effect Instance" Kind="InputPin" />
                 <Pin Id="T6JX7G88lR8LXbeLunLjuP" Name="Blend State" Kind="InputPin" />
                 <Pin Id="Hzx26GvpE02OxNAIhePpWK" Name="Rasterizer State" Kind="InputPin" />
@@ -1553,6 +1573,7 @@
                   <Choice Kind="OperationCallFlag" Name="Split" />
                 </p:NodeReference>
                 <Pin Id="TLVzmzKWnyFOf9gnkzRN2N" Name="Input" Kind="StateInputPin" />
+                <Pin Id="O7jk8lq9fLHMzJ48BePin0" Name="Output" Kind="OutputPin" IsHidden="true" />
                 <Pin Id="BfWNcZqByCEQVsS27qgcvY" Name="Name" Kind="OutputPin" />
                 <Pin Id="Oz7tRDDD11pNs6VoAQ3ajL" Name="Camera" Kind="OutputPin" />
                 <Pin Id="L9AmCf8h4QpMDIpIRhF6kz" Name="Compensate Light Falloff" Kind="OutputPin" />
@@ -1930,6 +1951,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="MeshRenderer" />
                 </p:NodeReference>
+                <Pin Id="SpODH34daH0NqIr06ZcZrx" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="S9lpshK2lafMapmoxgG6e7" Name="Effect Instance" Kind="InputPin" />
                 <Pin Id="PmSR9JGbLMMOpMMazAU7MQ" Name="Blend State" Kind="InputPin" />
                 <Pin Id="Ik86uJTf1oqM6WTXZofIF6" Name="Rasterizer State" Kind="InputPin" />
@@ -2073,6 +2095,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="TextureCroppingRenderer" />
                 </p:NodeReference>
+                <Pin Id="EljNeilvrQfLAi7qCvCxwV" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="TvogR7WeqJnPD7OGhIk5d6" Name="Debug Enabled" Kind="InputPin" />
                 <Pin Id="Kg4im9lH3KELEokQTfRdZo" Name="Color" Kind="InputPin" />
                 <Pin Id="PGlXUSouKDVLnV6eQd7ewR" Name="Name" Kind="InputPin" />
@@ -2285,6 +2308,7 @@
                       <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                       <Choice Kind="ProcessAppFlag" Name="Polygon" />
                     </p:NodeReference>
+                    <Pin Id="NC1Dfd5gG1mLzaLoPUgS0d" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="RtazLoGtkfBPBAbd9edhVE" Name="Points" Kind="InputPin" />
                     <Pin Id="Bh6g2rbjcIpMQqIHfeWUwk" Name="Closed" Kind="InputPin" DefaultValue="True" />
                     <Pin Id="PGi5fkVa8x7OJ08tZxzDoD" Name="Paint" Kind="InputPin" />
@@ -2297,6 +2321,7 @@
                       <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                       <Choice Kind="ProcessAppFlag" Name="Stroke" />
                     </p:NodeReference>
+                    <Pin Id="M8Ddc9DwPOXNtMnmwiexNq" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="D80FD4hwQVjLq3DdZJXuRW" Name="Input" Kind="InputPin" />
                     <Pin Id="R41cpMHHkDLNiLYYWBbFUq" Name="Color" Kind="InputPin" DefaultValue="0.06999993, 0.1071995, 1, 1" />
                     <Pin Id="JRgBklhkg1oPzxI4JMbe4g" Name="Stroke Width" Kind="InputPin" DefaultValue="0.006" />
@@ -2310,6 +2335,7 @@
                       <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                       <Choice Kind="ProcessAppFlag" Name="SkiaRenderer" />
                     </p:NodeReference>
+                    <Pin Id="RMKiDQHy6XuM85VcvR33lg" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="EiVX2ku20HOMfApvd7Pnrl" Name="Input" Kind="InputPin" />
                     <Pin Id="P8rP3T5tPELNczBkDNcqnp" Name="Space" Kind="InputPin" />
                     <Pin Id="FjuuZ86Db4HMN4fJbNa6Eu" Name="Output" Kind="OutputPin" />
@@ -2319,11 +2345,13 @@
                       <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                       <Choice Kind="ProcessAppFlag" Name="WithinSpace" />
                     </p:NodeReference>
+                    <Pin Id="ToEBLy1XzDuPWj79JnPDbD" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="AR2R52KoNoKQBD8xwX3Sl2" Name="Input" Kind="InputPin" />
                     <Pin Id="LxLxjW4GWt7PqkYHP0XYBW" Name="Sizing" Kind="InputPin" />
                     <Pin Id="FbTtr9O7XBGP7rXu6m1QCY" Name="Width" Kind="InputPin" DefaultValue="1" />
                     <Pin Id="Luhu7mJ9VNpQZOe3bO4iMh" Name="Height" Kind="InputPin" DefaultValue="1" />
                     <Pin Id="L8EvdqbBJ94MSrBawOKPyw" Name="Origin" Kind="InputPin" DefaultValue="TopLeft" />
+                    <Pin Id="FM8wNARSZErNoTPCoIDP41" Name="State Output" Kind="OutputPin" IsHidden="true" />
                     <Pin Id="EEgVyqiqPjGLMiFpYSWAM6" Name="Output" Kind="OutputPin" />
                   </Node>
                   <Node Bounds="587,457,46,19" Id="PobmEVRWSVjMumG9OaHw3g">
@@ -2354,6 +2382,7 @@
                       <Choice Kind="ProcessAppFlag" Name="Group" />
                       <CategoryReference Kind="Category" Name="Skia" NeedsToBeDirectParent="true" />
                     </p:NodeReference>
+                    <Pin Id="N0l0NYaltDgLb5BMTKJeBT" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="J92nTnnK9DVLMDxl4AS9aC" Name="Input" Kind="InputPin" />
                     <Pin Id="JoZA49D3o01OY34wXmgf5t" Name="Input 2" Kind="InputPin" />
                     <Pin Id="IvPEzZrv3nhNfBvpTzpTqv" Name="Input 3" Kind="InputPin" />
@@ -2366,6 +2395,7 @@
                       <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                       <Choice Kind="ProcessAppFlag" Name="Text" />
                     </p:NodeReference>
+                    <Pin Id="L1qNu5XPBnBL4oEUbGtz81" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="RH8M0ymc9poNhs6WsqmN3A" Name="Position" Kind="InputPin" />
                     <Pin Id="PeEYWYzifI4P8ypHcqZyJ1" Name="Size" Kind="InputPin" />
                     <Pin Id="I659NjMwpEJOKzxc50mmZi" Name="Anchor" Kind="InputPin" />
@@ -2409,6 +2439,7 @@
                       <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                       <Choice Kind="ProcessAppFlag" Name="SetColor" />
                     </p:NodeReference>
+                    <Pin Id="KhS6uqyoLQVPGnw7I4QnD4" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="Odrj4kC7bvuMMERmv7mPCJ" Name="Input" Kind="InputPin" />
                     <Pin Id="JgNS1pyMFy2MDDPtmho6HL" Name="Value" Kind="InputPin" />
                     <Pin Id="P1k7hZY9Ns4OLaLeuV6nGC" Name="Output" Kind="OutputPin" />
@@ -2420,6 +2451,7 @@
                       <Choice Kind="ProcessAppFlag" Name="SetTypeface" />
                       <PinReference Kind="InputPin" Name="Family Name" />
                     </p:NodeReference>
+                    <Pin Id="QsnPaIBBJZVP0uuaywDk5R" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="N5oSwUpwjZaPBf4QoYSB0z" Name="Input" Kind="InputPin" />
                     <Pin Id="Gn5mOJcVFoKOgJIBgr1JKF" Name="Family Name" Kind="InputPin" DefaultValue="Source Code Pro" />
                     <Pin Id="LXmQkaMWXdQOPyQmQ9mmK4" Name="Style" Kind="InputPin" DefaultValue="Normal" />
@@ -2558,6 +2590,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="MeshRenderer" />
                 </p:NodeReference>
+                <Pin Id="TAiXdSlxXTGNR1O5vGi1Ky" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="JUfJa35sQC0MKRm8hZibmL" Name="Effect Instance" Kind="InputPin" />
                 <Pin Id="O0gm9PFqaSgNOjOZDkTehz" Name="Blend State" Kind="InputPin" />
                 <Pin Id="UpokRa7TPg7LXJTNF7o9tk" Name="Rasterizer State" Kind="InputPin" />
@@ -2671,6 +2704,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="TextureCroppingRenderer" />
                 </p:NodeReference>
+                <Pin Id="Ly0MUWjYr9sQO1tHZ5PFBR" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="Uspy4TqLnb0LhPtnwoh8Iw" Name="Debug Enabled" Kind="InputPin" />
                 <Pin Id="Id0Ze7XCpTENvxLOBiJEhL" Name="Color" Kind="InputPin" />
                 <Pin Id="Gi7bk7ml7thQEr1dVVGwZP" Name="Name" Kind="InputPin" />
@@ -2746,6 +2780,7 @@
                       <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                       <Choice Kind="ProcessAppFlag" Name="Polygon" />
                     </p:NodeReference>
+                    <Pin Id="CiM8UuIex4rO7vtbzj9CsT" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="Hc8psRbT6tIOzxnddhUCV7" Name="Points" Kind="InputPin" />
                     <Pin Id="C2m4XU5eGFdPXmSWZLi6XK" Name="Closed" Kind="InputPin" DefaultValue="True" />
                     <Pin Id="KtA2yA9HuWeQEQYLb7Ec86" Name="Paint" Kind="InputPin" />
@@ -2758,6 +2793,7 @@
                       <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                       <Choice Kind="ProcessAppFlag" Name="Stroke" />
                     </p:NodeReference>
+                    <Pin Id="GDOv6hptZw6O5ZX2vhgp5z" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="DJCcom6np1iP7rvpZlUDes" Name="Input" Kind="InputPin" />
                     <Pin Id="Ou2s6gefn60O7Fy9Dd66VM" Name="Color" Kind="InputPin" DefaultValue="0.06999993, 0.1071995, 1, 1" />
                     <Pin Id="EEf0SHYllDEOeuKQCDt5kt" Name="Stroke Width" Kind="InputPin" DefaultValue="0" />
@@ -2771,6 +2807,7 @@
                       <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                       <Choice Kind="ProcessAppFlag" Name="SkiaRenderer" />
                     </p:NodeReference>
+                    <Pin Id="MxpM52ke9SlMR0PoIwdRqf" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="Db7LnRJlKjZNFQPvu0kJJ6" Name="Input" Kind="InputPin" />
                     <Pin Id="Hi1NUtqq2qOPGC0ebrSAMz" Name="Space" Kind="InputPin" />
                     <Pin Id="A9z3PHIckkEQG8cxsxbvf8" Name="Output" Kind="OutputPin" />
@@ -2780,11 +2817,13 @@
                       <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                       <Choice Kind="ProcessAppFlag" Name="WithinSpace" />
                     </p:NodeReference>
+                    <Pin Id="IJzQDuN2YTuN3YAjoAgV3P" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="NPsBLEgOvd6PpnWrhHHSKB" Name="Input" Kind="InputPin" />
                     <Pin Id="LP55Z82rcGbOA7h5QHyD1F" Name="Sizing" Kind="InputPin" />
                     <Pin Id="Kd2fP88VjHwLmDEI0It7Qx" Name="Width" Kind="InputPin" DefaultValue="1" />
                     <Pin Id="QFWkQ32Pq0AOHi641NXv6F" Name="Height" Kind="InputPin" DefaultValue="1" />
                     <Pin Id="BwxdDtuPLtwLZ3CP29YqY7" Name="Origin" Kind="InputPin" DefaultValue="TopLeft" />
+                    <Pin Id="GKxhJm46TFSLX1rpWVNF4K" Name="State Output" Kind="OutputPin" IsHidden="true" />
                     <Pin Id="K15diKUBaxIPePl5t6gsre" Name="Output" Kind="OutputPin" />
                   </Node>
                   <Node Bounds="620,1124,46,19" Id="NK15A3ElywoO2Q1vsJQsd8">
@@ -2833,6 +2872,7 @@
                     <p:OuterCategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                   </CategoryReference>
                 </p:NodeReference>
+                <Pin Id="SQMQT6XJAnuNzl0c7L2yKw" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="TGglAjjkJg4MJlqmw9IR36" Name="Input" Kind="InputPin" />
                 <Pin Id="KR7pj6VCzd4PKyoXMlwZrv" Name="Input 2" Kind="InputPin" />
                 <Pin Id="OLKuPmbOhnPOe6WeSGIeIN" Name="Output" Kind="OutputPin" />
@@ -2945,6 +2985,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="MeshRenderer" />
                 </p:NodeReference>
+                <Pin Id="UEVJqRXvu4iNBhecoaG2yP" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="Rn5HsRMMEB6PjHZD035RFM" Name="Effect Instance" Kind="InputPin" />
                 <Pin Id="AUz29WZKVmBLFnnJMGUO0E" Name="Blend State" Kind="InputPin" />
                 <Pin Id="Prb3vZyCI9qM4zdmI1XfKn" Name="Rasterizer State" Kind="InputPin" />
@@ -3025,6 +3066,7 @@
                   <Choice Kind="OperationCallFlag" Name="Split" />
                 </p:NodeReference>
                 <Pin Id="ANdNYALCHAHOMCYapJHmFa" Name="Input" Kind="StateInputPin" />
+                <Pin Id="GuVPqPJrxyUNFqbHDr6rnV" Name="Output" Kind="OutputPin" IsHidden="true" />
                 <Pin Id="PNvl6CWNa6WN6pCyZkwa7R" Name="Name" Kind="OutputPin" />
                 <Pin Id="CZicfAelam3M7YOYSulrHI" Name="Camera" Kind="OutputPin" />
                 <Pin Id="MVBFiqNG9UbNMHlcvJnZyr" Name="Compensate Light Falloff" Kind="OutputPin" />
@@ -3371,6 +3413,7 @@
                 <CategoryReference Kind="RecordType" Name="Int2" NeedsToBeDirectParent="true" />
               </p:NodeReference>
               <Pin Id="Obwusa0w6w8Lb3YukU3LL7" Name="Input" Kind="StateInputPin" />
+              <Pin Id="Fa05zz4QW59PfvsPh8NbHI" Name="Output" Kind="OutputPin" IsHidden="true" />
               <Pin Id="IbM7Kqy5vamPrOaCsbIMPE" Name="X" Kind="OutputPin" />
             </Node>
             <Node Bounds="56,745,31,26" Id="OgfbOLBPd4LMnx69IzEuUa">
@@ -3380,6 +3423,7 @@
                 <CategoryReference Kind="RecordType" Name="Int2" NeedsToBeDirectParent="true" />
               </p:NodeReference>
               <Pin Id="Py2urnP6ARoP4HDty5GTPK" Name="Input" Kind="StateInputPin" />
+              <Pin Id="KGSJgKM4AAFMc6xuU4ZQsW" Name="Output" Kind="OutputPin" IsHidden="true" />
               <Pin Id="D250gywrqJJMKM1uIgL0Xc" Name="Y" Kind="OutputPin" />
             </Node>
             <ControlPoint Id="AOxA6HtzvwSOVTVvMKdhGv" Bounds="26,715" />
@@ -3780,6 +3824,7 @@
                 <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                 <Choice Kind="ProcessAppFlag" Name="LinearSpread (Range)" />
               </p:NodeReference>
+              <Pin Id="HWqDRC88oZzL6sNLWahDAD" Name="Node Context" Kind="InputPin" IsHidden="true" />
               <Pin Id="Q859NYBDlYwQVVMTdnx9RX" Name="Range" Kind="InputPin" />
               <Pin Id="GFNhxoe8MJuNqSVvtvwhro" Name="Alignment" Kind="InputPin" DefaultValue="Block">
                 <p:TypeAnnotation LastCategoryFullName="Collections.Spread" LastDependency="VL.CoreLib.vl">
@@ -3798,6 +3843,7 @@
                 <CategoryReference Kind="RecordType" Name="Int2" NeedsToBeDirectParent="true" />
               </p:NodeReference>
               <Pin Id="EL6OnZ2MT3GQdEJ5N4GBT5" Name="Input" Kind="StateInputPin" />
+              <Pin Id="UFVDUIDfpkyO9Q6JbyGbbZ" Name="Output" Kind="OutputPin" IsHidden="true" />
               <Pin Id="D8Pqm82Z2LuPVmUTxMiyKE" Name="X" Kind="OutputPin" />
             </Node>
             <Node Bounds="1078,1698,31,26" Id="Nhx7LZ9whaENn5yi2Ysf57">
@@ -3807,6 +3853,7 @@
                 <CategoryReference Kind="RecordType" Name="Int2" NeedsToBeDirectParent="true" />
               </p:NodeReference>
               <Pin Id="Q6yg08tS0DFPiFrOQrfglV" Name="Input" Kind="StateInputPin" />
+              <Pin Id="Ry4DwTj56gSMgluSW12HTi" Name="Output" Kind="OutputPin" IsHidden="true" />
               <Pin Id="LLdCJw7HGasNiYBCh2zgsl" Name="Y" Kind="OutputPin" />
             </Node>
             <Node Bounds="702,2027,209,183" Id="OL4TOxnV68qLPwTYMwFDAR">
@@ -3935,6 +3982,7 @@
                 <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                 <Choice Kind="ProcessAppFlag" Name="LinearSpread (Range)" />
               </p:NodeReference>
+              <Pin Id="FDO2o8Og1x0NjTMQQvGtm2" Name="Node Context" Kind="InputPin" IsHidden="true" />
               <Pin Id="CCvnA86ElAuOQiGiLepBhm" Name="Range" Kind="InputPin" />
               <Pin Id="EELWvt3XtwdMF3PGYHoTmn" Name="Alignment" Kind="InputPin" DefaultValue="Block">
                 <p:TypeAnnotation LastCategoryFullName="Collections.Spread" LastDependency="VL.CoreLib.vl">
@@ -4310,6 +4358,7 @@
                 <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                 <Choice Kind="ProcessAppFlag" Name="MeshRenderer" />
               </p:NodeReference>
+              <Pin Id="S5FSH93vrzxPGIOBnvAhfh" Name="Node Context" Kind="InputPin" IsHidden="true" />
               <Pin Id="QHW6ZwRRxkIQInsjThokgU" Name="Effect Instance" Kind="InputPin" />
               <Pin Id="KHXwUnDPpYCP2aADit5Olu" Name="Blend State" Kind="InputPin" />
               <Pin Id="URlx7Wk4NZJLntGyH8hnc3" Name="Rasterizer State" Kind="InputPin" />
@@ -4368,6 +4417,7 @@
                 <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                 <Choice Kind="ProcessAppFlag" Name="TextureCroppingRenderer" />
               </p:NodeReference>
+              <Pin Id="Kee9R9XD2EGOy25QkPRZgI" Name="Node Context" Kind="InputPin" IsHidden="true" />
               <Pin Id="HuVsaF8kmuKLUARWMh0uhT" Name="Debug Enabled" Kind="InputPin" />
               <Pin Id="QOXyS8jD8yhNshRVVAPBOT" Name="Color" Kind="InputPin" />
               <Pin Id="PY5Xfqzef33PQ0GaxGOzPA" Name="Name" Kind="InputPin" />
@@ -4630,6 +4680,7 @@
                       <p:OuterCategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                     </CategoryReference>
                   </p:NodeReference>
+                  <Pin Id="HGWu6louYk7NQzDiSCeKtp" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="PXTLJLkPfjoQdjmAGtp4MJ" Name="Input" Kind="InputPin" />
                   <Pin Id="OviBPeyn3UnMBnwpLco8dh" Name="Input 2" Kind="InputPin" />
                   <Pin Id="QHt5ZisvxoQLEFU5BTus31" Name="Output" Kind="OutputPin" />
@@ -4642,6 +4693,7 @@
                       <p:OuterCategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                     </CategoryReference>
                   </p:NodeReference>
+                  <Pin Id="AMZetPv7F0fO6yPECdL9NZ" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="HN9K68eWvN7MWZmvljgg2f" Name="Input" Kind="InputPin" />
                   <Pin Id="QrkDwRttsgTPV9ASZd7zqI" Name="Output" Kind="StateOutputPin" />
                 </Node>
@@ -4712,6 +4764,7 @@
                     <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                     <Choice Kind="ProcessAppFlag" Name="Grid" />
                   </p:NodeReference>
+                  <Pin Id="OuL9TGS9vooONUPVw6h3Ty" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="BidF8YgJBdDOpKbVb0ORQI" Name="Cell Size" Kind="InputPin" DefaultValue="1" />
                   <Pin Id="GSlnOBNGwlOLSfUm9bK4kf" Name="Radius" Kind="InputPin" DefaultValue="40" />
                   <Pin Id="PPeFTDbmxZXMoNxuWKBLQn" Name="Stroke Width" Kind="InputPin" DefaultValue="0.025" />
@@ -4725,11 +4778,13 @@
                     <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                     <Choice Kind="ProcessAppFlag" Name="WithinSpace" />
                   </p:NodeReference>
+                  <Pin Id="T3ALzpL7Il1L874wNApPBK" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="Kttn6thVxPUP9qz7L2jRmQ" Name="Input" Kind="InputPin" />
                   <Pin Id="FGkavTGkQrCPK08h5oyArm" Name="Sizing" Kind="InputPin" />
                   <Pin Id="DUEI1GP0oDfPNtsKB71wQY" Name="Width" Kind="InputPin" DefaultValue="40" />
                   <Pin Id="NAxFWFlVNEWOIHDE7aUP0J" Name="Height" Kind="InputPin" DefaultValue="10" />
                   <Pin Id="TWCkBR1ylDcLBU8rr2RXtV" Name="Origin" Kind="InputPin" DefaultValue="Center" />
+                  <Pin Id="IEgQPisoYglQGS9PUzvkX8" Name="State Output" Kind="OutputPin" IsHidden="true" />
                   <Pin Id="Tzw56o38FsBNt5g8rcz8k7" Name="Output" Kind="OutputPin" />
                 </Node>
                 <Node Bounds="807,442,76,19" Id="EzrJNvV0NvoQMImSJTZcsP">
@@ -4737,6 +4792,7 @@
                     <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                     <Choice Kind="ProcessAppFlag" Name="SkiaRenderer" />
                   </p:NodeReference>
+                  <Pin Id="Gxrw11AL16ZQBRiEGqY5bD" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="GCFN1KctoX9NZvglJhLwH9" Name="Input" Kind="InputPin" />
                   <Pin Id="AeABxAkyNjnOkSNsCpwpYN" Name="Space" Kind="InputPin" />
                   <Pin Id="NfHrQw3NmyMOc6zgh64kPf" Name="Output" Kind="OutputPin" />
@@ -4749,6 +4805,7 @@
                       <p:OuterCategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                     </CategoryReference>
                   </p:NodeReference>
+                  <Pin Id="QHvTZxKNXEgOYlrMqCEv3B" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="Bacz0p3ExocPCObsxfNRdi" Name="Input" Kind="InputPin" />
                   <Pin Id="LQ3AAWo9ZdHOhKcX3Jfj82" Name="Input 2" Kind="InputPin" />
                   <Pin Id="IAq7qXknJILOcELYrucnYd" Name="Output" Kind="OutputPin" />
@@ -4759,6 +4816,7 @@
                     <Choice Kind="ProcessAppFlag" Name="Group" />
                     <CategoryReference Kind="Category" Name="Skia" NeedsToBeDirectParent="true" />
                   </p:NodeReference>
+                  <Pin Id="LTroYfZiuYgOAddG41gRHI" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="T73lcLgL9vxMqjsDiUVGhk" Name="Input" Kind="InputPin" />
                   <Pin Id="HbRNoiBpp0ELUqmhPy5qHA" Name="Input 2" Kind="InputPin" />
                   <Pin Id="Bc44wxU2Q4IPXLYHCev0i2" Name="Debug" Kind="InputPin" />
@@ -4784,11 +4842,14 @@
                         <CategoryReference Kind="Category" Name="Source" />
                         <Choice Kind="ProcessNode" Name="Gradient" />
                       </p:NodeReference>
+                      <Pin Id="VpbRfy74RZLPzN7NTGM4HX" Name="Is Horizontal" Kind="InputPin" />
                       <Pin Id="IktgNlpY195QdNfqLwpd9z" Name="From" Kind="InputPin" />
                       <Pin Id="IGvxmh2I6WPOBvhojS8B0T" Name="To" Kind="InputPin" />
-                      <Pin Id="VpbRfy74RZLPzN7NTGM4HX" Name="Is Horizontal" Kind="InputPin" />
                       <Pin Id="DpyK7sulFd8NkDwKuwl9Xc" Name="Gamma" Kind="InputPin" />
                       <Pin Id="BGc6QIeMzQiLnnbCUWmb1D" Name="Output Size" Kind="InputPin" />
+                      <Pin Id="QV3JqVQt63OMPxJDL18Yxq" Name="Output Format" Kind="InputPin" IsHidden="true" />
+                      <Pin Id="IcgO4CogZXMM8tqx0a6U6X" Name="Render Format" Kind="InputPin" IsHidden="true" />
+                      <Pin Id="AtNwcvza3cgNnumpkxobUb" Name="Output Texture" Kind="InputPin" IsHidden="true" />
                       <Pin Id="JEMl4MFo7BJProvsMCT0ST" Name="Enabled" Kind="InputPin" />
                       <Pin Id="PNEO0xK1bISQP9ET3oOKfx" Name="Output" Kind="OutputPin" />
                     </Node>
@@ -4823,6 +4884,7 @@
                       <p:OuterCategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                     </CategoryReference>
                   </p:NodeReference>
+                  <Pin Id="QsvzKhw45RqQYQ2J29uBCY" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="CTaig1QPpDFLkYH01GXmX1" Name="Input" Kind="InputPin" />
                   <Pin Id="Oy7qRnQ2P7PMuPI6bYwHjW" Name="Output" Kind="StateOutputPin" />
                 </Node>
@@ -4904,6 +4966,7 @@
                     <Choice Kind="ProcessAppFlag" Name="Group" />
                     <CategoryReference Kind="Category" Name="Skia" NeedsToBeDirectParent="true" />
                   </p:NodeReference>
+                  <Pin Id="D7vYmzzTOqlMeAfBZnyQWV" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="OO3QZQmsRTlMmrAxIAxgAA" Name="Input" Kind="InputPin" />
                   <Pin Id="Ok0BzuiJhvPNrBOZsgVlMk" Name="Input 2" Kind="InputPin" />
                   <Pin Id="DEzlHXCeUaXN2eSLnj4R2q" Name="Debug" Kind="InputPin" />
@@ -4915,6 +4978,7 @@
                     <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                     <Choice Kind="ProcessAppFlag" Name="Grid" />
                   </p:NodeReference>
+                  <Pin Id="Uqj9EXZ26UKPrcucxmclOS" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="UnMBQJgHtONQcR4mbFBJ7E" Name="Cell Size" Kind="InputPin" DefaultValue="0.1" />
                   <Pin Id="M00uCG0zi7OPiKStffokhj" Name="Radius" Kind="InputPin" DefaultValue="40" />
                   <Pin Id="Utg0nObJx2KOUxq4zdvGP2" Name="Stroke Width" Kind="InputPin" DefaultValue="0" />
@@ -4940,6 +5004,7 @@
                       <p:OuterCategoryReference Kind="Category" Name="Skia" NeedsToBeDirectParent="true" />
                     </CategoryReference>
                   </p:NodeReference>
+                  <Pin Id="MzkMzTyc2wvLOn2NK0pwbR" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="PdzfqTsEj75O4bevxispBF" Name="Position" Kind="InputPin" />
                   <Pin Id="DjzWgLCecQsNqvbj0I5CjX" Name="Size" Kind="InputPin" />
                   <Pin Id="P26JYSEXrkWMUi10TgODiZ" Name="Anchor" Kind="InputPin" />
@@ -4952,11 +5017,13 @@
                     <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                     <Choice Kind="ProcessAppFlag" Name="WithinSpace" />
                   </p:NodeReference>
+                  <Pin Id="MWfSRM4evVgQDB2AA4rPo1" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="DsDYl6FGQQGNoQcxMQXCHo" Name="Input" Kind="InputPin" />
                   <Pin Id="TPXFMizpAyCMClxszZoUVC" Name="Sizing" Kind="InputPin" />
                   <Pin Id="I6IdHzNLky8Oj2avopmQvq" Name="Width" Kind="InputPin" DefaultValue="1" />
                   <Pin Id="EtgdKOMtSmxLynRmKXmml8" Name="Height" Kind="InputPin" DefaultValue="1" />
                   <Pin Id="LFiBhmJNh0DNDk6RA0rlU9" Name="Origin" Kind="InputPin" />
+                  <Pin Id="TujIE0JbPDaM8UGUmDywp0" Name="State Output" Kind="OutputPin" IsHidden="true" />
                   <Pin Id="R0zMXhwft9lORxfkja1YHV" Name="Output" Kind="OutputPin" />
                 </Node>
                 <Node Bounds="645,252" Id="IlSCqhaLaybNHHUZWtRfz1">
@@ -4967,6 +5034,7 @@
                       <p:OuterCategoryReference Kind="Category" Name="Skia" NeedsToBeDirectParent="true" />
                     </CategoryReference>
                   </p:NodeReference>
+                  <Pin Id="Dqvb55AKZjeOkrCo6QI9qn" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="Jde19KPSlT7ObivlhttFpQ" Name="Input" Kind="InputPin" />
                   <Pin Id="M1dnGyybnnvMrjvrWiJG4S" Name="Color" Kind="InputPin" />
                   <Pin Id="TeBamnanFVdMNcG05vVFlI" Name="Shader" Kind="InputPin" />
@@ -5047,6 +5115,7 @@
                     <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                     <Choice Kind="ProcessAppFlag" Name="FullscreenQuadRenderer" />
                   </p:NodeReference>
+                  <Pin Id="JdFUOvrOTEmMNzPXfYcPgY" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="JAW01q4qJUdP1paokhpV8e" Name="Transformation" Kind="InputPin" />
                   <Pin Id="RqKXfYUsVDSQAgh5ppR7Fr" Name="Texture" Kind="InputPin" />
                   <Pin Id="DGuKpA1zNVIL4WChRdauci" Name="Sampler" Kind="InputPin" />
@@ -5062,13 +5131,28 @@
                     <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                     <Choice Kind="ProcessAppFlag" Name="RenderWindow" />
                   </p:NodeReference>
+                  <Pin Id="O0Io86V5L00PXrtLfThtS6" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="AoJxWZrpW8dOaDy6N07qEk" Name="Bounds" Kind="InputPin" DefaultValue="1000, 40, 785.7143, 432" />
+                  <Pin Id="EdFVHM2bD9sQH0tY3056je" Name="Bound to Document" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="OMrWqBdIbo3M1GMMISsvCm" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="KQz1FR6Ng5eLAbqIo28oSz" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="VQuD9ESLLpnOM2SpuZUndz" Name="Always On Top" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="GSX9RcbZyWDP4RCwyEq99G" Name="Extend Into Title Bar" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="OKOknAyEex2OvxiICN6qDj" Name="Back Buffer Format" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="QWv9jZmTFNrMKEcCpQhCjt" Name="Depth Buffer Format" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="BJhQXG76N6hMLEQJ1QVvWK" Name="Multisample Count" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="BNjOY6SfAWJNH5o7U3bddh" Name="Input Priority" Kind="InputPin" IsHidden="true" />
                   <Pin Id="EQHBn9MEVn6P2Qtjq5GtJ4" Name="Input" Kind="InputPin" />
                   <Pin Id="OHVmILSoDf8PJWKpmJaH77" Name="Render View" Kind="InputPin" />
                   <Pin Id="JiOn4uUX2dnLweUmTiNWHN" Name="Title" Kind="InputPin" DefaultValue="Cropping" />
+                  <Pin Id="QumfnkukxYvPEELJo1yfVB" Name="Title Bar Interaction Width" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="M2hE4sxiGHANuKKlPpVIs9" Name="Clear Flags" Kind="InputPin" IsHidden="true" />
                   <Pin Id="EpcgsU5uDbOLsbHKAU5QFd" Name="Clear Color" Kind="InputPin" DefaultValue="0.07000004, 0.07000004, 0.07000004, 1" />
+                  <Pin Id="E2qIeSO9Io9L4KcZAn0V8H" Name="Clear Depth" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="HWtnIMrXlsRQThDiSXr7UP" Name="Clear Stencil" Kind="InputPin" IsHidden="true" />
                   <Pin Id="C4nZIWo4QvtOKl6j9LzRHk" Name="Clear" Kind="InputPin" />
                   <Pin Id="VlJlHuB9Qu3NGsM61UVyvg" Name="Edit Mode" Kind="InputPin" />
+                  <Pin Id="O1ycGx0hvD8MAhvVN8iSC5" Name="Commands" Kind="InputPin" IsHidden="true" />
                   <Pin Id="I9pfnQbq88pLORKoVAI1PX" Name="Enable Keyboard Shortcuts" Kind="InputPin" />
                   <Pin Id="QzMaQ4AZaXSOKMqO0haEJA" Name="Enabled" Kind="InputPin" />
                   <Pin Id="NCnmnehCUpFNijOzgyyiJq" Name="Present Interval" Kind="InputPin" />
@@ -5077,6 +5161,9 @@
                   <Pin Id="BPHiaykEdvXOWYubcrhVwS" Name="Input Source" Kind="OutputPin" />
                   <Pin Id="MMlHtBCZOQzNwBlygZNM8P" Name="Back Buffer" Kind="OutputPin" />
                   <Pin Id="AhQUGxZvQGULK7IQMdDGgt" Name="Depth Buffer" Kind="OutputPin" />
+                  <Pin Id="VyxkWHum0I9PlpoJ69F4yF" Name="Present Call Intercept" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="EB6jdoZp4q5Olhx0F3VknX" Name="Output Color Space" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="Q3l4zIdDxxoOB1z705fORE" Name="Backbuffer Format" Kind="InputPin" IsHidden="true" />
                 </Node>
               </Patch>
             </Node>
@@ -5099,15 +5186,23 @@
                     <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                     <Choice Kind="ProcessAppFlag" Name="RenderTexture" />
                   </p:NodeReference>
+                  <Pin Id="IVvM21tvGUZLGtsXO446rl" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="UggctKN4pzzOWxZouhFvKs" Name="Input" Kind="InputPin" />
                   <Pin Id="CURXZIsfUrMLJUWmCm3wDu" Name="Size" Kind="InputPin" DefaultValue="1300, 2900" />
                   <Pin Id="HaRtzhDbJCxNlGhInef54V" Name="Render View" Kind="InputPin" />
                   <Pin Id="VpVbl8uSdqeO9lFBEOdkFO" Name="Format" Kind="InputPin" />
+                  <Pin Id="EJXoaZJ3fjYLKYZIJ9RTUd" Name="Color Shared" Kind="InputPin" IsHidden="true" />
                   <Pin Id="Hjs5XvYf8m3PzIhzaNsIeE" Name="Depth Format" Kind="InputPin" DefaultValue="None" />
+                  <Pin Id="DgeAKb5wkfDQaq6rGSobpf" Name="Depth Shared" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="HG5kMpUUFXaLYnYJVzM8bl" Name="Clear Flags" Kind="InputPin" IsHidden="true" />
                   <Pin Id="BNlao3U6604QbYaVVqezrU" Name="Clear Color" Kind="InputPin" />
+                  <Pin Id="A1P9SLZL28ROeNGTtZWNul" Name="Clear Depth" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="PNxVizTfLVqLFpAvBeVe0p" Name="Clear Stencil" Kind="InputPin" IsHidden="true" />
                   <Pin Id="HaQI3QtUTplOTvf22IDIBr" Name="Clear" Kind="InputPin" DefaultValue="True" />
+                  <Pin Id="JC7enYIERHtL0F4nb4OAYo" Name="Layer" Kind="OutputPin" IsHidden="true" />
                   <Pin Id="Ge7UUIcNwRWN4pOuFY0FZz" Name="Color" Kind="OutputPin" />
                   <Pin Id="EyUiA0vwtnzP13aDc987rP" Name="Depth" Kind="OutputPin" />
+                  <Pin Id="AhwqzjzfY28PgXllFAwhP4" Name="Auto Render" Kind="InputPin" IsHidden="true" />
                 </Node>
                 <Node Bounds="713,773,65,19" Id="JVqmYLfDgiOPF77W5LgZIt">
                   <p:NodeReference LastCategoryFullName="Stride.API.Graphics.Texture" LastDependency="VL.Stride.vl">
@@ -5129,6 +5224,7 @@
                       <p:OuterCategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                     </CategoryReference>
                   </p:NodeReference>
+                  <Pin Id="He8E7FIgsEEQKWt9pSEtHj" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="PMFWrpit8pNOYNpUVqgXRa" Name="Input" Kind="InputPin" />
                   <Pin Id="PH1LPdrqj8sMYwA93dZknd" Name="Input 2" Kind="InputPin" />
                   <Pin Id="EzqTMoZCubBNwRUjR1lCFC" Name="Output" Kind="OutputPin" />
@@ -5142,6 +5238,7 @@
                       <p:OuterCategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                     </CategoryReference>
                   </p:NodeReference>
+                  <Pin Id="Kn1f1zu0dJHLfSkhDHiL0u" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="LAQTYn0AtsKPdDCLkDnXzo" Name="Input" Kind="InputPin" />
                   <Pin Id="E5uK7cZ83apL91imw9t7Kq" Name="Output" Kind="StateOutputPin" />
                 </Node>
@@ -5150,6 +5247,7 @@
                     <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                     <Choice Kind="ProcessAppFlag" Name="FullscreenQuadRenderer" />
                   </p:NodeReference>
+                  <Pin Id="K5yvfebEAA1MVf2Y4skmHJ" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="BiutC76b5pPNuPk7cFXIJQ" Name="Transformation" Kind="InputPin" />
                   <Pin Id="H8HzGSzdacPNDYWuDwAwXj" Name="Texture" Kind="InputPin" />
                   <Pin Id="LieffqhNnQnPF6Qw0MuKz8" Name="Sampler" Kind="InputPin" />
@@ -5418,6 +5516,7 @@
                     <CategoryReference Kind="ClassType" Name="DummyProjectionSource" NeedsToBeDirectParent="true" />
                   </p:NodeReference>
                   <Pin Id="SeVM7StejNxNFx3hKARTSk" Name="Output" Kind="StateOutputPin" />
+                  <Pin Id="F8KaRVfmUGdL33ncqQpB2f" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 </Node>
                 <Link Id="EX7yR44IRWuOpEPoPzXa2d" Ids="SeVM7StejNxNFx3hKARTSk,KyNZmFQun0dNne56ZjzDdh" />
                 <Pin Id="UcgplO3IIcxMLALZ45Pqmu" Name="Output" Kind="OutputPin">
@@ -5709,6 +5808,7 @@
                     <CategoryReference Kind="ClassType" Name="DummyMappings" NeedsToBeDirectParent="true" />
                   </p:NodeReference>
                   <Pin Id="GovjOjjuXfQQVMtDOydewY" Name="Output" Kind="StateOutputPin" />
+                  <Pin Id="ASBupH4ywqIL4Cw5PeSK8J" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 </Node>
                 <Link Id="Li5VRieKANYLGAcSk5hL5P" Ids="GovjOjjuXfQQVMtDOydewY,Knv89fxcgFHPcC7DuGBkPL" />
               </Patch>
@@ -5924,7 +6024,9 @@
                     </Node>
                   </Patch>
                 </Node>
+                <Patch Id="JtBPxvEilTCLTh1MzBbgZh" Name="Dispose" />
               </Patch>
+              <Pin Id="TRDGtbX1qcpQNyIovTsokI" Name="Node Context" Kind="InputPin" IsHidden="true" />
             </Node>
             <ControlPoint Id="Bebf8zwBwKCPZ1m87C2mQX" Bounds="585,806" />
             <ControlPoint Id="O19W7GW3LavLLhspA5OBne" Bounds="694,801" />
@@ -6066,6 +6168,7 @@
                   <p:OuterCategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                 </CategoryReference>
               </p:NodeReference>
+              <Pin Id="U3hoAtQ2PeTOAa7ydJLLYN" Name="Node Context" Kind="InputPin" IsHidden="true" />
               <Pin Id="PkXF1xWVd3wLKgac6WtUmq" Name="Initial Name" Kind="InputPin" />
               <Pin Id="OMnt0kpL7ZYNtZJys2mHTn" Name="Base Components" Kind="InputPin" />
               <Pin Id="KsgtvhWH32MPqozyc78KiZ" Name="Transformation" Kind="InputPin" />
@@ -6217,6 +6320,7 @@
                   <p:OuterCategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                 </CategoryReference>
               </p:NodeReference>
+              <Pin Id="MV7iAvyIcLyLg78IFbPzhl" Name="Node Context" Kind="InputPin" IsHidden="true" />
               <Pin Id="KiuIr5tgFPgPGyBmM7tcUc" Name="Initial Name" Kind="InputPin" />
               <Pin Id="VaxPc5RLcgDPSWPJFjVtRO" Name="Base Components" Kind="InputPin" />
               <Pin Id="S73GQsLWFoFO4vTsico49O" Name="Transformation" Kind="InputPin" />
@@ -6531,6 +6635,7 @@
                         <p:OuterCategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                       </CategoryReference>
                     </p:NodeReference>
+                    <Pin Id="Mz75ak1bSdHQDDdELEIndE" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="QGHicwMTvFsMSAF69zqlEr" Name="Initial Name" Kind="InputPin" />
                     <Pin Id="UkqC9UFjTlOMjqtPvXDOjn" Name="Base Components" Kind="InputPin" />
                     <Pin Id="IH2T6nXcdZPQGLyoTC1Woy" Name="Transformation" Kind="InputPin" />
@@ -6651,6 +6756,7 @@
                         <p:OuterCategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                       </CategoryReference>
                     </p:NodeReference>
+                    <Pin Id="KGfyw6HwhtuLoz2NIOFWI7" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="PCxWUxjfb45M8nHBaOiSW6" Name="Initial Name" Kind="InputPin" />
                     <Pin Id="AuMG4S8g900LD0GkP9DNnA" Name="Base Components" Kind="InputPin" />
                     <Pin Id="H45qCXgnLLQOz9ekpvFsNQ" Name="Transformation" Kind="InputPin" />
@@ -6725,6 +6831,7 @@
                     <CategoryReference Kind="ClassType" Name="DummyMapping" NeedsToBeDirectParent="true" />
                   </p:NodeReference>
                   <Pin Id="TqObBHIaCXiNdoaWMxkvrh" Name="Output" Kind="StateOutputPin" />
+                  <Pin Id="NB6YTu6kE4vLFOSxIh9Weu" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 </Node>
                 <ControlPoint Id="Ebtz1Lzb24oLfnxiMKsaoI" Bounds="401,591" />
                 <Link Id="Afqtz1uSd1TMNPsdFcU0eV" Ids="TqObBHIaCXiNdoaWMxkvrh,Ebtz1Lzb24oLfnxiMKsaoI" />
@@ -6867,6 +6974,7 @@
                     <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                     <Choice Kind="ProcessAppFlag" Name="ProjectionGridCell2" />
                   </p:NodeReference>
+                  <Pin Id="FDKbVyWNZWePqu5i0PdMfG" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="M6ANKZD62NDP5nyAfvsW6L" Name="Content Cropping" Kind="InputPin" />
                   <Pin Id="KVfwtwisoCtLhF1drahxCj" Name="Screen Cropping" Kind="InputPin" />
                   <Pin Id="KoWJg8cpSCQQAU2jJF3vib" Name="Input" Kind="InputPin" />
@@ -6887,6 +6995,7 @@
                 <CategoryReference Kind="RecordType" Name="Int2" NeedsToBeDirectParent="true" />
               </p:NodeReference>
               <Pin Id="Qe4scBljyFsMwfoooEJ0FU" Name="Input" Kind="StateInputPin" />
+              <Pin Id="DxlSR69HmEZPDcwz5OSi7d" Name="Output" Kind="OutputPin" IsHidden="true" />
               <Pin Id="G2NsEtBfQKiQMsSKOFomcG" Name="X" Kind="OutputPin" />
             </Node>
             <Node Bounds="444,577,31,26" Id="MPI1PkY2EPEMYvdZdBU9Ux">
@@ -6896,6 +7005,7 @@
                 <CategoryReference Kind="RecordType" Name="Int2" NeedsToBeDirectParent="true" />
               </p:NodeReference>
               <Pin Id="R9pzF4wmtc3QFk66g4BO1X" Name="Input" Kind="StateInputPin" />
+              <Pin Id="CO5nhmjsD7iOUn2yjx44wR" Name="Output" Kind="OutputPin" IsHidden="true" />
               <Pin Id="OKD9hcsJAvvPtn5IItg0bf" Name="Y" Kind="OutputPin" />
             </Node>
             <Node Bounds="416,618,25,19" Id="QdgwX53C9RuLSE3qtgYFyC">
@@ -7018,6 +7128,7 @@
                 <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                 <Choice Kind="ProcessAppFlag" Name="ScreenGrid" />
               </p:NodeReference>
+              <Pin Id="A3w8A9HwIssLChXQ5DAZbz" Name="Node Context" Kind="InputPin" IsHidden="true" />
               <Pin Id="HG5OIQH3m9uMUdFWdtw6sS" Name="Screen Count" Kind="InputPin" />
               <Pin Id="CGjC4UqudhsPAFbqPdXy1Q" Name="SoftEdge Parameters" Kind="InputPin" />
               <Pin Id="KOFxeWrmf6ALem78oJZqOo" Name="Croppings" Kind="OutputPin" />
@@ -7033,6 +7144,7 @@
                 <Choice Kind="OperationCallFlag" Name="Split" />
               </p:NodeReference>
               <Pin Id="CYB0JDImmWoOHNNoe92v36" Name="Input" Kind="StateInputPin" />
+              <Pin Id="IC2ePJvFCYJPzCT2KTtR8a" Name="Output" Kind="OutputPin" IsHidden="true" />
               <Pin Id="DIXc2j9B4CCN8QNSoJvobe" Name="Shading" Kind="OutputPin" />
               <Pin Id="GHTrwzkiEcdLfu3uWMMPpI" Name="Content Cropping" Kind="OutputPin" />
             </Node>
@@ -7185,6 +7297,7 @@
                       <Choice Kind="ProcessAppFlag" Name="QuadRenderer" />
                       <CategoryReference Kind="Category" Name="BadMapper" NeedsToBeDirectParent="true" />
                     </p:NodeReference>
+                    <Pin Id="IDTjTjXaFHHMatr0ZM3icz" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="JdE0B9yPirLN3IXucpp8sf" Name="Transformation" Kind="InputPin" />
                     <Pin Id="Haa7SLfL6p3Ne6kNyunuCe" Name="Texture" Kind="InputPin" />
                     <Pin Id="UcLDN3P5gsfNXMACpEHsZE" Name="Color" Kind="InputPin" DefaultValue="1, 1, 1, 1" />
@@ -7206,6 +7319,7 @@
                       <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                       <Choice Kind="ProcessAppFlag" Name="CropAndMap" />
                     </p:NodeReference>
+                    <Pin Id="JGUNWEtSWmAL7tAfi1zroL" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="NU1BB1fcCIlLA4KJ70srhW" Name="Texture" Kind="InputPin" />
                     <Pin Id="DWE7v6EbypxNCfqVSeHziJ" Name="Crop" Kind="InputPin" />
                     <Pin Id="E4XSLyXm6KwMkfQYf94Jae" Name="Screen Space Points" Kind="InputPin" />
@@ -7307,6 +7421,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="QuadMapping (Bad)" />
                 </p:NodeReference>
+                <Pin Id="A4eOYAgdXgOM3X5SZzEjnA" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="CHaNAD0iW8TNTManPs3NRC" Name="Enabled" Kind="InputPin" />
                 <Pin Id="Q4zUZHUv3NaLaLJbRcHagx" Name="Texture" Kind="InputPin" />
                 <Pin Id="Fa57B4kYToQLiKnI0KtLQv" Name="Crop" Kind="InputPin" />
@@ -7572,6 +7687,8 @@
                     </p:NodeReference>
                     <ControlPoint Id="FBQ0nF82kreP5ku3sFiP5e" Bounds="515,1015" Alignment="Bottom" />
                     <ControlPoint Id="FMkNePGiQbVPV8xayGs0Nw" Bounds="669,1015" Alignment="Bottom" />
+                    <Pin Id="IJTj7eYrH73OUU0skA2x8B" Name="Node Context" Kind="InputPin" IsHidden="true" />
+                    <Pin Id="QXHfAnq23keOanDFJjrCCf" Name="User Exceptions Channel" Kind="InputPin" IsHidden="true" />
                     <Pin Id="FsoMQOJbLExMpMhCYk5Mhs" Name="Stick To Last Valid Outputs" Kind="InputPin" />
                     <Pin Id="Egy1ZBuBQCaO1gd34XMJzF" Name="Reset Region On Failure" Kind="InputPin" />
                     <Pin Id="GrdPmw4FeF7MeJ0b9g0gcC" Name="Success" Kind="OutputPin" />
@@ -7599,6 +7716,7 @@
                             <p:OuterCategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                           </CategoryReference>
                         </p:NodeReference>
+                        <Pin Id="EB1cz2AdEp5Mr88F1ydzCU" Name="Node Context" Kind="InputPin" IsHidden="true" />
                         <Pin Id="CYxG70dlEeSLrk6ectXzy7" Name="Input" Kind="InputPin" />
                         <Pin Id="LLg1lCRNP1GQR7miRKoYMh" Name="Input 2" Kind="InputPin" />
                         <Pin Id="IhgFeug4QSmMj5weXBWdVX" Name="Output" Kind="OutputPin" />
@@ -7609,6 +7727,7 @@
                           <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                           <Choice Kind="ProcessAppFlag" Name="FourPointView" />
                         </p:NodeReference>
+                        <Pin Id="KdNCZtYicPmQKqbUFDNtic" Name="Node Context" Kind="InputPin" IsHidden="true" />
                         <Pin Id="D09zykGZvatP9qE5MaFVmp" Name="Enabled" Kind="InputPin" DefaultValue="1" />
                         <Pin Id="SrMSalQkrYMP1SMxLBvJCS" Name="Points" Kind="InputPin" />
                         <Pin Id="D5huWpQjCQVMkQpYSrjgNJ" Name="Radius" Kind="InputPin" />
@@ -7637,6 +7756,7 @@
                               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                               <Choice Kind="ProcessAppFlag" Name="FourPointEditor" />
                             </p:NodeReference>
+                            <Pin Id="RBajXozl7phLWFif88E7mB" Name="Node Context" Kind="InputPin" IsHidden="true" />
                             <Pin Id="PYKYzb8dBlSPMOvuwrFZSd" Name="Initial Points" Kind="InputPin" />
                             <Pin Id="UEFInmjXl63O2YZ6J3n8M6" Name="Snap" Kind="InputPin" />
                             <Pin Id="GLojqCVHnsnN7C4xZANQEP" Name="Pointer" Kind="InputPin" />
@@ -7685,6 +7805,7 @@
                               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                               <Choice Kind="ProcessAppFlag" Name="OnOpen" />
                             </p:NodeReference>
+                            <Pin Id="BCbiEd6s8sLPG0ECRC9e5H" Name="Node Context" Kind="InputPin" IsHidden="true" />
                             <Pin Id="HHLbCTAUp4bN5y4ywkFHkM" Name="Simulate" Kind="InputPin" />
                             <Pin Id="Cg0sZkJUbuKM8kMrWLv3MZ" Name="Output" Kind="OutputPin" />
                           </Node>
@@ -7776,6 +7897,7 @@
                               <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                               <Choice Kind="ProcessAppFlag" Name="TogEdge" />
                             </p:NodeReference>
+                            <Pin Id="KPjv9kXxFEYLbClaztPqbv" Name="Node Context" Kind="InputPin" IsHidden="true" />
                             <Pin Id="OVAeIZU8WG0MCx1ZyGECyc" Name="Value" Kind="InputPin" />
                             <Pin Id="R9yWtTSX9xrOFwFPLsY9CM" Name="Up Edge" Kind="OutputPin" />
                             <Pin Id="HXzKNNwTIpyQcaEqE9UaVK" Name="Down Edge" Kind="OutputPin" />
@@ -7861,7 +7983,9 @@
                           <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
                         </p:ValueBoxSettings>
                       </Pad>
+                      <Patch Id="F7cokZZa0osMGTlnY8NODO" Name="Dispose" />
                     </Patch>
+                    <Pin Id="EA5UJWHwtluMYUZlYPY2JX" Name="Warn" Kind="InputPin" />
                   </Node>
                   <Node Bounds="380,214,37,19" Id="R6qbMQfEIgeOEyR9cLDzPT">
                     <p:NodeReference LastCategoryFullName="Primitive.Boolean" LastDependency="VL.CoreLib.vl">
@@ -7879,6 +8003,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="RenderEntity" />
                 </p:NodeReference>
+                <Pin Id="QtYVWWzkhiyLDOsKXPJ429" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="CA7rtmZIE9gOcLgnDh2N1D" Name="Transformation" Kind="InputPin" />
                 <Pin Id="Rao9gTjrLyCLvcQQPK3HH9" Name="Input" Kind="InputPin" />
                 <Pin Id="NcABejITox8OTx3VDBIZEI" Name="Render Stage" Kind="InputPin" />
@@ -7897,6 +8022,7 @@
                   <Choice Kind="ProcessAppFlag" Name="Group" />
                   <CategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                 </p:NodeReference>
+                <Pin Id="AgFeKT0aCsGPlqreueFRKB" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="GaTvegMx2yZNxw6CUcbpvY" Name="Transformation" Kind="InputPin" />
                 <Pin Id="Sp9zg5FIOfbN6u0vBayVlB" Name="Child" Kind="InputPin" />
                 <Pin Id="Fiqz0RfGZwrPTct4B5xu16" Name="Child 2" Kind="InputPin" />
@@ -7912,6 +8038,7 @@
                     <p:OuterCategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                   </CategoryReference>
                 </p:NodeReference>
+                <Pin Id="VrkBP5P7IQOOAjlP9OfWi2" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="UQR7EvXpyPSNXf3ebLqe2k" Name="Input" Kind="InputPin" />
                 <Pin Id="S9RpjJOh7BfQFUZOUIR8D4" Name="Output" Kind="StateOutputPin" />
               </Node>
@@ -7923,24 +8050,35 @@
                     <p:OuterCategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                   </CategoryReference>
                 </p:NodeReference>
+                <Pin Id="JoeTZx7nEI1ORDQGcEB1mA" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="Qgpd6g2mdO7OELLlHWb78q" Name="Camera" Kind="InputPin" />
                 <Pin Id="N2csOUydGQZMmQNqAl1i5g" Name="Output" Kind="OutputPin" />
                 <Pin Id="SLq06Vvi6v5MJ4AdDhkakZ" Name="Position in World" Kind="OutputPin" />
                 <Pin Id="IZs8oTenM47QUhjn3fGIAM" Name="Ray" Kind="OutputPin" />
+                <Pin Id="Me0XQAPjOsSNn9abJbKzNG" Name="Position in Projection" Kind="OutputPin" IsHidden="true" />
+                <Pin Id="PfLzDiIgdiaOFKiQS628w4" Name="Position" Kind="OutputPin" IsHidden="true" />
                 <Pin Id="URxnOO8DxjeNrc6XH0n0mx" Name="Left Pressed" Kind="OutputPin" />
                 <Pin Id="Jp1GluNk5ROLZrkH47XZWx" Name="Middle Pressed" Kind="OutputPin" />
                 <Pin Id="OahCNzj95ycNAEcU6gx4xI" Name="Right Pressed" Kind="OutputPin" />
+                <Pin Id="GcScsAwWxRUOMTW8YVr0I1" Name="Extended 1 Pressed" Kind="OutputPin" IsHidden="true" />
+                <Pin Id="S3eNiTm3i3hOpEksccRZDq" Name="Extended 2 Pressed" Kind="OutputPin" IsHidden="true" />
                 <Pin Id="MOuq5tcKcgDOTkT9kU8gcO" Name="Mouse Wheel Delta" Kind="OutputPin" />
+                <Pin Id="MDGdn0g3k8kNQuRq375NJK" Name="Surface Size" Kind="OutputPin" IsHidden="true" />
                 <Pin Id="K3pNIiAn6u0MIq4hac8BFu" Name="Surface Aspect Ratio" Kind="OutputPin" />
+                <Pin Id="KRxRO9mtiFqMHm6jMeZwI1" Name="Mouse Device" Kind="OutputPin" IsHidden="true" />
               </Node>
               <Node Bounds="833,106,77,19" Id="DxVO90vjCr7MGgk8VdepZB">
                 <p:NodeReference LastCategoryFullName="Stride.Cameras" LastDependency="VL.Stride.vl">
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="OrthoCamera" />
                 </p:NodeReference>
+                <Pin Id="CmVojmsZJVZOjMnWvi674l" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="N2qqZVFHcVKPWxFVbR2Nm7" Name="View Matrix" Kind="InputPin" />
                 <Pin Id="M4HDY3imRrNOWrnxFfMzWv" Name="Orthographic Size" Kind="InputPin" DefaultValue="2" />
                 <Pin Id="GNSV62pRcbNOZo8ZPcq8wu" Name="Output" Kind="OutputPin" />
+                <Pin Id="MztgxIFw8JZPjFKPthwCne" Name="Near Clip Plane" Kind="InputPin" IsHidden="true" />
+                <Pin Id="EDP6wLb9QKuQYVvLVWyudq" Name="Far Clip Plane" Kind="InputPin" IsHidden="true" />
+                <Pin Id="Qjm0Zae2JtHQNOIUxAlQEj" Name="Show Helper" Kind="InputPin" IsHidden="true" />
               </Node>
               <ControlPoint Id="QSyEqQz4ujsP0FGbYOctIk" Bounds="866,152" />
               <Node Bounds="1003,726,85,19" Id="TFpjVseb0huMBiY2512zX5">
@@ -7948,6 +8086,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="LineRenderer" />
                 </p:NodeReference>
+                <Pin Id="HOtlCMMqKyUNRSc6rPpJgX" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="HDL1m00YpjmLev79pIEGoI" Name="Transformation" Kind="InputPin" />
                 <Pin Id="TZ4sYlFTsvZMzlZn3C9llz" Name="Vertices" Kind="InputPin" />
                 <Pin Id="GNKmCAwOc0oLBb8bK7Bb1L" Name="Colors" Kind="InputPin" />
@@ -7963,6 +8102,7 @@
                     <p:OuterCategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                   </CategoryReference>
                 </p:NodeReference>
+                <Pin Id="UolxK2HlUaqOie0cZKdEMF" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="TNG6rY4RAz7NML7iJy1lA2" Name="Input" Kind="InputPin" />
                 <Pin Id="DQvLzs51CnnQAgfmmhhLri" Name="Input 2" Kind="InputPin" />
                 <Pin Id="HfLpbpd6y7YLSePJSHvqwY" Name="Output" Kind="OutputPin" />
@@ -8051,6 +8191,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="LineRenderer" />
                 </p:NodeReference>
+                <Pin Id="R6TdIqVFKC2LSNiF1j6QCv" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="QoHWsbNFk7hMt0GI3SZ9eh" Name="Transformation" Kind="InputPin" />
                 <Pin Id="LPmTwSCIhnwOAUVQL07aCr" Name="Vertices" Kind="InputPin" />
                 <Pin Id="CncgjJbclVtPQDiWu1b56F" Name="Colors" Kind="InputPin" />
@@ -8076,6 +8217,7 @@
                     <p:OuterCategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                   </CategoryReference>
                 </p:NodeReference>
+                <Pin Id="Nim5iKZJOtlMx1VW9O838X" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="Ac4S5Dm659pOcVLmaeiRXg" Name="Input" Kind="InputPin" />
                 <Pin Id="JkXBcFpT6veO9xVrekwFuk" Name="Input 2" Kind="InputPin" />
                 <Pin Id="QscT1iuSqw3MkXss88kPpm" Name="Output" Kind="OutputPin" />
@@ -8142,6 +8284,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="FrameDifference" />
                 </p:NodeReference>
+                <Pin Id="P4Ilge9Z7noPFibyVJkv25" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="F4UaUxffr0pMoHjmkVipbR" Name="Value" Kind="InputPin" />
                 <Pin Id="KJWmFmUwmSOLdFVqi2E6Ou" Name="Result" Kind="OutputPin" />
               </Node>
@@ -8150,6 +8293,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="QuadRenderer" />
                 </p:NodeReference>
+                <Pin Id="VxAFXJ4hppbPtk60Y7VvjT" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="B95KgN8Cwi9N4jxKjD8emu" Name="Transformation" Kind="InputPin" />
                 <Pin Id="PQmp58E04KVNkWux3RTYgo" Name="Texture" Kind="InputPin" />
                 <Pin Id="BOYHK5dlLGmNTm1r5fPZgo" Name="Color" Kind="InputPin" />
@@ -8244,6 +8388,7 @@
                   <Choice Kind="OperationCallFlag" Name="Create" />
                 </p:NodeReference>
                 <Pin Id="KLhayxf4lEzLdEK5WOjLrH" Name="Output" Kind="StateOutputPin" />
+                <Pin Id="SatQClXUQN3PmL5jlT6PCC" Name="Node Context" Kind="InputPin" IsHidden="true" />
               </Node>
               <Pad Id="QQP43JmgWxTPQt0qZkuorI" Bounds="208,515" />
               <Node Bounds="900,257,56,19" Id="MEs0sMu8sdNMoMQ9wG2Tbg">
@@ -8251,6 +8396,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="TogEdge" />
                 </p:NodeReference>
+                <Pin Id="CgzJPptKjhbPqiu0rISXo7" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="BEqdL4VJpu7M5sk0N0UDoY" Name="Value" Kind="InputPin" />
                 <Pin Id="SGkR6aFgyKJLuMJ6k4uQjr" Name="Up Edge" Kind="OutputPin" />
                 <Pin Id="AXZWJrm2RF6LhAK57hWwHC" Name="Down Edge" Kind="OutputPin" />
@@ -8323,6 +8469,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="I" />
                 </p:NodeReference>
+                <Pin Id="P6RBwfA4w4TMdSZlaVzVdD" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="N9P3dAXJZcyNOZsUnK7GsF" Name="Start" Kind="InputPin" />
                 <Pin Id="EsZnVIfZSAUOi7ZIFPixvo" Name="Count" Kind="InputPin" />
                 <Pin Id="CUtmcPq76WjLcaeFx6XhYz" Name="Output" Kind="OutputPin" />
@@ -8341,6 +8488,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="BadCropper" />
                 </p:NodeReference>
+                <Pin Id="KNv0ijSj266LKhsIjeUZPI" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="N50WMUruLFiPRXPHyZbIIl" Name="Selection Changed" Kind="InputPin" />
                 <Pin Id="TvUUOTjKePxMRfayjHrrpS" Name="Show Cropper" Kind="InputPin" DefaultValue="True" />
                 <Pin Id="J2a7Be7F8DWP23fVW1ypRv" Name="Update" Kind="ApplyPin" DefaultValue="True" />
@@ -8380,6 +8528,7 @@
                     <p:OuterCategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                   </CategoryReference>
                 </p:NodeReference>
+                <Pin Id="SJSGj2ZpV8kOgjhMc1eDPG" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="O6N2V366ifVNsSDYtbkteM" Name="Input" Kind="InputPin" />
                 <Pin Id="CRKl8o5MM7WPk3uhGrhxbV" Name="Output" Kind="StateOutputPin" />
               </Node>
@@ -8593,6 +8742,7 @@
                       <Choice Kind="ProcessAppFlag" Name="CircleRenderer" />
                       <CategoryReference Kind="Category" Name="BadMapper" NeedsToBeDirectParent="true" />
                     </p:NodeReference>
+                    <Pin Id="J0ayl0kete6LDclcVfQ7dH" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="NpVdKRkaX4EP4snXl94Ve4" Name="Transformation" Kind="InputPin" />
                     <Pin Id="USzF9jd9XGxP6tj2gHoZtB" Name="Texture" Kind="InputPin" />
                     <Pin Id="TF0mW4BiIfmO0h90ZUdnMt" Name="Color" Kind="InputPin" />
@@ -8617,6 +8767,7 @@
                       <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                       <Choice Kind="ProcessAppFlag" Name="CropAndMap" />
                     </p:NodeReference>
+                    <Pin Id="HxXW4puZnwUNUHaPIrVpHa" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="HK97JuXuQAJNIUUvufkBUb" Name="Texture" Kind="InputPin" />
                     <Pin Id="P2CXtwmyRB0LD2jF7Hl7dX" Name="Crop" Kind="InputPin" />
                     <Pin Id="DK3prTgspAoQLh9PymDGh4" Name="Screen Space Points" Kind="InputPin" />
@@ -8734,6 +8885,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="CircleMapping (Bad)" />
                 </p:NodeReference>
+                <Pin Id="DLxcQJHgzAzNrCKt6V98Nd" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="O025N4QIp2MNozWB1WVz74" Name="Enabled" Kind="InputPin" />
                 <Pin Id="FQhN2GeRZiLLrfwifDDYwb" Name="Texture" Kind="InputPin" />
                 <Pin Id="O77nqJtPhnUNUIQEGN9Hm8" Name="Crop" Kind="InputPin" />
@@ -9013,6 +9165,7 @@
                       <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                       <Choice Kind="ProcessAppFlag" Name="QuadRenderer" />
                     </p:NodeReference>
+                    <Pin Id="PCOf7egrBEcOqJI7Yl0Sy1" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="KoL1KyUq0wsQGYBjBHpRjp" Name="Transformation" Kind="InputPin" />
                     <Pin Id="SyU7n324ZH5Mr7shaH8iPk" Name="Texture" Kind="InputPin" />
                     <Pin Id="Nc8poSUQpn1OGPsiqbxvFT" Name="Color" Kind="InputPin" />
@@ -9073,6 +9226,7 @@
                         <p:OuterCategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                       </CategoryReference>
                     </p:NodeReference>
+                    <Pin Id="O2djKoBw8shPZM8Jwlbr8Z" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="KOBuChT8s5eOJhTyLtxQX9" Name="Input" Kind="InputPin" />
                     <Pin Id="Mo2UvQJ8XCFOE6fYL51I5K" Name="Input 2" Kind="InputPin" />
                     <Pin Id="BQUkASaNhHcLJD36kwDqJ4" Name="Output" Kind="OutputPin" />
@@ -9082,6 +9236,7 @@
                       <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                       <Choice Kind="ProcessAppFlag" Name="RectangleEditor" />
                     </p:NodeReference>
+                    <Pin Id="UEKAmKLVJomPyu0FsGpU1Z" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="RKHkSbHBmpzOOeBnarP3ZA" Name="Initial Rectangle" Kind="InputPin" />
                     <Pin Id="MdpIbaFQXGhMdP68HyO8SZ" Name="Pointer" Kind="InputPin" />
                     <Pin Id="HHmz1pBOcfdOTJQBah3Q7C" Name="Offset" Kind="InputPin" />
@@ -9098,6 +9253,7 @@
                       <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                       <Choice Kind="ProcessAppFlag" Name="RectangleView" />
                     </p:NodeReference>
+                    <Pin Id="EKSt6f8LnM9MquEdppc18C" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="MHdnr5EhA5oOyEmDVBrbng" Name="Is Circle" Kind="InputPin" DefaultValue="True" />
                     <Pin Id="BGJjsk5KYK2OjFGPv2611V" Name="Rectangle" Kind="InputPin" />
                     <Pin Id="EsiI9RNbFErP5LPZkG0uvm" Name="Circle Rotation" Kind="InputPin" />
@@ -9138,6 +9294,7 @@
                       <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                       <Choice Kind="ProcessAppFlag" Name="TogEdge" />
                     </p:NodeReference>
+                    <Pin Id="Jgpwh2hexYRNB3zz8FxVu0" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="BATuExCR89YMtEtCeIv0Yd" Name="Value" Kind="InputPin" />
                     <Pin Id="R7YbxPOUwF1NXtRaSbOR9W" Name="Up Edge" Kind="OutputPin" />
                     <Pin Id="VmqOz2bVnjlLr1cUzHM0Is" Name="Down Edge" Kind="OutputPin" />
@@ -9167,14 +9324,22 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="Mouse" />
                 </p:NodeReference>
+                <Pin Id="I4BuT1deI6gPiSDycxjudV" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="DMNhnGlyrzGQVP73QLSPCd" Name="Camera" Kind="InputPin" />
                 <Pin Id="Bkd9kbGMI54PiiIrjXIpS4" Name="Output" Kind="OutputPin" />
                 <Pin Id="RxfX05ukBEwNgzqq5qFZ5Y" Name="Position in World" Kind="OutputPin" />
                 <Pin Id="GztQMONCGZmQaAuY00OTC6" Name="Ray" Kind="OutputPin" />
+                <Pin Id="II7FjFuVIiXP1NWQEyA0Ii" Name="Position in Projection" Kind="OutputPin" IsHidden="true" />
+                <Pin Id="PdKlmKW8FQNL7HAZrjIHSf" Name="Position" Kind="OutputPin" IsHidden="true" />
                 <Pin Id="KHULXurOlcmQcQP2bKCNtC" Name="Left Pressed" Kind="OutputPin" />
                 <Pin Id="JOQ6VKr2bw4LiwAQNyhWZG" Name="Middle Pressed" Kind="OutputPin" />
                 <Pin Id="TYF3wibSWndMeoKyznNkFp" Name="Right Pressed" Kind="OutputPin" />
+                <Pin Id="BxYNBvjvLrdORVBBpH0HBX" Name="Extended 1 Pressed" Kind="OutputPin" IsHidden="true" />
+                <Pin Id="VxBvnkjro6KL57cljuvtUv" Name="Extended 2 Pressed" Kind="OutputPin" IsHidden="true" />
                 <Pin Id="R2rZmLRpQbWPkix2ju2DUn" Name="Mouse Wheel Delta" Kind="OutputPin" />
+                <Pin Id="T0LHuFfheSwLvZY8uaNXOr" Name="Surface Size" Kind="OutputPin" IsHidden="true" />
+                <Pin Id="HVFYsYixS7aOTM4JedXGt9" Name="Surface Aspect Ratio" Kind="OutputPin" IsHidden="true" />
+                <Pin Id="Bra5bHUHbvOOonrBkvxpQs" Name="Mouse Device" Kind="OutputPin" IsHidden="true" />
               </Node>
               <Node Bounds="113,830,85,19" Id="GLRecxeWaw3MooSkCIpSWp">
                 <p:NodeReference LastCategoryFullName="Stride" LastDependency="VL.Stride.vl">
@@ -9182,6 +9347,7 @@
                   <Choice Kind="ProcessAppFlag" Name="Group" />
                   <CategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                 </p:NodeReference>
+                <Pin Id="HYg1dHU6bCTOaXvpU0JzU0" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="TsyVTOEcoXyNcLUKCGQwaM" Name="Transformation" Kind="InputPin" />
                 <Pin Id="Rifj16MLs8sNhuiwaWxwO0" Name="Child" Kind="InputPin" />
                 <Pin Id="N7uFfBywVmFNDqZ7k2rxNF" Name="Child 2" Kind="InputPin" />
@@ -9194,8 +9360,11 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="HoldLatest" />
                 </p:NodeReference>
+                <Pin Id="DwWv4z5vIpELzHov2d1oVj" Name="Node Context" Kind="InputPin" IsHidden="true" />
+                <Pin Id="D66HPWu39bbPfi2v93p4uk" Name="Initial Result" Kind="InputPin" IsHidden="true" />
                 <Pin Id="Iti5RMkb8G2PoowEHmEeof" Name="Async Notifications" Kind="InputPin" />
                 <Pin Id="GOI9KUzNFDvQEx7gteivUd" Name="Reset" Kind="InputPin" />
+                <Pin Id="BAunf43YINUP1xhO5qFY3z" Name="Output" Kind="OutputPin" IsHidden="true" />
                 <Pin Id="PNQA5eYLvktMiyDfzJ9qVk" Name="Value" Kind="OutputPin" />
                 <Pin Id="ViMJMPRZv8iMibmVXamEgU" Name="On Data" Kind="OutputPin" />
               </Node>
@@ -9214,20 +9383,47 @@
                   <Choice Kind="ProcessAppFlag" Name="SceneWindow" />
                 </p:NodeReference>
                 <Pin Id="NCB1QskQt1FOyZq4lpv2tr" Name="Bounds" Kind="InputPin" DefaultValue="1036, 92, 372, 296" />
+                <Pin Id="H4hCbi6HSIoOgs5Fx7Op9U" Name="Bound to Document" Kind="InputPin" IsHidden="true" />
+                <Pin Id="AsMolZyHn4SNzg61J51d4G" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
+                <Pin Id="FKJfcmb5HKcL9eVQj4cYDU" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
+                <Pin Id="GYoEzo8tClxOfY8ULI3tpj" Name="Back Buffer Format" Kind="InputPin" IsHidden="true" />
+                <Pin Id="VSDT7xHT2vOPSNiHCYDO1V" Name="Depth Buffer Format" Kind="InputPin" IsHidden="true" />
+                <Pin Id="C120noXcvqVMQDxuyhCDJl" Name="Input Priority" Kind="InputPin" IsHidden="true" />
+                <Pin Id="OSKgOzrTXsHLerrUjbaWAo" Name="Node Context" Kind="InputPin" IsHidden="true" />
+                <Pin Id="RE6ysYISegcNB46IO5h6XQ" Name="Always On Top" Kind="InputPin" IsHidden="true" />
+                <Pin Id="TE6a0paEly4PTkZ3dFPW1b" Name="Extend Into Title Bar" Kind="InputPin" IsHidden="true" />
                 <Pin Id="FWXvCcvBAcdQWaB0sxiM9Y" Name="Input" Kind="InputPin" />
                 <Pin Id="T1TmLkmesYVM9ec772DAa7" Name="Camera" Kind="InputPin" />
                 <Pin Id="MO5ZuTp1dVyOa2zsw0eoEH" Name="Enable Default Camera" Kind="InputPin" DefaultValue="False" />
                 <Pin Id="GqPmbnjr8XVNtHyl1cUPsK" Name="Title" Kind="InputPin" DefaultValue="BadCropper" />
+                <Pin Id="TCHuCeetE1tNIPus7Cogy6" Name="Title Bar Interaction Width" Kind="InputPin" IsHidden="true" />
                 <Pin Id="GYKIX6SqmBoN5PZLzm0FfY" Name="Clear Color" Kind="InputPin" DefaultValue="0.5452943, 0.5452943, 0.5452943, 1" />
                 <Pin Id="Uhdnttz2S7VLwT68pYwK56" Name="Clear" Kind="InputPin" />
                 <Pin Id="Vb6i0Olyu8BOM2MokmEZAH" Name="Post Effects" Kind="InputPin" />
                 <Pin Id="NZ5AotsSLrpNHvCez2ATWS" Name="Enable Default Post Effects" Kind="InputPin" />
+                <Pin Id="SSTk2jk598sLdr34Uo2K6Y" Name="Render Group Mask" Kind="InputPin" IsHidden="true" />
+                <Pin Id="IQ4CKE8HyYsQCICCNXjZO0" Name="Commands" Kind="InputPin" IsHidden="true" />
                 <Pin Id="CrNjhgBL2tMLcm1yag69qE" Name="Enable Keyboard Shortcuts" Kind="InputPin" />
+                <Pin Id="DFo6Gk182UpLAY2Iq0UP8X" Name="Model Effect Name" Kind="InputPin" IsHidden="true" />
+                <Pin Id="DpyqrJNecFpMxJFKbX0Slk" Name="Additional Scene Renderers" Kind="InputPin" IsHidden="true" />
                 <Pin Id="Vyi7ZPAGhAZNxjXpUWLJnl" Name="Enabled" Kind="InputPin" />
+                <Pin Id="QUXUCdensInOpLiVdESbeP" Name="Input Source" Kind="InputPin" IsHidden="true" />
                 <Pin Id="RMDkw4VTUdyOUK6fXUds5W" Name="Present Interval" Kind="InputPin" />
                 <Pin Id="GDwfR4Tc5qqMd18TFt3mdO" Name="Output" Kind="OutputPin" />
                 <Pin Id="QiIcU4pBfmTPEatYBI22B0" Name="Client Bounds" Kind="OutputPin" />
                 <Pin Id="SnL0e7zj6NDOjPzxdt0ncX" Name="Input Source" Kind="OutputPin" />
+                <Pin Id="B2TIDzZ6jfdO2KcFnGvV2j" Name="MSAALevel" Kind="InputPin" IsHidden="true" />
+                <Pin Id="A9PKVrH70YuNRHwtlnWNXy" Name="MSAAResolver" Kind="InputPin" IsHidden="true" />
+                <Pin Id="Os6MQD7ckNkMdeBkvB1Jp6" Name="Light Shafts" Kind="InputPin" IsHidden="true" />
+                <Pin Id="NwDy7ABKmlzO3av2DHE3Sn" Name="VR Settings" Kind="InputPin" IsHidden="true" />
+                <Pin Id="DtS6BrY8UKSNSOlHyjNf9n" Name="Viewport Settings" Kind="InputPin" IsHidden="true" />
+                <Pin Id="B7sry1gAdB3LBQ5bCqfU4a" Name="Subsurface Scattering Blur Settings" Kind="InputPin" IsHidden="true" />
+                <Pin Id="DPqEm7QxdJPNH6SRAXGToY" Name="Bind Depth As Resource During Transparent Rendering" Kind="InputPin" IsHidden="true" />
+                <Pin Id="UEg7cxTvN9xPYHP9vvaB3p" Name="Present Call Intercept" Kind="InputPin" IsHidden="true" />
+                <Pin Id="GUZVrjztRFiN0ddiphi8VH" Name="Output Color Space" Kind="InputPin" IsHidden="true" />
+                <Pin Id="OPaYJ2wwDmEMAIi8mvdRrj" Name="Backbuffer Format" Kind="InputPin" IsHidden="true" />
+                <Pin Id="HJPNHTTmoDQN7X4DHIYF6F" Name="Back Buffer" Kind="OutputPin" IsHidden="true" />
+                <Pin Id="OHp2qaXUVP7QQ3ri8BdYo6" Name="Depth Buffer" Kind="OutputPin" IsHidden="true" />
               </Node>
               <Node Bounds="84,918,63,19" Id="U2zC6lP2pOkNoc4WrYa5j9">
                 <p:NodeReference LastCategoryFullName="Stride" LastDependency="VL.Stride.vl">
@@ -9235,8 +9431,10 @@
                   <Choice Kind="ProcessAppFlag" Name="RootScene" />
                   <CategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                 </p:NodeReference>
+                <Pin Id="ObYXqFb9AZYMjSG00m0grj" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="IkghjWwY7nwP2fHPcrQ1Dr" Name="Child" Kind="InputPin" />
                 <Pin Id="F3Fqbh8WVVoMa4Urtb4ASl" Name="Child 2" Kind="InputPin" />
+                <Pin Id="R2jHYhLlOI9PG3oLoJRevy" Name="Child Scenes" Kind="InputPin" IsHidden="true" />
                 <Pin Id="AYF2XisGaX8NuuewGxwZr1" Name="Enabled" Kind="InputPin" />
                 <Pin Id="AW2mFlRZqLHMyAS8IOk6vd" Name="Output" Kind="OutputPin" />
               </Node>
@@ -9245,9 +9443,13 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="OrthoCamera" />
                 </p:NodeReference>
+                <Pin Id="Mkm2sGwIr8NODZUrQfpZEy" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="J2dqdBdzS8kPKNi9xYop3r" Name="View Matrix" Kind="InputPin" />
                 <Pin Id="UdhX9UJrmiDMTdsdKzNZsT" Name="Orthographic Size" Kind="InputPin" />
                 <Pin Id="HUUx76mWstILpjftGDHPBe" Name="Output" Kind="OutputPin" />
+                <Pin Id="Rytg0ajsKjQNwJFz7HyJ6H" Name="Near Clip Plane" Kind="InputPin" IsHidden="true" />
+                <Pin Id="DqRUwOIWZsrLFhZv52DN6N" Name="Far Clip Plane" Kind="InputPin" IsHidden="true" />
+                <Pin Id="Dlwb86JknIOMZwHGtXxe0m" Name="Show Helper" Kind="InputPin" IsHidden="true" />
               </Node>
               <Pad Id="LQCMrUsCyW2LPtb3OJ9t9b" Comment="On Data" Bounds="422,240,35,35" ShowValueBox="true" isIOBox="true" />
               <Node Bounds="821,340,37,19" Id="Po99jFV4vFnOVBnxrvVYdL">
@@ -9264,6 +9466,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="TogEdge" />
                 </p:NodeReference>
+                <Pin Id="RUzRouDm3fqNpkv9XFS0hC" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="UwnfWMSdJOBPWU9qTr8NeH" Name="Value" Kind="InputPin" />
                 <Pin Id="EjkRpCffROgLi0Nl5ugUeV" Name="Up Edge" Kind="OutputPin" />
                 <Pin Id="LBEidHNDhflLfPrlQtO27d" Name="Down Edge" Kind="OutputPin" />
@@ -9273,6 +9476,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="FrameDifference" />
                 </p:NodeReference>
+                <Pin Id="BO3AsQvxXnLLh1WEErYdMr" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="OczCVz3XamRLPCXVjSkITO" Name="Value" Kind="InputPin" />
                 <Pin Id="Bbrqa9rjp2TM4cZaqIMjT3" Name="Result" Kind="OutputPin" />
               </Node>
@@ -9281,6 +9485,8 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="DebugTextRenderer" />
                 </p:NodeReference>
+                <Pin Id="BrAr7xtfLAeNqOokJMZFMO" Name="Node Context" Kind="InputPin" IsHidden="true" />
+                <Pin Id="RMXMsyX1MnWNvmb01pSTQW" Name="Max Character Count" Kind="InputPin" IsHidden="true" />
                 <Pin Id="UEy6gtj4xoINxKH3V08YV5" Name="Transformation" Kind="InputPin" />
                 <Pin Id="Vtv8PpuOi8sPsyNL0aAM99" Name="Text" Kind="InputPin" DefaultValue="Select a Mapping to set its cropping" />
                 <Pin Id="AH5eLbllbeWMDB1zts6e9h" Name="Position" Kind="InputPin" />
@@ -9296,6 +9502,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="RenderEntity" />
                 </p:NodeReference>
+                <Pin Id="K3KdNE35lskNVz3eM1Lhti" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="Prx1fo0RVISOMql5yLnKdD" Name="Transformation" Kind="InputPin" />
                 <Pin Id="STKmt4EUmsuL7ZJQAi4HYK" Name="Input" Kind="InputPin" />
                 <Pin Id="FADoBEZS9v5N3DoR3SI449" Name="Render Stage" Kind="InputPin" />
@@ -9315,6 +9522,7 @@
                   <CategoryReference Kind="Category" Name="Windowing" />
                   <Choice Kind="ProcessAppFlag" Name="SetWindowState" />
                 </p:NodeReference>
+                <Pin Id="VwufpwUGfUhPyuJtOZ17SO" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="NNWs69z4DkyNjTHGCfd7HG" Name="Input" Kind="InputPin" />
                 <Pin Id="S1LOlHjpxVtP5jpQs4AvB8" Name="Resizeable" Kind="InputPin" />
                 <Pin Id="MhyQTdC0F0AOG1WWq3GyJH" Name="Mouse Visible" Kind="InputPin" />
@@ -9333,6 +9541,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="TogEdge" />
                 </p:NodeReference>
+                <Pin Id="AoUImI2xwI8QMjFwj12awu" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="OlQDMDry1yfPCYiSnavvOb" Name="Value" Kind="InputPin" />
                 <Pin Id="EyeJ5nnlQgdNx30ffge4us" Name="Up Edge" Kind="OutputPin" />
                 <Pin Id="Qe4ZBW9HqQgMUijlB9Sq4f" Name="Down Edge" Kind="OutputPin" />
@@ -9350,6 +9559,9 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="MonoFlop" />
                 </p:NodeReference>
+                <Pin Id="T7lmrnIiFkvOocjciDCmtZ" Name="Node Context" Kind="InputPin" IsHidden="true" />
+                <Pin Id="PP9LEP9LmbIP35GuBCNClz" Name="Clock" Kind="InputPin" IsHidden="true" />
+                <Pin Id="C4ZZw5wXzLlQD8xmu5jcrL" Name="New Clock" Kind="InputPin" IsHidden="true" />
                 <Pin Id="TON8thhkJlYOtPIW4rhNfV" Name="Set" Kind="InputPin" />
                 <Pin Id="NtOQfQvcV6fNurXYPHjQKK" Name="Time" Kind="InputPin" />
                 <Pin Id="UwtRxDmGNa2POvIsKuoH3S" Name="Retriggerable" Kind="InputPin" />
@@ -9444,6 +9656,7 @@
                     <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                     <Choice Kind="ProcessAppFlag" Name="CropAndMap" />
                   </p:NodeReference>
+                  <Pin Id="V0PYmnG2e7uONldHdvhYXW" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="Go8lVC2WoewNkPqBpZz0pV" Name="Texture" Kind="InputPin" />
                   <Pin Id="HdNyfeY3GzNLjPhVonBy86" Name="Crop" Kind="InputPin" />
                   <Pin Id="VBaOYcnr5oiL74A7x0FoL0" Name="Screen Space Points" Kind="InputPin" />
@@ -9454,6 +9667,7 @@
                   <p:NodeReference LastCategoryFullName="Mapping.BadMapper" LastDependency="VL.BadMapper.vl">
                     <Choice Kind="ProcessNode" Name="FourPointEditor" />
                   </p:NodeReference>
+                  <Pin Id="GWZ5vG4rSqlNAu4XcN6AGQ" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="Q8fG6HOGvJKOLl9nFWvyUt" Name="Initial Points" Kind="InputPin" />
                   <Pin Id="HZjajFsg9vLMGlIjLeSD8t" Name="Snap" Kind="InputPin" />
                   <Pin Id="M0ei8lMGKA2PjnHmD4rAZd" Name="Pointer" Kind="InputPin" />
@@ -9470,6 +9684,7 @@
                   <p:NodeReference LastCategoryFullName="Mapping.BadMapper" LastDependency="VL.BadMapper.vl">
                     <Choice Kind="ProcessNode" Name="FourPointView" />
                   </p:NodeReference>
+                  <Pin Id="IEGjC9dIrn9MYhjijVRRWm" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="GD4iO4hQpO3QNrJuIMzlTN" Name="Enabled" Kind="InputPin" />
                   <Pin Id="AWPKHxoMlEDLXFEUnWpNhP" Name="Points" Kind="InputPin" />
                   <Pin Id="PxFVRBc7K0FOk1i49RKfUs" Name="Radius" Kind="InputPin" />
@@ -9485,6 +9700,7 @@
                     <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                     <Choice Kind="ProcessNode" Name="RectangleEditor" />
                   </p:NodeReference>
+                  <Pin Id="IfhvZIDmWZkMAk7dTmM3kD" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="RdnxKu5d7OMPETYd9mdgLD" Name="Initial Rectangle" Kind="InputPin" />
                   <Pin Id="RjQFaZ2VxUVPHXLEASo6V1" Name="Pointer" Kind="InputPin" />
                   <Pin Id="U16EBw9vQF2OEHnTcdQthx" Name="Offset" Kind="InputPin" />
@@ -9499,6 +9715,7 @@
                   <p:NodeReference LastCategoryFullName="Mapping.BadMapper" LastDependency="VL.BadMapper.vl">
                     <Choice Kind="ProcessNode" Name="RectangleView" />
                   </p:NodeReference>
+                  <Pin Id="Rn2Z8O4kwm6NiGhOnSmrDg" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="IWFdRy4x5MDMq08ECrKNy8" Name="Is Circle" Kind="InputPin" />
                   <Pin Id="TTvzzYggO48QKYuIUi4iiD" Name="Rectangle" Kind="InputPin" />
                   <Pin Id="UD2NQejivwQPiCEa3pqHG1" Name="Circle Rotation" Kind="InputPin" />
@@ -9624,11 +9841,19 @@
                       <p:OuterCategoryReference Kind="Category" Name="Textures" NeedsToBeDirectParent="true" />
                     </CategoryReference>
                   </p:NodeReference>
+                  <Pin Id="QoaHifuI4nvQCENTK0nJ13" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="OGIg1oFU4nGML1lNzJP5bZ" Name="Input" Kind="InputPin" />
                   <Pin Id="MxIWKC97fGiLeeChknlvFD" Name="Top Left" Kind="InputPin" />
                   <Pin Id="DIpGWU40IV3N3xaPzlFHDy" Name="Size" Kind="InputPin" DefaultValue="107, 107" />
+                  <Pin Id="AjbSvkQMjHvLeIe9PiMwIO" Name="Output Size" Kind="InputPin" IsHidden="true" />
                   <Pin Id="R5VCq0gMqUvPE9SzBoc2G0" Name="Mode" Kind="InputPin" />
+                  <Pin Id="PqAKh29Z9cIP1rnqdkMNEk" Name="Point Sampler" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="GFaBk6WF3lDN49sWe0XtGI" Name="Linear Sampler" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="QVN6YPZ2b1AMJZYiBoK6Mc" Name="Output Format" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="OwAtrPjvebnMNvhDDvJyfp" Name="Render Format" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="VuwoDilouMSOa7cd2Wn1tK" Name="Output Texture" Kind="InputPin" IsHidden="true" />
                   <Pin Id="SriS8EBqwRuQSkmaKYsf65" Name="Apply" Kind="InputPin" />
+                  <Pin Id="I8eTIHDM1tgPI6jDI4rh8x" Name="State Output" Kind="OutputPin" IsHidden="true" />
                   <Pin Id="NI0bjWP0Vp2NExgxpdzi3M" Name="Output" Kind="OutputPin" />
                 </Node>
                 <ControlPoint Id="Mfkn3BBYA5GMAwxtcgs4Gd" Bounds="117,107" />
@@ -9639,6 +9864,8 @@
                     <Choice Kind="ProcessAppFlag" Name="Try" />
                   </p:NodeReference>
                   <ControlPoint Id="LurKOxDD5QSO6EEUhmOKcJ" Bounds="586,657" Alignment="Bottom" />
+                  <Pin Id="EpDJWuKANJAOA6JXGPHZfN" Name="Node Context" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="OUy4ChahRMlPHWuJkptaHV" Name="User Exceptions Channel" Kind="InputPin" IsHidden="true" />
                   <Pin Id="Lhu8qE0Oxf0QTZAQsoFiVc" Name="Stick To Last Valid Outputs" Kind="InputPin" />
                   <Pin Id="FrUW0e36R6ZLLf2HeMCzpS" Name="Reset Region On Failure" Kind="InputPin" />
                   <Pin Id="BgTrbdH9t3hMUDUhL9RLPD" Name="Success" Kind="OutputPin" />
@@ -9664,7 +9891,9 @@
                       <Pin Id="RFNj5K2Bi1KLU8qDAfxXX8" Name="Output" Kind="OutputPin" />
                       <Pin Id="Od1hXqsFWeONRVMIBLqmYK" Name="Success" Kind="OutputPin" />
                     </Node>
+                    <Patch Id="RiITXtPtir0Lp5GNxcSpOB" Name="Dispose" />
                   </Patch>
+                  <Pin Id="QSeiGjzyJzENR02UjIZum2" Name="Warn" Kind="InputPin" />
                 </Node>
                 <ControlPoint Id="Hlmd5mYOh8rNAcGuPrLMF9" Bounds="303,69" />
                 <Node Bounds="286,472,34,26" Id="RAAW9OhqDpULoUvrWZzMXC">
@@ -9931,6 +10160,7 @@
                     <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                     <Choice Kind="ProcessAppFlag" Name="MeshRenderer" />
                   </p:NodeReference>
+                  <Pin Id="OjpmRto1K4WPPpSAh6VZyZ" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="LkDBHRPTq2WNXiuDU9SscD" Name="Effect Instance" Kind="InputPin" />
                   <Pin Id="AeHXKh91h0fQSXB7JOpTja" Name="Blend State" Kind="InputPin" />
                   <Pin Id="UpfwTIQ7ob9OdWDwr3STn4" Name="Rasterizer State" Kind="InputPin" />
@@ -9969,6 +10199,7 @@
                         <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                         <Choice Kind="ProcessAppFlag" Name="TextureAspectRatio" />
                       </p:NodeReference>
+                      <Pin Id="Ig05wBVCcVmNN1FWJzL4q5" Name="Node Context" Kind="InputPin" IsHidden="true" />
                       <Pin Id="Ft6yHZBVakcMkGsFJjolbG" Name="Texture" Kind="InputPin" />
                       <Pin Id="A8aPGQ4p4uNOT8jwAHBkn3" Name="Transformation" Kind="InputPin" />
                       <Pin Id="MCVgPXw0FYrNwvATuePdW0" Name="Aspect Ratio Correction Mode" Kind="InputPin" />
@@ -10065,12 +10296,14 @@
                         <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                         <Choice Kind="ProcessAppFlag" Name="DynamicMesh" />
                       </p:NodeReference>
+                      <Pin Id="TBpSrBWS8YaQNWzb6eegBy" Name="Node Context" Kind="InputPin" IsHidden="true" />
                       <Pin Id="EAEVlDbkwGjOw9ChzNbbhJ" Name="Data" Kind="InputPin" />
                       <Pin Id="BiWg8XjxMVzNN2aYz9gDoQ" Name="Update Buffer" Kind="InputPin" />
                       <Pin Id="NKPGQTOF4ZFOSeTZ7Walp9" Name="Vertex Declaration" Kind="InputPin" />
                       <Pin Id="MNO7melXLymQcCvm0m2awc" Name="Topology" Kind="InputPin" />
                       <Pin Id="VWVWaxDlvuBOM2IeEiHrGq" Name="Bounding Box" Kind="InputPin" />
                       <Pin Id="O5sonYQJrAiNo8AyryqRQv" Name="Output" Kind="OutputPin" />
+                      <Pin Id="D3s6pkieg5OPyoofppZ7xe" Name="Force Update" Kind="InputPin" IsHidden="true" />
                     </Node>
                     <Node Bounds="953,488,92,19" Id="Ez9XM7ZB84iMhjjh5MDBe2">
                       <p:NodeReference LastCategoryFullName="Stride.API.Graphics.VertexDeclaration" LastDependency="VL.Stride.vl">
@@ -10078,6 +10311,7 @@
                         <Choice Kind="ProcessAppFlag" Name="Pos3Norm3Tex2" />
                       </p:NodeReference>
                       <Pin Id="JUfRg2kEe9pOl4hxZPLrym" Name="Output" Kind="OutputPin" />
+                      <Pin Id="SJ8Os7IIdgyMc4zglz3phJ" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     </Node>
                     <Pad Id="H7R4phVh8o5OeJEpeCuxgO" Comment="" Bounds="1061,499,152,15" ShowValueBox="true" isIOBox="true" Value="TriangleList">
                       <p:TypeAnnotation LastCategoryFullName="Stride.API.Graphics" LastDependency="VL.Stride.vl">
@@ -10693,6 +10927,7 @@
                         <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                         <Choice Kind="ProcessAppFlag" Name="TogEdge" />
                       </p:NodeReference>
+                      <Pin Id="AA8j1HUV2tLQVU3Yk0iQ4T" Name="Node Context" Kind="InputPin" IsHidden="true" />
                       <Pin Id="VS3Be0hqZsAOUl694976xD" Name="Value" Kind="InputPin" />
                       <Pin Id="N7SknDBZHKXMcXO870lVvt" Name="Up Edge" Kind="OutputPin" />
                       <Pin Id="NHvRHdw2qjzM8AGxFHgZAg" Name="Down Edge" Kind="OutputPin" />
@@ -10702,6 +10937,7 @@
                         <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                         <Choice Kind="ProcessAppFlag" Name="FlipFlop" />
                       </p:NodeReference>
+                      <Pin Id="Hoh1LJU549GNBOiriPxZn4" Name="Node Context" Kind="InputPin" IsHidden="true" />
                       <Pin Id="UZ2BEEuQqmKNsINYyqw69t" Name="Set" Kind="ApplyPin" />
                       <Pin Id="TXIz4YpsEOeM5MNNVl1Ek4" Name="Reset" Kind="ApplyPin" />
                       <Pin Id="DJjcW4Ex9Q8LDaSDE8irtf" Name="State" Kind="OutputPin" />
@@ -10835,6 +11071,7 @@
                     <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                     <Choice Kind="ProcessAppFlag" Name="TogEdge" />
                   </p:NodeReference>
+                  <Pin Id="VpijOXSWfykOw5N1gIWx1z" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="IDsF0vdDGHiPpn1fLpkpqI" Name="Value" Kind="InputPin" />
                   <Pin Id="SVyuB2ykuETOZatR6Zqqa3" Name="Up Edge" Kind="OutputPin" />
                   <Pin Id="Ay1KzGP3rzCMbjAQPdKvv9" Name="Down Edge" Kind="OutputPin" />
@@ -10844,6 +11081,7 @@
                     <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                     <Choice Kind="ProcessAppFlag" Name="FlipFlop" />
                   </p:NodeReference>
+                  <Pin Id="C1RSbb6wy5uOCN90IfOObB" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="LCpZYZFeSA7P8bI02MmaCC" Name="Set" Kind="ApplyPin" />
                   <Pin Id="Rl5zDxtsPGPLglaPA2jHyZ" Name="Reset" Kind="ApplyPin" />
                   <Pin Id="JrfVCer0AD3MtSDvCPZxYF" Name="State" Kind="OutputPin" />
@@ -11132,6 +11370,7 @@
                       <p:OuterCategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                     </CategoryReference>
                   </p:NodeReference>
+                  <Pin Id="U1JMQo7XN6TPWUi38Iqx7c" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="Fxiw4qguKDcNy7X2rOGbo1" Name="Input" Kind="InputPin" />
                   <Pin Id="BBXKoteEUUAQOUUSeR5GSe" Name="Output" Kind="StateOutputPin" />
                 </Node>
@@ -11140,6 +11379,7 @@
                     <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                     <Choice Kind="ProcessAppFlag" Name="LineRenderer" />
                   </p:NodeReference>
+                  <Pin Id="C5v6qTQzndeOjWj0EokyPQ" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="LeCPzWByGRTOn9JsZabURe" Name="Transformation" Kind="InputPin" />
                   <Pin Id="Jc7ZB9zsg07LGSgcHCHBEq" Name="Vertices" Kind="InputPin" />
                   <Pin Id="HFXjpyVgNiGO3M7PMLOI1B" Name="Colors" Kind="InputPin" />
@@ -11155,6 +11395,7 @@
                       <p:OuterCategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                     </CategoryReference>
                   </p:NodeReference>
+                  <Pin Id="ALksBTVTfE9MJA2mLSdMge" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="JLZuwsjdyTYPgqTZO2DIlW" Name="Input" Kind="InputPin" />
                   <Pin Id="HKPemIJ4q26MYgtDa4PSJi" Name="Input 2" Kind="InputPin" />
                   <Pin Id="PjIksS7pDtpMxsCjaDQ4nv" Name="Output" Kind="OutputPin" />
@@ -11191,6 +11432,7 @@
                         <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                         <Choice Kind="ProcessAppFlag" Name="CircleRenderer" />
                       </p:NodeReference>
+                      <Pin Id="HqaqpzJZs5mNhQAXmtnHhN" Name="Node Context" Kind="InputPin" IsHidden="true" />
                       <Pin Id="ChqPTPiZ2C3QFNvko0zWKw" Name="Transformation" Kind="InputPin" />
                       <Pin Id="OQbY3q5iggOLxIga5sMJro" Name="Circle" Kind="InputPin" />
                       <Pin Id="T5XZJexddCqQT8EiLuvozw" Name="Color" Kind="InputPin" />
@@ -11367,6 +11609,7 @@
                     <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                     <Choice Kind="ProcessAppFlag" Name="TogEdge" />
                   </p:NodeReference>
+                  <Pin Id="Np4kc8asPNsQFYRXfGUHXV" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="KnUsMNBxyv8PAgmtUcrvzG" Name="Value" Kind="InputPin" />
                   <Pin Id="CY4G2SVMSgNLJolue42peN" Name="Up Edge" Kind="OutputPin" />
                   <Pin Id="FH0vUlblWfDM9yKPbUF53C" Name="Down Edge" Kind="OutputPin" />
@@ -11376,6 +11619,7 @@
                     <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                     <Choice Kind="ProcessAppFlag" Name="FlipFlop" />
                   </p:NodeReference>
+                  <Pin Id="K0l6r3AXTkdNYcjyXYcgZh" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="StytGh6tVL2LQ0OzNrjETq" Name="Set" Kind="ApplyPin" />
                   <Pin Id="CzT6vcz8N8DMW4n41oC116" Name="Reset" Kind="ApplyPin" />
                   <Pin Id="U8d2Gcf58JJL8l30Qqched" Name="State" Kind="OutputPin" />
@@ -11385,6 +11629,7 @@
                     <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                     <Choice Kind="ProcessAppFlag" Name="FourPointEditor" />
                   </p:NodeReference>
+                  <Pin Id="RmNsMR9E21JLXA2jdMNk5c" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="JREv2STaabwMANzbaajibK" Name="Initial Points" Kind="InputPin" />
                   <Pin Id="OGR1JzSYv06LQ8UCUOH2Tc" Name="Snap" Kind="InputPin" />
                   <Pin Id="LG5OzsLVxmBNDZceNwoUNO" Name="Pointer" Kind="InputPin" />
@@ -11430,6 +11675,8 @@
                     <Choice Kind="ProcessAppFlag" Name="Try" />
                   </p:NodeReference>
                   <ControlPoint Id="TSWjQ6e6J1CPp0Fv3rKDpf" Bounds="620,718" Alignment="Bottom" />
+                  <Pin Id="FdWTpIWXCLzOwq8hr2KsyN" Name="Node Context" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="Pw9wKVcxlGhLzzr8sK3Iwq" Name="User Exceptions Channel" Kind="InputPin" IsHidden="true" />
                   <Pin Id="QiuyPRyztahNNHG4idM8C7" Name="Stick To Last Valid Outputs" Kind="InputPin" />
                   <Pin Id="SnfC7yzU767O9BKFgnZ5nF" Name="Reset Region On Failure" Kind="InputPin" />
                   <Pin Id="CRx3fIgAbGkLTVBe9InjT9" Name="Success" Kind="OutputPin" />
@@ -11507,6 +11754,7 @@
                         <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                         <Choice Kind="ProcessAppFlag" Name="LTP" />
                       </p:NodeReference>
+                      <Pin Id="CddxhdQ26xTLgrlIwmgpqv" Name="Node Context" Kind="InputPin" IsHidden="true" />
                       <Pin Id="UOa6kgVim7pQJ3NiBGnjN1" Name="Initial Value" Kind="InputPin" />
                       <Pin Id="U2OrtlB4GPkOGT5X1a39qy" Name="Value" Kind="InputPin" />
                       <Pin Id="NinWoplm7aJPWphR4Zk53a" Name="Value 2" Kind="InputPin" />
@@ -11518,6 +11766,7 @@
                         <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                         <Choice Kind="ProcessAppFlag" Name="LTP" />
                       </p:NodeReference>
+                      <Pin Id="OdNxw8R0QvvQH8lj2WrbE6" Name="Node Context" Kind="InputPin" IsHidden="true" />
                       <Pin Id="Sk8WbKzcG3JPsOkJPpvpyQ" Name="Initial Value" Kind="InputPin" />
                       <Pin Id="U7IfF6hGzEiOQno97xY9s5" Name="Value" Kind="InputPin" />
                       <Pin Id="HrdWWG57uIuOZasTVtnjoi" Name="Value 2" Kind="InputPin" />
@@ -11529,6 +11778,7 @@
                         <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                         <Choice Kind="ProcessAppFlag" Name="LTP" />
                       </p:NodeReference>
+                      <Pin Id="RLoJdCcqWMaQdAEnHslBUC" Name="Node Context" Kind="InputPin" IsHidden="true" />
                       <Pin Id="JQqJJZevRUcN3hnPJtDXq0" Name="Initial Value" Kind="InputPin" />
                       <Pin Id="VhdTfxSVs50OajD8aOLFjy" Name="Value" Kind="InputPin" />
                       <Pin Id="EDuiA0MXF4iMbmuwutrs1n" Name="Value 2" Kind="InputPin" />
@@ -11540,19 +11790,23 @@
                         <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                         <Choice Kind="ProcessAppFlag" Name="LTP" />
                       </p:NodeReference>
+                      <Pin Id="E7q1DyNWKUkMRH6YzhBhj8" Name="Node Context" Kind="InputPin" IsHidden="true" />
                       <Pin Id="UFCiCb9eEFAQKE2ntRvE00" Name="Initial Value" Kind="InputPin" />
                       <Pin Id="DfiehWhRy7rQMy2iCZYlTN" Name="Value" Kind="InputPin" />
                       <Pin Id="NZF0sRONtqWOe1k2itZosW" Name="Value 2" Kind="InputPin" />
                       <Pin Id="MJlNXRWiiiWP0hIDjjK0Cq" Name="Value 3" Kind="InputPin" />
                       <Pin Id="DGfh1FDFqKENt7CIiKVfnK" Name="Value" Kind="OutputPin" />
                     </Node>
+                    <Patch Id="NdhnnL2QLN4OKTr2IPN87f" Name="Dispose" />
                   </Patch>
+                  <Pin Id="LLa3rRv0vt3OjGsz4WlBti" Name="Warn" Kind="InputPin" />
                 </Node>
                 <Node Bounds="780,341,56,19" Id="AwwQAgRnhYeNejJdaWr6iB">
                   <p:NodeReference LastCategoryFullName="Control" LastDependency="VL.CoreLib.vl">
                     <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                     <Choice Kind="ProcessAppFlag" Name="TogEdge" />
                   </p:NodeReference>
+                  <Pin Id="D9Z3TmedCHaOamSdjCE1cm" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="NA1mbv0owbeORV5OPNEvme" Name="Value" Kind="InputPin" />
                   <Pin Id="PnPPYmdUVlHL8WYcIZeFXy" Name="Up Edge" Kind="OutputPin" />
                   <Pin Id="LL0GdX8KfxlLIzghxG3cpk" Name="Down Edge" Kind="OutputPin" />
@@ -11708,6 +11962,7 @@
                     <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                     <Choice Kind="ProcessAppFlag" Name="RectangleRenderer" />
                   </p:NodeReference>
+                  <Pin Id="T78Ic3RSxYQLenx8Km83OB" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="Kxr2uNFjm8MLVX0y8MzR74" Name="Transformation" Kind="InputPin" />
                   <Pin Id="J7DmzbvW3gNLRXbDikzrzT" Name="Rectangle" Kind="InputPin" />
                   <Pin Id="LTxCyCpZmj0MA1JlGVxUAL" Name="Color" Kind="InputPin" />
@@ -11724,6 +11979,7 @@
                       <p:OuterCategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                     </CategoryReference>
                   </p:NodeReference>
+                  <Pin Id="KoHzxzZOIwDOAfkbnqWIzL" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="Cr72tPgn5mBNPYKw6VqPnU" Name="Input" Kind="InputPin" />
                   <Pin Id="PbYzPVBtDIKLx4nx8lN9jg" Name="Input 2" Kind="InputPin" />
                   <Pin Id="NTsbcFi1erRNiEHiwADMy8" Name="Output" Kind="OutputPin" />
@@ -11759,6 +12015,7 @@
                             <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                             <Choice Kind="ProcessAppFlag" Name="CircleRenderer" />
                           </p:NodeReference>
+                          <Pin Id="E0WwI678D0aOqpNaxG2YpD" Name="Node Context" Kind="InputPin" IsHidden="true" />
                           <Pin Id="PE978ZwH4VuOZG1EFYZfPS" Name="Transformation" Kind="InputPin" />
                           <Pin Id="AY1VbrH4vxeP7AQYsgLJKZ" Name="Circle" Kind="InputPin" />
                           <Pin Id="AWIZEUI6Ru0MSjEVAhbCCD" Name="Color" Kind="InputPin" />
@@ -11809,6 +12066,7 @@
                           <p:OuterCategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                         </CategoryReference>
                       </p:NodeReference>
+                      <Pin Id="UtQ5gLoholbMfJ4xEOPIUJ" Name="Node Context" Kind="InputPin" IsHidden="true" />
                       <Pin Id="RmORIzNKDjcN1mhHHZLb0u" Name="Input" Kind="InputPin" />
                       <Pin Id="Gw7acduXKCUP0CJwOsIH44" Name="Output" Kind="StateOutputPin" />
                     </Node>
@@ -11821,6 +12079,7 @@
                     <Choice Kind="ProcessAppFlag" Name="CircleRenderer" />
                     <CategoryReference Kind="Category" Name="Meshes" NeedsToBeDirectParent="true" />
                   </p:NodeReference>
+                  <Pin Id="JnXmxntT1LqNDqRAUYt2e4" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="DD6kdt7wHBlLU2boQQujOP" Name="Transformation" Kind="InputPin" />
                   <Pin Id="AatBXCap2ZEQHuoNawUTmM" Name="Circle" Kind="InputPin" />
                   <Pin Id="N1YB2IIhvtyMG4WDb63uXi" Name="Color" Kind="InputPin" />
@@ -11991,6 +12250,7 @@
                     <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                     <Choice Kind="ProcessAppFlag" Name="MeshRenderer" />
                   </p:NodeReference>
+                  <Pin Id="DGjPdoKC6MhL3DUOWOlzNu" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="H2KlRsZ3ZgML4caKtRn86k" Name="Effect Instance" Kind="InputPin" />
                   <Pin Id="ERLhh97GeVaLUOps57T5MH" Name="Blend State" Kind="InputPin" />
                   <Pin Id="Qs0TJDtCcTlOyDTVTVvQsP" Name="Rasterizer State" Kind="InputPin" />
@@ -12029,6 +12289,7 @@
                         <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                         <Choice Kind="ProcessAppFlag" Name="TextureAspectRatio" />
                       </p:NodeReference>
+                      <Pin Id="NvgeVXi1DedQAAkHtnqWZi" Name="Node Context" Kind="InputPin" IsHidden="true" />
                       <Pin Id="A0PeAX8Rd3tLl3FK6nznPH" Name="Texture" Kind="InputPin" />
                       <Pin Id="MDfXYva00PwL6kvjQtERs5" Name="Transformation" Kind="InputPin" />
                       <Pin Id="PgYfo2cxJ2SQMy2L8k4WGa" Name="Aspect Ratio Correction Mode" Kind="InputPin" />
@@ -12212,6 +12473,7 @@
                     <Choice Kind="OperationCallFlag" Name="Split" />
                   </p:NodeReference>
                   <Pin Id="De4fxSgxMp1Pw2T0LMGWo9" Name="Input" Kind="StateInputPin" />
+                  <Pin Id="I2MHNcavaB7NynL2EwDMbF" Name="Output" Kind="OutputPin" IsHidden="true" />
                   <Pin Id="V2ajtjw2SNoPXELIcOZr4F" Name="Position" Kind="OutputPin" />
                   <Pin Id="RgwQG4tm1NtPZsWIDmKquW" Name="Locked" Kind="OutputPin" />
                   <Pin Id="Ex0f69pgMZdLdbdMVgxWZC" Name="Selected" Kind="OutputPin" />
@@ -12228,6 +12490,7 @@
                       <p:OuterCategoryReference Kind="Category" Name="Skia" NeedsToBeDirectParent="true" />
                     </CategoryReference>
                   </p:NodeReference>
+                  <Pin Id="MPAzuq8XCWlOeUUFEybJyo" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="QZIHRSvbYyzP4SNK6OzsLa" Name="Position" Kind="InputPin" />
                   <Pin Id="GU6yvprIkPNMRNlkqnSMLi" Name="Radius" Kind="InputPin" DefaultValue="0.03" />
                   <Pin Id="V28APjajX51PUfqVFJN4Bz" Name="Anchor" Kind="InputPin" />
@@ -12253,6 +12516,7 @@
                       <p:OuterCategoryReference Kind="Category" Name="Skia" NeedsToBeDirectParent="true" />
                     </CategoryReference>
                   </p:NodeReference>
+                  <Pin Id="IFrX28yERzwMVFTdHpoIVV" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="NVVB9IO1rbXOjdp8xt0Wu2" Name="Input" Kind="InputPin" />
                   <Pin Id="QrBPfAqZR9nNroEE03Ar5b" Name="Color" Kind="InputPin" DefaultValue="0, 0.5019608, 0, 1" />
                   <Pin Id="K7h7FGyUDTaNMEECQwTcAF" Name="Shader" Kind="InputPin" />
@@ -12281,6 +12545,7 @@
                     <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                     <Choice Kind="ProcessAppFlag" Name="Stroke" />
                   </p:NodeReference>
+                  <Pin Id="M6GOgINRzmCP9RbUQRnP0A" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="JZzRmwshTyvNO1yMPR5Hvc" Name="Input" Kind="InputPin" />
                   <Pin Id="Q0CNDLgugSBMyIKdbpnHXT" Name="Color" Kind="InputPin" />
                   <Pin Id="QstsmytgmfiNArFsTeYt9e" Name="Stroke Width" Kind="InputPin" />
@@ -12349,6 +12614,7 @@
                     <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                     <Choice Kind="ProcessAppFlag" Name="MeshRenderer" />
                   </p:NodeReference>
+                  <Pin Id="KaJL1btzNvcLxfOMPaaDsS" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="JsOrtLjKe33P4F7fJmemlI" Name="Effect Instance" Kind="InputPin" />
                   <Pin Id="TSNQJ7FFwKMOFjLsmU3W4q" Name="Blend State" Kind="InputPin" />
                   <Pin Id="ViMUUTDoYmjNjbJIKyVMDF" Name="Rasterizer State" Kind="InputPin" />
@@ -12387,6 +12653,7 @@
                         <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                         <Choice Kind="ProcessAppFlag" Name="TextureAspectRatio" />
                       </p:NodeReference>
+                      <Pin Id="TFfvPrvIdRoNmBTNX3UohU" Name="Node Context" Kind="InputPin" IsHidden="true" />
                       <Pin Id="BseAbv8c3TVMTbJ9pDipMk" Name="Texture" Kind="InputPin" />
                       <Pin Id="CjhZeXqiZh6Pl6xO1FMcTA" Name="Transformation" Kind="InputPin" />
                       <Pin Id="K2rKK5HZEmCPm2ILOKxnFl" Name="Aspect Ratio Correction Mode" Kind="InputPin" />
@@ -12479,12 +12746,14 @@
                         <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                         <Choice Kind="ProcessAppFlag" Name="DynamicMesh" />
                       </p:NodeReference>
+                      <Pin Id="GcuOUf1BY3oLZx4GzEtdIx" Name="Node Context" Kind="InputPin" IsHidden="true" />
                       <Pin Id="DS8gcBZCZCCPJHv4GJBk2f" Name="Data" Kind="InputPin" />
                       <Pin Id="FoEPKhmcPCsQHr8OqWW2Qq" Name="Update Buffer" Kind="InputPin" />
                       <Pin Id="BVJXtbsIxTEN5K4Y8CpL9Q" Name="Vertex Declaration" Kind="InputPin" />
                       <Pin Id="CTjKOVved9rOBlTcY5RJO9" Name="Topology" Kind="InputPin" />
                       <Pin Id="HQLXvMMaGOZPUKjulzFe3H" Name="Bounding Box" Kind="InputPin" />
                       <Pin Id="AZItaK6xDJ4NqRh1KrCL75" Name="Output" Kind="OutputPin" />
+                      <Pin Id="CMeNRX8Hn67NeC4z7Vs8ly" Name="Force Update" Kind="InputPin" IsHidden="true" />
                     </Node>
                     <Node Bounds="966,346,92,19" Id="D9FTWkbRUy2P04MApNxAyO">
                       <p:NodeReference LastCategoryFullName="Stride.API.Graphics.VertexDeclaration" LastDependency="VL.Stride.vl">
@@ -12492,6 +12761,7 @@
                         <Choice Kind="ProcessAppFlag" Name="Pos3Norm3Tex2" />
                       </p:NodeReference>
                       <Pin Id="FGjcrCobYTqMZghZzXtzyJ" Name="Output" Kind="OutputPin" />
+                      <Pin Id="IBvKz6pxLjbLYaqJPddyNA" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     </Node>
                     <Pad Id="ElIyLlccXxULTzuajmdjuc" Comment="" Bounds="988,379,152,15" ShowValueBox="true" isIOBox="true" Value="TriangleList">
                       <p:TypeAnnotation LastCategoryFullName="Stride.API.Graphics" LastDependency="VL.Stride.vl">
@@ -12567,6 +12837,7 @@
                     <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                     <Choice Kind="ProcessAppFlag" Name="OnOpen" />
                   </p:NodeReference>
+                  <Pin Id="Axwn9aNmc4qP9uM8tyDz3q" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="LhuaUpEgJtjNeuyNfyVd76" Name="Simulate" Kind="InputPin" DefaultValue="False" />
                   <Pin Id="HGBB4cNaGRNNEqCvGI4zxW" Name="Output" Kind="OutputPin" />
                 </Node>
@@ -12675,6 +12946,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="SkiaRenderer" />
                 </p:NodeReference>
+                <Pin Id="QHqD5tbMJsTMgimchaucbO" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="NtP7xt6tnmcQV4kFrPBSyJ" Name="Input" Kind="InputPin" />
                 <Pin Id="UVbVRv3cmh7NJCkj2UFj1S" Name="Space" Kind="InputPin" />
                 <Pin Id="I6vmBlggkplOSDJuX6AnPZ" Name="Output" Kind="OutputPin" />
@@ -12684,6 +12956,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="DrawPath" />
                 </p:NodeReference>
+                <Pin Id="REWAwn2qaXhQJ59UiybTJr" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="QPgCcNbwbunPThYc6IyZoj" Name="Path" Kind="InputPin" />
                 <Pin Id="MtAMzepoEQDP7hh5dMaXRN" Name="Paint" Kind="InputPin" />
                 <Pin Id="CgtcV7e2jCtOS4zumDvkhi" Name="Enabled" Kind="InputPin" />
@@ -12707,6 +12980,7 @@
                     <p:OuterCategoryReference Kind="Category" Name="Skia" NeedsToBeDirectParent="true" />
                   </CategoryReference>
                 </p:NodeReference>
+                <Pin Id="EGisXGQTcF7L13KjTvDXMQ" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="PkfUU3TIHRFN2xNBHlK4V3" Name="Input" Kind="InputPin" />
                 <Pin Id="VU6L80s9NZ1PBIXFGjgVwX" Name="Color" Kind="InputPin" />
                 <Pin Id="A6Q3gMGlOPxL24c78mxlRK" Name="Shader" Kind="InputPin" />
@@ -12723,6 +12997,7 @@
                     <p:OuterCategoryReference Kind="Category" Name="Editors" NeedsToBeDirectParent="true" />
                   </CategoryReference>
                 </p:NodeReference>
+                <Pin Id="UvWJJ8ULK9uPYG53l7BZw4" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="EVEHOl6EqLcQG7CAUc2dC6" Name="Knots To Add" Kind="InputPin" />
                 <Pin Id="E8tEymvaxXOQachcqLtu8X" Name="Add Knots" Kind="InputPin" />
                 <Pin Id="IEXFuPJSJc8QbirAXboeUI" Name="Add and Smooth" Kind="InputPin" DefaultValue="False" />
@@ -12748,6 +13023,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="BezierEditorControls" />
                 </p:NodeReference>
+                <Pin Id="EGodx1ziy2wMfRUdlUsi5I" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="LHs8UJnMnoQLLiFhqekgPE" Name="Keyboard" Kind="InputPin" />
                 <Pin Id="HgWgepd7qmZMV3kFkPsGVo" Name="Mouse" Kind="InputPin" />
                 <Pin Id="Jh0OT7prcmJL3lI71CeVWE" Name="Enabled" Kind="InputPin" DefaultValue="True" />
@@ -12759,6 +13035,7 @@
                   <Choice Kind="ProcessAppFlag" Name="Group" />
                   <CategoryReference Kind="Category" Name="Skia" NeedsToBeDirectParent="true" />
                 </p:NodeReference>
+                <Pin Id="NqEKdk18e4OLhhkxhjHntj" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="K2iqC9Ir5aKOH3Nafri47c" Name="Input" Kind="InputPin" />
                 <Pin Id="TMKY4Tc7l6hLNRC0ZkNVhF" Name="Input 2" Kind="InputPin" />
                 <Pin Id="HjyuRBKl2cSLmMZ95Dksj5" Name="Input 3" Kind="InputPin" />
@@ -12771,11 +13048,13 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="Console" />
                 </p:NodeReference>
+                <Pin Id="LE9JLqtEzcGP3TpRKLvsyq" Name="State Output" Kind="OutputPin" IsHidden="true" />
                 <Pin Id="FWI8yEnY3HKMylDfEWkmCX" Name="Output" Kind="OutputPin" />
                 <Pin Id="Hl2gKfyx8ZVLJYGJwwbtMK" Name="Mouse" Kind="OutputPin" />
                 <Pin Id="HJdBcn1gySwOL3id0yLm9d" Name="Keyboard" Kind="OutputPin" />
                 <Pin Id="PdXbOwR4hB3NlQbTXc2aDw" Name="Touch Device" Kind="OutputPin" />
                 <Pin Id="HosB32ZHLyiQdQwjPDIguK" Name="Notifications" Kind="OutputPin" />
+                <Pin Id="F9lcaVztmlNQCiJULTZwPj" Name="Node Context" Kind="InputPin" IsHidden="true" />
               </Node>
               <Node Bounds="272,189,85,26" Id="OVAVPEeEK4ILiJ2uCOEiu3">
                 <p:NodeReference LastCategoryFullName="Math.BezierKnot" LastDependency="VL.CoreLib.vl">
@@ -12795,6 +13074,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="MouseState" />
                 </p:NodeReference>
+                <Pin Id="FIWN4o1n7HWMUKBEGtCOKn" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="STmvZFsq6gMPWCJvbZGMzQ" Name="Mouse Device" Kind="InputPin" />
                 <Pin Id="U9wvsUTJkkTLIneNkJz3P6" Name="Position In World" Kind="OutputPin" />
                 <Pin Id="BbOYLyFJ4xIN2IWeXT2yPr" Name="Position In Projection" Kind="OutputPin" />
@@ -12836,6 +13116,7 @@
                     <p:OuterCategoryReference Kind="Category" Name="Editors" NeedsToBeDirectParent="true" />
                   </CategoryReference>
                 </p:NodeReference>
+                <Pin Id="L69cvIQTHlGPEW0IeuT6gj" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="OzJnIwSuYHKO1WFDclcgj5" Name="Mouse" Kind="InputPin" />
                 <Pin Id="IbxkF3D2PdhOeSre2cW7G7" Name="Keyboard" Kind="InputPin" />
                 <Pin Id="LCMdMkbG0xXNCmhz7fLVy9" Name="Enable" Kind="InputPin" DefaultValue="True" />
@@ -12848,6 +13129,7 @@
                   <Choice Kind="OperationCallFlag" Name="Split" />
                 </p:NodeReference>
                 <Pin Id="ED45aiD9iTiOVXzRHkvUL6" Name="Input" Kind="StateInputPin" />
+                <Pin Id="MYuoUIsvYr2NHoX3DFAzeL" Name="Output" Kind="OutputPin" IsHidden="true" />
                 <Pin Id="IoWsaZo8vnUQYQDRJY8HxV" Name="BezierKnots" Kind="OutputPin" />
                 <Pin Id="U0POYJakM0gNyImuiJqcGl" Name="Pick Size" Kind="OutputPin" />
                 <Pin Id="FZBYhfUTfobOTT3nRxcKzk" Name="Offset" Kind="OutputPin" />
@@ -12881,6 +13163,7 @@
                       <Choice Kind="OperationCallFlag" Name="GetPoint" />
                     </p:NodeReference>
                     <Pin Id="To1dM5ZRT4GNm97mGUNhbA" Name="Input" Kind="StateInputPin" />
+                    <Pin Id="A3esoarbFz8PecVKRSM9gf" Name="Output" Kind="OutputPin" />
                     <Pin Id="DJCFU9h0EkqMPzujOke0pn" Name="Point" Kind="OutputPin" />
                   </Node>
                   <Node Bounds="624,514,83,26" Id="D8IQq1ZIxBUOI9lav2fMWF">
@@ -12890,6 +13173,7 @@
                       <Choice Kind="OperationCallFlag" Name="GetControl1" />
                     </p:NodeReference>
                     <Pin Id="GjFdxxa6yxuM2PCGaopQwy" Name="Input" Kind="StateInputPin" />
+                    <Pin Id="Ttyj2tapSFYLL62fXDqpNp" Name="Output" Kind="OutputPin" />
                     <Pin Id="CYi8Vi9hskRLjGdjiK0XiF" Name="Control1" Kind="OutputPin" />
                   </Node>
                   <Node Bounds="733,517,83,26" Id="II6Bm3mU573MQbh0C0GkVc">
@@ -12899,6 +13183,7 @@
                       <Choice Kind="OperationCallFlag" Name="GetControl2" />
                     </p:NodeReference>
                     <Pin Id="KbWUyJ7R11PPWghQ9GaokY" Name="Input" Kind="StateInputPin" />
+                    <Pin Id="KtnfB53lkPtQcnUrPiu3fx" Name="Output" Kind="OutputPin" />
                     <Pin Id="Nsg48bdo3JKOf9SHUEluoz" Name="Control2" Kind="OutputPin" />
                   </Node>
                   <Node Bounds="548,727,125,19" Id="NaoauC38LV8PRxrnSTEVz8">
@@ -12907,6 +13192,7 @@
                       <Choice Kind="ProcessAppFlag" Name="Group" />
                       <CategoryReference Kind="Category" Name="Skia" NeedsToBeDirectParent="true" />
                     </p:NodeReference>
+                    <Pin Id="GJjXnbyNlElOXNlm9KvAoF" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="B2qy0LVI1TwM4FnyEnmNbp" Name="Input" Kind="InputPin" />
                     <Pin Id="CNRsf6mh5vvPiHZu26JToC" Name="Input 2" Kind="InputPin" />
                     <Pin Id="POyrbH70slzQbRuPiCJzlP" Name="Input 3" Kind="InputPin" />
@@ -12920,6 +13206,7 @@
                     <p:NodeReference LastCategoryFullName="Mapping.BadMapper" LastDependency="VL.BadMapper.vl">
                       <Choice Kind="ProcessNode" Name="PointView" />
                     </p:NodeReference>
+                    <Pin Id="VRy7vgwLd5kL4Awc3pZP3j" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="LybJbasuHP1OHVNk3nuDmZ" Name="Input" Kind="InputPin" />
                     <Pin Id="OcRaF0OdnxPOakTrB4fXCb" Name="Original Position" Kind="OutputPin" />
                     <Pin Id="QhS5ObhppqQL94XET3jSJp" Name="Position" Kind="OutputPin" />
@@ -12929,6 +13216,7 @@
                     <p:NodeReference LastCategoryFullName="Mapping.BadMapper" LastDependency="VL.BadMapper.vl">
                       <Choice Kind="ProcessNode" Name="PointView" />
                     </p:NodeReference>
+                    <Pin Id="PiY8ufXxOzqP1oTYontURr" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="QO3fCyco2ZiOnJG9N1UBYQ" Name="Input" Kind="InputPin" />
                     <Pin Id="KE6pFlAQnphOjNzDQMseKJ" Name="Original Position" Kind="OutputPin" />
                     <Pin Id="Uz23n1zNEX6Lm9oruabwCH" Name="Position" Kind="OutputPin" />
@@ -12938,6 +13226,7 @@
                     <p:NodeReference LastCategoryFullName="Mapping.BadMapper" LastDependency="VL.BadMapper.vl">
                       <Choice Kind="ProcessNode" Name="PointView" />
                     </p:NodeReference>
+                    <Pin Id="VRjRvq7uXPRQDfe5S0rtUM" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="G2vLQB3PYjRON6QP9xJVYX" Name="Input" Kind="InputPin" />
                     <Pin Id="H4HXgSJGBn1N007lfhGMV3" Name="Original Position" Kind="OutputPin" />
                     <Pin Id="Tmri3nzFAJsME9982Gwssx" Name="Position" Kind="OutputPin" />
@@ -12949,10 +13238,12 @@
                       <Choice Kind="ProcessAppFlag" Name="Line" />
                       <CategoryReference Kind="Category" Name="Layers" NeedsToBeDirectParent="true" />
                     </p:NodeReference>
+                    <Pin Id="GjkARYnVtrcQLocg3pCIgp" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="HhdH65xbm4CPuUaeEuXvyv" Name="Point A" Kind="InputPin" />
                     <Pin Id="Fmd7hHxBRIpQdYQTQoONVL" Name="Point B" Kind="InputPin" />
                     <Pin Id="Im7JsNeAgtnNJNriOk0MUm" Name="Paint" Kind="InputPin" />
                     <Pin Id="A9gqlG7PGnLO5ZI9LHFNW5" Name="Enabled" Kind="InputPin" />
+                    <Pin Id="RjlnbFkQw6aOWoxcaBWgEh" Name="State Output" Kind="OutputPin" IsHidden="true" />
                     <Pin Id="O9iDmXVwh03PFc8e7w20Bb" Name="Output" Kind="OutputPin" />
                   </Node>
                   <Node Bounds="619,690,65,19" Id="OFKdZHazcxMNsbmGOps1o7">
@@ -12961,10 +13252,12 @@
                       <Choice Kind="ProcessAppFlag" Name="Line" />
                       <CategoryReference Kind="Category" Name="Layers" NeedsToBeDirectParent="true" />
                     </p:NodeReference>
+                    <Pin Id="MKW01qS1WawNL5Qtpge9cy" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="VxRpud2f4bOOTB4nc9EqbI" Name="Point A" Kind="InputPin" />
                     <Pin Id="HLAehLZZRvAMB6xkueq1Fx" Name="Point B" Kind="InputPin" />
                     <Pin Id="FoCb95TnXBPNwbmJb9Sd9R" Name="Paint" Kind="InputPin" />
                     <Pin Id="UlXtSIjljLDOGUXzwPkqsR" Name="Enabled" Kind="InputPin" />
+                    <Pin Id="GtjcbGHOoCuOwM3efSEVxn" Name="State Output" Kind="OutputPin" IsHidden="true" />
                     <Pin Id="MkSTngqTaGiQZtENMmrpOy" Name="Output" Kind="OutputPin" />
                   </Node>
                   <Node Bounds="759,734,85,26" Id="M3ntmYqdm5pPrNHA4fwuwZ">
@@ -12987,6 +13280,7 @@
                       <Choice Kind="OperationCallFlag" Name="GetMode" />
                     </p:NodeReference>
                     <Pin Id="AkvjU6K8StSL63mE8hJEad" Name="Input" Kind="StateInputPin" />
+                    <Pin Id="A495Le5UJ0YMXnfiIHgx6n" Name="Output" Kind="OutputPin" />
                     <Pin Id="RTsTC5LevDuOCY6VJob90m" Name="Mode" Kind="OutputPin" />
                   </Node>
                 </Patch>
@@ -12999,6 +13293,7 @@
                     <p:OuterCategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                   </CategoryReference>
                 </p:NodeReference>
+                <Pin Id="PmOGCd72ftCOMArgEnddvr" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="M5wBVErTQj4P8G7CHvQEaI" Name="Input" Kind="InputPin" />
                 <Pin Id="U6cslqsSgOsP1ap8Gx0V4x" Name="Input 2" Kind="InputPin" />
                 <Pin Id="DDaUM9VGqAlMAcK6RIS11z" Name="Output" Kind="OutputPin" />
@@ -13009,6 +13304,7 @@
                   <Choice Kind="ProcessAppFlag" Name="Group (Spectral)" />
                   <CategoryReference Kind="Category" Name="Skia" NeedsToBeDirectParent="true" />
                 </p:NodeReference>
+                <Pin Id="NYNWqnFS2IjQaSpZC9MF0X" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="DqSCYAlBfKaQB6n8BrseBD" Name="Input" Kind="InputPin" />
                 <Pin Id="GZcMEpy5xqdMPzOJYVCxEL" Name="Debug" Kind="InputPin" />
                 <Pin Id="QUJV7zOAPeMMIJzQGdJkek" Name="Enabled" Kind="InputPin" />
@@ -13072,8 +13368,10 @@
                   <Choice Kind="ProcessAppFlag" Name="ForEach (Keep)" />
                   <Choice Kind="StatefulRegion" Name="Region (Stateful)" Fixed="true" />
                 </p:NodeReference>
+                <Pin Id="FRulwUnK4yoNv7ewSZeo85" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="DH7zpJdOcgbLmZu0az081x" Name="Messages" Kind="InputPin" />
                 <Pin Id="Jo36wRLEq2ePAejh8z4Ez1" Name="Reset" Kind="InputPin" />
+                <Pin Id="M1hzvwHd8zzLGbhKiGYGmZ" Name="Output" Kind="OutputPin" IsHidden="true" />
                 <Pin Id="R3uG9FQwsOSPcoNhc9Owe8" Name="Result" Kind="OutputPin" />
                 <Patch Id="O6EXDm4f5N4QLBQd7Clgyp" ManuallySortedPins="true">
                   <Patch Id="LZUNFOW6XWOP7d1L1KNKN4" Name="Create" ManuallySortedPins="true" />
@@ -13100,8 +13398,11 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="HoldLatest" />
                 </p:NodeReference>
+                <Pin Id="FGOBtSDDDCuM4S62VP0dEN" Name="Node Context" Kind="InputPin" IsHidden="true" />
+                <Pin Id="TXJp96zb3CfPg63V8dpwFS" Name="Initial Result" Kind="InputPin" IsHidden="true" />
                 <Pin Id="IWw2mbgCtCDQJHYLWh4Wlj" Name="Async Notifications" Kind="InputPin" />
                 <Pin Id="Usj7Ah2s3AFL3tNocahmnk" Name="Reset" Kind="InputPin" />
+                <Pin Id="J8pGCm9929AO1kkQ6ldYkm" Name="Output" Kind="OutputPin" IsHidden="true" />
                 <Pin Id="U5W0Dzvlw3LO2jDl1RtypI" Name="Value" Kind="OutputPin" />
                 <Pin Id="OSS4RJYYt0ZNqFft9SMc5X" Name="On Data" Kind="OutputPin" />
               </Node>
@@ -13110,6 +13411,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="Stroke" />
                 </p:NodeReference>
+                <Pin Id="N3th3yZupvgOdN91TSNUgV" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="BqHvrIUiFPkOCEHRvbKSAT" Name="Input" Kind="InputPin" />
                 <Pin Id="GLyKHRoVnhyPIWO0Y71SEU" Name="Color" Kind="InputPin" />
                 <Pin Id="JU0bnCVpsrmOBTXniK1T4d" Name="Stroke Width" Kind="InputPin" DefaultValue="0" />
@@ -13184,6 +13486,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="TogEdge" />
                 </p:NodeReference>
+                <Pin Id="KciRCJCh2F9Ocd4XPqhkr7" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="MCs1gxKI2frOdmszDIUjQU" Name="Value" Kind="InputPin" />
                 <Pin Id="SZn9IN5wzzvO9N9XhsoQCS" Name="Up Edge" Kind="OutputPin" />
                 <Pin Id="Kpr2tAo7Y1jM1cLESEP0g2" Name="Down Edge" Kind="OutputPin" />
@@ -13205,6 +13508,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="OnOpen" />
                 </p:NodeReference>
+                <Pin Id="VXjHFNuS4pIPb0S4j3iQ9o" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="Q3JDq7hP3uQPalsjJIS5IN" Name="Simulate" Kind="InputPin" DefaultValue="False" />
                 <Pin Id="IPfwUPnLPcHLLdtGVJ8SWZ" Name="Output" Kind="OutputPin" />
               </Node>
@@ -13216,6 +13520,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="TogEdge" />
                 </p:NodeReference>
+                <Pin Id="VppnOGJST0dL7GeuJd78Mw" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="Mv8FmBDQ1QHOIncttwRjf6" Name="Value" Kind="InputPin" />
                 <Pin Id="JtZLCheY7R5MW5R1S1r148" Name="Up Edge" Kind="OutputPin" />
                 <Pin Id="CDHEmX3VhmuQD4xm2rijnD" Name="Down Edge" Kind="OutputPin" />
@@ -13233,6 +13538,7 @@
                   <Choice Kind="ProcessAppFlag" Name="Blur" />
                   <CategoryReference Kind="Category" Name="MaskFilters" NeedsToBeDirectParent="true" />
                 </p:NodeReference>
+                <Pin Id="JSMqgPy4UezMaHouSb3Brt" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="B3CT3QVeq5uNjtbvUFdBhn" Name="Value" Kind="InputPin" DefaultValue="0.013" />
                 <Pin Id="BhNEy9zIkQMLz3twEZC8tb" Name="Blur Style" Kind="InputPin" DefaultValue="Normal" />
                 <Pin Id="SvDNcmXyXeNNI1jLFtHNpq" Name="Flags" Kind="InputPin" DefaultValue="None" />
@@ -13243,6 +13549,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="SetMaskFilter" />
                 </p:NodeReference>
+                <Pin Id="GOOA94306iUMR6EiOS5zKp" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="UpVRrhOF4KpMkSpmv7Lemj" Name="Input" Kind="InputPin" />
                 <Pin Id="IKBY2S4nMS3OvhILQdPpOP" Name="Filter" Kind="InputPin" />
                 <Pin Id="CNXX2gkN7zsL0WMYRSrVW6" Name="Output" Kind="OutputPin" />
@@ -13439,6 +13746,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="B-SplineSurfaceMesh (Flat)" />
                 </p:NodeReference>
+                <Pin Id="Mb5RTgX0E6cPdVmskYUOA6" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="HCi6nbLLR7DOoudEYxZfNE" Name="Control Points" Kind="InputPin" />
                 <Pin Id="SjQTjUZJtKeL9NRr4qDKr0" Name="Controlpoint Count" Kind="InputPin" />
                 <Pin Id="VjKGULY5YbLOvBmrctqKUw" Name="Resolution" Kind="InputPin" />
@@ -13456,6 +13764,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="MeshRenderer" />
                 </p:NodeReference>
+                <Pin Id="BvQMe7zx8zzN1w394fTinj" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="RRG9UueJpukM0RDuodncmR" Name="Effect Instance" Kind="InputPin" />
                 <Pin Id="RomSZLVVndcNqsiPFZ1Dw9" Name="Blend State" Kind="InputPin" />
                 <Pin Id="DVHOxI2bhcwOMDb0UjSsz2" Name="Rasterizer State" Kind="InputPin" />
@@ -13473,6 +13782,7 @@
                   <CategoryReference Kind="Category" Name="Skia" NeedsToBeDirectParent="true" />
                   <Choice Kind="ProcessAppFlag" Name="PointEditor" />
                 </p:NodeReference>
+                <Pin Id="OKMtezSn8TyLsXcbFv8QZ4" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="V5rSwuK90CIPp7BwCl9yhh" Name="Points To Add" Kind="InputPin" />
                 <Pin Id="StokxkvRzy9QOAR95sknYt" Name="Add" Kind="InputPin" />
                 <Pin Id="EP5acoZq8U8NL3VFbBkKsp" Name="Clear" Kind="InputPin" DefaultValue="False">
@@ -13485,6 +13795,10 @@
                 <Pin Id="U5SKUg0c61mOyXHyZkJjkv" Name="Step Size" Kind="InputPin" />
                 <Pin Id="F7gv7xqUCM1Pdo9YwkXKAl" Name="Gizmo Size" Kind="InputPin" />
                 <Pin Id="B9PoThKHzOJPdymWPJLcg5" Name="Camera Zoom" Kind="InputPin" />
+                <Pin Id="JMn3Esgqp5jMIHD4R83KLF" Name="Point Color" Kind="InputPin" IsHidden="true" />
+                <Pin Id="MLWXhFl6nZCPVpYaoQgfun" Name="Line Color" Kind="InputPin" IsHidden="true" />
+                <Pin Id="Esv3gusaeliOYYx5gtPUAR" Name="Show Line" Kind="InputPin" IsHidden="true" />
+                <Pin Id="T32jm8RBuEQPDzAPF7JTvr" Name="Show OSD" Kind="InputPin" IsHidden="true" />
                 <Pin Id="Fg5rvRInmZ2Os7DFsiKl8x" Name="File Path" Kind="InputPin" />
                 <Pin Id="QczVpD3OB1SNz3LR41PK04" Name="Load" Kind="InputPin" />
                 <Pin Id="AJp75JTVU9CQMtKeCC5MZr" Name="Save" Kind="InputPin" />
@@ -13549,6 +13863,7 @@
                   <Choice Kind="ProcessAppFlag" Name="Camera" />
                   <CategoryReference Kind="Category" Name="Transform" NeedsToBeDirectParent="true" />
                 </p:NodeReference>
+                <Pin Id="PJIb5JcE2dvQXmaHh9O1AJ" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="HxZUuPh3UQcLPmDZ7s06YJ" Name="Input" Kind="InputPin" />
                 <Pin Id="P3aHFnkWs6UMIojeOpZkQ3" Name="Initial Translate" Kind="InputPin" />
                 <Pin Id="R4qi4vaDN7jPJXATzxzHhl" Name="Initial Zoom" Kind="InputPin" />
@@ -13566,6 +13881,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="ConstantTextured" />
                 </p:NodeReference>
+                <Pin Id="NREFok0uwf3LxOSVI4PQMR" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="QiQQXIGAlrjLay22o7Fcc1" Name="Transformation" Kind="InputPin" />
                 <Pin Id="CW7ogkXorcoOQirr8hsFVT" Name="Texture" Kind="InputPin" />
                 <Pin Id="DwEVXOO8TWlNoucUl5x8Xf" Name="Color" Kind="InputPin" DefaultValue="0.96, 0.9024, 0.930048, 1">
@@ -13587,6 +13903,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="SkiaRenderer" />
                 </p:NodeReference>
+                <Pin Id="UVTGOXAjUvTLj6TlhPpuVb" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="SGzfM8o6gASL5VFVn2wpOo" Name="Input" Kind="InputPin" />
                 <Pin Id="LUoDQhvir3POgd6JHHYreQ" Name="Space" Kind="InputPin" />
                 <Pin Id="KYvh8nuYic6QRb4hoEBRsH" Name="Output" Kind="OutputPin" />
@@ -13596,6 +13913,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="OnOpen" />
                 </p:NodeReference>
+                <Pin Id="KXsxnXqGuLTLeEZ5PoyHjs" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="LfErULDEH1jOGkvOF9n8DD" Name="Simulate" Kind="InputPin" />
                 <Pin Id="SEf6zSvHuqqNfH6Fw83qUX" Name="Output" Kind="OutputPin" />
               </Node>
@@ -13636,6 +13954,7 @@
                     <p:OuterCategoryReference Kind="Category" Name="Skia" NeedsToBeDirectParent="true" />
                   </CategoryReference>
                 </p:NodeReference>
+                <Pin Id="FRhnOUZH34DMBonvtEXn4G" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="A4tLamMKzDOO0uI6MNSQJ5" Name="Input" Kind="InputPin" />
                 <Pin Id="SrN2tcsBbzJL1PNj9jIUHG" Name="Scaling" Kind="InputPin" DefaultValue="1, -1">
                   <p:TypeAnnotation LastCategoryFullName="2D" LastDependency="VL.CoreLib.vl">
@@ -13655,6 +13974,7 @@
                     <p:OuterCategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                   </CategoryReference>
                 </p:NodeReference>
+                <Pin Id="UfQNYDrLyxvMAt6Twg8SRe" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="K0ZdaWhdHsbNFCySEFj5CA" Name="Input" Kind="InputPin" />
                 <Pin Id="AvKoUqQ4Ug9N7KDuZ7lLwu" Name="Input 2" Kind="InputPin" />
                 <Pin Id="FN7BTdbpyewOOxq68DHtrq" Name="Output" Kind="OutputPin" />
@@ -13837,6 +14157,7 @@
                       <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                       <Choice Kind="ProcessAppFlag" Name="LinearSpread" />
                     </p:NodeReference>
+                    <Pin Id="EcZBTmjDGXLL87KkSuxCWi" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="KFbJwydbN1DQGYGpbhPKhy" Name="Center" Kind="InputPin" />
                     <Pin Id="P49y7bGSMYYP0GGaL5NrnB" Name="Width" Kind="InputPin" DefaultValue="3">
                       <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
@@ -13857,6 +14178,7 @@
                       <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                       <Choice Kind="ProcessAppFlag" Name="LinearSpread" />
                     </p:NodeReference>
+                    <Pin Id="N7ElXUAKIXmQBepzWCDAMf" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="NwDz8w8CNUFPeyLLzo1l0l" Name="Center" Kind="InputPin" DefaultValue="-0.01">
                       <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
                         <Choice Kind="TypeFlag" Name="Float32" />
@@ -14057,6 +14379,7 @@
                       <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                       <Choice Kind="ProcessAppFlag" Name="TriangleRenderer" />
                     </p:NodeReference>
+                    <Pin Id="Bw3WIk1fwHAMl1773E5gQC" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="SgvGiOTpKSdQFSNyH8M8I8" Name="Transformation" Kind="InputPin" />
                     <Pin Id="QYwQWAcwjIGN7L4bJdPert" Name="Texture" Kind="InputPin" />
                     <Pin Id="CDR0P0smWRDLcvXwzLYNcN" Name="Color" Kind="InputPin" />
@@ -14078,6 +14401,7 @@
                       <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                       <Choice Kind="ProcessAppFlag" Name="CropAndMap" />
                     </p:NodeReference>
+                    <Pin Id="PbzLnCkBJk5OzLbNXFNcCt" Name="Node Context" Kind="InputPin" IsHidden="true" />
                     <Pin Id="HiIGNoPFg85P5VdNb5ycY6" Name="Texture" Kind="InputPin" />
                     <Pin Id="FvwYvvlLvG6ON6lFUhbmSV" Name="Crop" Kind="InputPin" />
                     <Pin Id="M68nozDJY1GOdgWdWP6LAf" Name="Screen Space Points" Kind="InputPin" />
@@ -14177,6 +14501,7 @@
                   <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                   <Choice Kind="ProcessAppFlag" Name="TriangleMapping (Bad)" />
                 </p:NodeReference>
+                <Pin Id="OYb9T67x4qMOVqMOwlcUrB" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 <Pin Id="AH8P9rLWHkNOPqyNwGTisP" Name="Enabled" Kind="InputPin" />
                 <Pin Id="To83OcEtjq3PZmAVMiz9Mh" Name="Texture" Kind="InputPin" />
                 <Pin Id="NxuHknIBTYQNfSjzkwFgCo" Name="Crop" Kind="InputPin" />
@@ -14441,6 +14766,7 @@
                 <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                 <Choice Kind="ProcessAppFlag" Name="MeshRenderer" />
               </p:NodeReference>
+              <Pin Id="GPqJrwIvDQbNPQgKnpQvq2" Name="Node Context" Kind="InputPin" IsHidden="true" />
               <Pin Id="AsYer2prD57OZ8TrVrEUYJ" Name="Effect Instance" Kind="InputPin" />
               <Pin Id="VegrHEoORhwPKgevQ7bjqd" Name="Blend State" Kind="InputPin" />
               <Pin Id="QLvv08j0DLJNYnX9igMIR2" Name="Rasterizer State" Kind="InputPin" />
@@ -14499,6 +14825,7 @@
                 <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                 <Choice Kind="ProcessAppFlag" Name="TextureCroppingRenderer" />
               </p:NodeReference>
+              <Pin Id="DxQOn7m7iw8PtGoWp1GNCT" Name="Node Context" Kind="InputPin" IsHidden="true" />
               <Pin Id="AXo2bjCMkfaL5fOh47E1TO" Name="Debug Enabled" Kind="InputPin" />
               <Pin Id="MpIe6QmCSNHMsrwxukwd61" Name="Color" Kind="InputPin" />
               <Pin Id="DE74p0x4OMbPXLw84bNF5M" Name="Name" Kind="InputPin" />
@@ -14794,11 +15121,12 @@
         </p:Interfaces>
         <Patch Id="CSyWcdrM6n4NwIyAiBwwes">
           <Canvas Id="PNUV0jnE9DqNdZvrIumMkb" CanvasType="Group">
-            <Node Bounds="568,252" Id="COyC0ThBdRLMUO64pm3UXp">
+            <Node Bounds="568,252,78,19" Id="COyC0ThBdRLMUO64pm3UXp">
               <p:NodeReference LastCategoryFullName="Mapping" LastDependency="VL.ProjectorCalibrator.vl">
                 <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                 <Choice Kind="ProcessAppFlag" Name="ProjectorView" />
               </p:NodeReference>
+              <Pin Id="TbRRR42YIkOMvbjoyNJtzy" Name="Node Context" Kind="InputPin" IsHidden="true" />
               <Pin Id="BUnfA6yt2e1OZwRXKEFhTM" Name="File Path" Kind="InputPin" />
               <Pin Id="Gw73M5yAIXbOn02223hYTs" Name="Read" Kind="InputPin" />
               <Pin Id="FqTWR2Rpd34Mcz2EyKDpca" Name="Output" Kind="OutputPin" />
@@ -14931,6 +15259,7 @@
                         <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                         <Choice Kind="ProcessAppFlag" Name="FullscreenQuadRenderer" />
                       </p:NodeReference>
+                      <Pin Id="V0drLRcJ4wrNMNIiEvVvsM" Name="Node Context" Kind="InputPin" IsHidden="true" />
                       <Pin Id="HCeSbyGyrRzM1qCJ0D1Bpq" Name="Transformation" Kind="InputPin" />
                       <Pin Id="T29uQI7RhTALMOXUhBeP4l" Name="Texture" Kind="InputPin" />
                       <Pin Id="Mg9QmAQQFuSOkFrVorIfio" Name="Sampler" Kind="InputPin" />
@@ -14946,13 +15275,28 @@
                         <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                         <Choice Kind="ProcessAppFlag" Name="RenderWindow" />
                       </p:NodeReference>
+                      <Pin Id="P90ar39LQfoPYzeRE9WpEy" Name="Node Context" Kind="InputPin" IsHidden="true" />
                       <Pin Id="HVk0TgyUcCgOMaFuI9vZzH" Name="Bounds" Kind="InputPin" DefaultValue="1000, 40, 785.7143, 432" />
+                      <Pin Id="OmdaZA6DwDLMPZayrFgOYM" Name="Bound to Document" Kind="InputPin" IsHidden="true" />
+                      <Pin Id="PnTCQTmPH4PPm6c03ThobQ" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
+                      <Pin Id="RjcaM601g3eOoZGbmqpb4i" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
+                      <Pin Id="EfOhSJ7PCEuL5yoS5h7tyv" Name="Always On Top" Kind="InputPin" IsHidden="true" />
+                      <Pin Id="TvQbM0kyblwL2V5xGD1sAV" Name="Extend Into Title Bar" Kind="InputPin" IsHidden="true" />
+                      <Pin Id="IOpzlGQlD3VPghWQxaoQMB" Name="Back Buffer Format" Kind="InputPin" IsHidden="true" />
+                      <Pin Id="VLtuAj1gWtbQRTIzSoiscv" Name="Depth Buffer Format" Kind="InputPin" IsHidden="true" />
+                      <Pin Id="GYQmgKb7q11OqsmGyvhL1D" Name="Multisample Count" Kind="InputPin" IsHidden="true" />
+                      <Pin Id="FrZDaPwMCa7Qbny4imxEfv" Name="Input Priority" Kind="InputPin" IsHidden="true" />
                       <Pin Id="PwizgGTTQPIL0q4eK7fsKn" Name="Input" Kind="InputPin" />
                       <Pin Id="QM6JOzG9j0IOVnwdr0xwbM" Name="Render View" Kind="InputPin" />
                       <Pin Id="ORAijKLNsohOLBJPRaOerz" Name="Title" Kind="InputPin" DefaultValue="Spectator View" />
+                      <Pin Id="QZaGBJTk1mMMsO9m6iM33T" Name="Title Bar Interaction Width" Kind="InputPin" IsHidden="true" />
+                      <Pin Id="JW0VFwCBDSKPytwz13FSLk" Name="Clear Flags" Kind="InputPin" IsHidden="true" />
                       <Pin Id="QaJy1f7wFjtMA7TVr2NcjC" Name="Clear Color" Kind="InputPin" DefaultValue="0.07000004, 0.07000004, 0.07000004, 1" />
+                      <Pin Id="HcGG9575AqNP5pulOw9HVu" Name="Clear Depth" Kind="InputPin" IsHidden="true" />
+                      <Pin Id="S0Fsg8srGJVP0tQ0NnkGlX" Name="Clear Stencil" Kind="InputPin" IsHidden="true" />
                       <Pin Id="VfVShSTKvLCOsO5D8uVEdi" Name="Clear" Kind="InputPin" />
                       <Pin Id="Mmv2GxnFfdXOVCjInI6Jzq" Name="Edit Mode" Kind="InputPin" />
+                      <Pin Id="S5GYTGQFxnzO5Y95inPND6" Name="Commands" Kind="InputPin" IsHidden="true" />
                       <Pin Id="LA8OyGQExP8MnGdxlgztRs" Name="Enable Keyboard Shortcuts" Kind="InputPin" />
                       <Pin Id="RTt13POH63GPb98rmshh7X" Name="Enabled" Kind="InputPin" />
                       <Pin Id="Lce5IE0sf1VOXyZkzh2D8h" Name="Present Interval" Kind="InputPin" />
@@ -14961,8 +15305,13 @@
                       <Pin Id="CczqMhSDz8LLdabxeix3cW" Name="Input Source" Kind="OutputPin" />
                       <Pin Id="Ebyecoa4psiLN1jpm1Jhgc" Name="Back Buffer" Kind="OutputPin" />
                       <Pin Id="K07cnByX8BUOe9ZJzvhQCs" Name="Depth Buffer" Kind="OutputPin" />
+                      <Pin Id="NVTvtcvjXgZQcNeqlbAcqM" Name="Present Call Intercept" Kind="InputPin" IsHidden="true" />
+                      <Pin Id="CWBiPFlNbw5PQ9DBfsT5ND" Name="Output Color Space" Kind="InputPin" IsHidden="true" />
+                      <Pin Id="VOP1Gc2DaAWQXrDF7DcXKK" Name="Backbuffer Format" Kind="InputPin" IsHidden="true" />
                     </Node>
+                    <Patch Id="JEqJrDMQFx3Mz1MWRqi6RC" Name="Dispose" />
                   </Patch>
+                  <Pin Id="LbR26d29iOCPdRGj9vr553" Name="Node Context" Kind="InputPin" IsHidden="true" />
                 </Node>
                 <Node Bounds="486,877,225,19" Id="JKPW2xY6UxPPjbbqkshNcQ">
                   <p:NodeReference LastCategoryFullName="Stride" LastDependency="VL.Stride.vl">
@@ -14979,6 +15328,14 @@
                       <Choice Kind="TypeFlag" Name="Boolean" />
                     </p:TypeAnnotation>
                   </Pin>
+                  <Pin Id="AF5TlUQXDXhLU8wtrGiy6H" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="VHhR4GOITnqPXALVypICBm" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="IzB7XZGHYnrLRsKHNSTXkx" Name="Back Buffer Format" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="D35uNBP8rWfN01wvf1j55U" Name="Depth Buffer Format" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="OfLVynUBZnaNzJ0uIyzjYb" Name="Input Priority" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="OXIbdukplLWLr3WAPCGdZ5" Name="Node Context" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="Rm91VpDzZXTNo8GmJZTwBe" Name="Always On Top" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="Cdh3ZnvuxVGMo2sNlD4b8X" Name="Extend Into Title Bar" Kind="InputPin" IsHidden="true" />
                   <Pin Id="S1CXk5w1uYPNmcMGOMaMYj" Name="Input" Kind="InputPin" />
                   <Pin Id="SMeez9XgeJXLKR2qPHQO6M" Name="Camera" Kind="InputPin" />
                   <Pin Id="AIBnwP4tIzWOdYyHnYtoFS" Name="Enable Default Camera" Kind="InputPin" DefaultValue="True">
@@ -14991,22 +15348,38 @@
                       <Choice Kind="TypeFlag" Name="String" />
                     </p:TypeAnnotation>
                   </Pin>
+                  <Pin Id="VjpKV0pwu42LxJs5avotIB" Name="Title Bar Interaction Width" Kind="InputPin" IsHidden="true" />
                   <Pin Id="Pd3tIRrEV1qLUdhXRgrLzV" Name="Clear Color" Kind="InputPin" />
                   <Pin Id="VyGkQreJSTzNNFWOTSQUCe" Name="Clear" Kind="InputPin" />
                   <Pin Id="TJ782jzhYGxL2naIYuKngW" Name="Post Effects" Kind="InputPin" />
                   <Pin Id="DVFDijFkWdhNLMVlrL1kzF" Name="Enable Default Post Effects" Kind="InputPin" />
+                  <Pin Id="VQsZHKPTObsOJGl3LB3GJo" Name="Render Group Mask" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="GPzSBuX12M9N2VtqxBJGVw" Name="Commands" Kind="InputPin" IsHidden="true" />
                   <Pin Id="K5snnXSlfnDO60nBykye09" Name="Enable Keyboard Shortcuts" Kind="InputPin" />
+                  <Pin Id="TZHbBA6juqeO5P0wSLe5q8" Name="Model Effect Name" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="Qe21e1u7cOSOp5m8zR8WNO" Name="Additional Scene Renderers" Kind="InputPin" IsHidden="true" />
                   <Pin Id="TdEXMgxgBC0Pxkku6x9RvS" Name="Enabled" Kind="InputPin" DefaultValue="True">
                     <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
                       <Choice Kind="TypeFlag" Name="Boolean" />
                     </p:TypeAnnotation>
                   </Pin>
+                  <Pin Id="ACBDYIGc1STLuq9QmLHEWz" Name="Input Source" Kind="InputPin" IsHidden="true" />
                   <Pin Id="QFV1mkNdheZOrU6zHXzqdX" Name="Present Interval" Kind="InputPin" />
                   <Pin Id="VZFoXVYqr27Llgr0JLx0IC" Name="Output" Kind="OutputPin" />
                   <Pin Id="TuJGDwa795BQVRBFHf5dDR" Name="Client Bounds" Kind="OutputPin" />
                   <Pin Id="BkflvJLeWARQCu0Bd6RkeN" Name="Input Source" Kind="OutputPin" />
                   <Pin Id="MxD5NGDrpPwPIK0QiPAMZS" Name="Back Buffer" Kind="OutputPin" />
                   <Pin Id="SbKCRirv2yfQOHGYRgz3GU" Name="Depth Buffer" Kind="OutputPin" />
+                  <Pin Id="NxDetCR3IcFQF37j0V5iac" Name="MSAALevel" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="K0QQGE6vXoPPHB7GEbLUjS" Name="MSAAResolver" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="U6YiqRGw9QzQBGuaq7YgUs" Name="Light Shafts" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="IeOIVFK3bBSNR17bb7P0mK" Name="VR Settings" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="DkP6gEDwVb6OgvgSFXa63H" Name="Viewport Settings" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="FiV9ALIN2NYPv5jATFcrHZ" Name="Subsurface Scattering Blur Settings" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="AJFPogbZ9cpLQPmT2rv2Tu" Name="Bind Depth As Resource During Transparent Rendering" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="PwR3WSTvxlSQFl5dNPJK7w" Name="Present Call Intercept" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="IJ7Ku4ecFwWLYAhtkCusbk" Name="Output Color Space" Kind="InputPin" IsHidden="true" />
+                  <Pin Id="TDIUbbhsxrEPLTp79v1djJ" Name="Backbuffer Format" Kind="InputPin" IsHidden="true" />
                 </Node>
               </Patch>
             </Node>
@@ -15030,9 +15403,11 @@
                 <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                 <Choice Kind="ProcessAppFlag" Name="RootScene" />
               </p:NodeReference>
+              <Pin Id="QbF9AVFoCeSOO3VM6YqPwL" Name="Node Context" Kind="InputPin" IsHidden="true" />
               <Pin Id="UgJRHvzhTiyO1jjBxT7tug" Name="Child" Kind="InputPin" />
               <Pin Id="AoziPRAw2Z8POuvGLTkwVH" Name="Child 2" Kind="InputPin" />
               <Pin Id="EWOn4ZZFsDQLV1DAq3kIJ9" Name="Child 3" Kind="InputPin" />
+              <Pin Id="IqAofjNJuLFN0vGIZuJSpb" Name="Child Scenes" Kind="InputPin" IsHidden="true" />
               <Pin Id="IsLWurOgB68LhQUSXzjLtG" Name="Enabled" Kind="InputPin" />
               <Pin Id="TFwgB5ZamX4QO3eZU7OfCe" Name="Output" Kind="OutputPin" />
             </Node>
@@ -15046,6 +15421,7 @@
                 <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                 <Choice Kind="ProcessAppFlag" Name="SceneTexture" />
               </p:NodeReference>
+              <Pin Id="S156l3QMccXQMQcuXshi9o" Name="Node Context" Kind="InputPin" IsHidden="true" />
               <Pin Id="IPZ9oujAm8zM6c0HYx4niR" Name="Input" Kind="InputPin" />
               <Pin Id="U3B8dZaeCGCLFfWHrjDC7G" Name="Size" Kind="InputPin" DefaultValue="1280, 720">
                 <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
@@ -15059,15 +15435,26 @@
               <Pin Id="THA0nTsXbauOY4slzjAhxV" Name="Enable Default Post Effects" Kind="InputPin" />
               <Pin Id="ClB8M3so0DeLwfjgMUpnbP" Name="Format" Kind="InputPin" />
               <Pin Id="SkzS1mkbM6eO7OAG3IXgJL" Name="Depth Format" Kind="InputPin" />
+              <Pin Id="K3Jub0EswmuMkBETk9SRwI" Name="Render Group Mask" Kind="InputPin" IsHidden="true" />
+              <Pin Id="AzxBstulHfKLO7cibFDxY6" Name="Model Effect Name" Kind="InputPin" IsHidden="true" />
+              <Pin Id="Lm1WEpXgW8ZQHxGvdYAVO8" Name="Additional Scene Renderers" Kind="InputPin" IsHidden="true" />
               <Pin Id="J0cd7LVMIR2LfJ2shqPIMv" Name="Enabled" Kind="InputPin" />
               <Pin Id="BgCJsYZL7TFNTZ6bnidaz5" Name="Output" Kind="OutputPin" />
               <Pin Id="RCOMXFO3JoqNEkN5bBC3aO" Name="Depth" Kind="OutputPin" />
+              <Pin Id="M9bh25O30m3NcOzIFBPicX" Name="MSAALevel" Kind="InputPin" IsHidden="true" />
+              <Pin Id="IdqTuhARganPVXH124lITz" Name="MSAAResolver" Kind="InputPin" IsHidden="true" />
+              <Pin Id="R10zUoLfiKcOVuLSis6GqL" Name="Light Shafts" Kind="InputPin" IsHidden="true" />
+              <Pin Id="DlZWRR6SdK6NPCmyIbGIvg" Name="VR Settings" Kind="InputPin" IsHidden="true" />
+              <Pin Id="NC1DKr8DaCYMKZTnGYQJe7" Name="Viewport Settings" Kind="InputPin" IsHidden="true" />
+              <Pin Id="BU4vYRgOgUENSe0G8Z1t06" Name="Subsurface Scattering Blur Settings" Kind="InputPin" IsHidden="true" />
+              <Pin Id="Ka5hnQDPYUYPA6jjraQRGs" Name="Bind Depth As Resource During Transparent Rendering" Kind="InputPin" IsHidden="true" />
             </Node>
             <Node Bounds="559,361,206,19" Id="D7vxBnJ9yUZPaBugmkVyea">
               <p:NodeReference LastCategoryFullName="Mapping" LastDependency="VL.ProjectorCalibrator.vl">
                 <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                 <Choice Kind="ProcessNode" Name="SpectatorView" />
               </p:NodeReference>
+              <Pin Id="K5akrJoNaAnM88maa6NHeV" Name="Node Context" Kind="InputPin" IsHidden="true" />
               <Pin Id="CHykeTxzdViQQVS2VQ6ABq" Name="Eye" Kind="InputPin" />
               <Pin Id="TmK2b5larfAN5r7Ar66ssI" Name="Target" Kind="InputPin" />
               <Pin Id="LG0rmwRgp8ROVpyaHKa6i0" Name="Aspect" Kind="InputPin" />
@@ -15130,6 +15517,7 @@
                 <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                 <Choice Kind="ProcessAppFlag" Name="RenderEntity" />
               </p:NodeReference>
+              <Pin Id="JcFzcGKP7zUNXjkH1SwtWQ" Name="Node Context" Kind="InputPin" IsHidden="true" />
               <Pin Id="Fd4CnSfHz2vQMPbUQrbxlr" Name="Transformation" Kind="InputPin" />
               <Pin Id="UzLEkuTh5tZM8UzRmF7BtS" Name="Input" Kind="InputPin" />
               <Pin Id="PJlPuxprqCFNGwzZDrBBDF" Name="Render Stage" Kind="InputPin" />
@@ -15321,6 +15709,7 @@
                 <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                 <Choice Kind="ProcessAppFlag" Name="ProjectionMapping" />
               </p:NodeReference>
+              <Pin Id="Qncn02Fz3k9LMUHPKQow56" Name="Node Context" Kind="InputPin" IsHidden="true" />
               <Pin Id="P8WheSDauSMNCvlhBQAD78" Name="Input" Kind="InputPin" />
               <Pin Id="TiNaw5OHRCBOTlREd5heUT" Name="Outputs" Kind="OutputPin" />
               <Pin Id="HoiPG8ZFImGP0Ex09J0UHJ" Name="Cameras" Kind="OutputPin" />
@@ -15334,6 +15723,7 @@
                 <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                 <Choice Kind="ProcessAppFlag" Name="HashSet" />
               </p:NodeReference>
+              <Pin Id="Tu1jPqF9j3IPp88mc8QYAs" Name="Node Context" Kind="InputPin" IsHidden="true" />
               <Pin Id="UKhznnyB7QELqbMG6sdCfa" Name="Input" Kind="InputPin" />
               <Pin Id="O2xjOwvW42YMX85LbyM37G" Name="Output" Kind="OutputPin" />
             </Node>
@@ -15344,6 +15734,7 @@
                 <CategoryReference Kind="RecordType" Name="HashSet" NeedsToBeDirectParent="true" />
               </p:NodeReference>
               <Pin Id="Px9j4RlBjhTNMGgVVBLQyk" Name="Input" Kind="StateInputPin" />
+              <Pin Id="KpdkQqNMI9xM0kmd5Wkno6" Name="Output" Kind="OutputPin" IsHidden="true" />
               <Pin Id="OGujKBayzbHM2s0oVxwjEH" Name="Count" Kind="OutputPin" />
             </Node>
             <Node Bounds="78,441,25,19" Id="O8E7knrWDbNPU4nDLGtmfN">
@@ -15396,6 +15787,7 @@
                         <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                         <Choice Kind="ProcessAppFlag" Name="RenderEntity" />
                       </p:NodeReference>
+                      <Pin Id="Smtbv55hDOxP2fwFSNq2VT" Name="Node Context" Kind="InputPin" IsHidden="true" />
                       <Pin Id="T0szZcjGHgmNZNTyidXMB1" Name="Transformation" Kind="InputPin" />
                       <Pin Id="PnZQIBKzsn7P4B1yhGiGYs" Name="Input" Kind="InputPin" />
                       <Pin Id="QtKHcoWo3DQL8yBKrJH56J" Name="Render Stage" Kind="InputPin" />
@@ -15455,6 +15847,7 @@
                         <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                         <Choice Kind="ProcessAppFlag" Name="RenderEntity" />
                       </p:NodeReference>
+                      <Pin Id="Vv0KBY3FKfWPDM4HdyuIm0" Name="Node Context" Kind="InputPin" IsHidden="true" />
                       <Pin Id="HAvVbZ7UxmhP22jTZH2eOT" Name="Transformation" Kind="InputPin" />
                       <Pin Id="U5ben7lcXt6Lrv8QBCPMrX" Name="Input" Kind="InputPin" />
                       <Pin Id="Slvlo22tP7RPIH1TbXe3ZH" Name="Render Stage" Kind="InputPin" />
@@ -15503,6 +15896,7 @@
                       <p:OuterCategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                     </CategoryReference>
                   </p:NodeReference>
+                  <Pin Id="H6CERINyY3PObpi1HvmfF6" Name="Node Context" Kind="InputPin" IsHidden="true" />
                   <Pin Id="JIrgjuJF1plQSPItm0Szm3" Name="Initial Name" Kind="InputPin" />
                   <Pin Id="AsdtcujSpd2N3H1i0uMJut" Name="Base Components" Kind="InputPin" />
                   <Pin Id="KS9vmCm7dCUNNmIiOs3VY3" Name="Transformation" Kind="InputPin" />
@@ -15540,8 +15934,10 @@
                 <CategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
                 <Choice Kind="ProcessAppFlag" Name="RootScene" />
               </p:NodeReference>
+              <Pin Id="RVFM8Jh36diNrF8Q0K3OkX" Name="Node Context" Kind="InputPin" IsHidden="true" />
               <Pin Id="N7y9Pw6mvDhLytfxyNcXMA" Name="Child" Kind="InputPin" />
               <Pin Id="C8gm7IzoEOlP411BSqNwrP" Name="Child 2" Kind="InputPin" />
+              <Pin Id="Hwtd9xDpPGUNSGC88881kf" Name="Child Scenes" Kind="InputPin" IsHidden="true" />
               <Pin Id="PT2BHYr93N8LUEekpDC1X9" Name="Enabled" Kind="InputPin" DefaultValue="True">
                 <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
                   <Choice Kind="TypeFlag" Name="Boolean" />
@@ -15555,6 +15951,7 @@
                 <Choice Kind="ProcessAppFlag" Name="Group (Spectral)" />
                 <CategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
               </p:NodeReference>
+              <Pin Id="TSKQEbcHc4hLABAuV38tJz" Name="Node Context" Kind="InputPin" IsHidden="true" />
               <Pin Id="LSDsI4XMnnpN50UlU061SK" Name="Transformation" Kind="InputPin" />
               <Pin Id="Jm03wY49waeNqjEEK2F26h" Name="Children" Kind="InputPin" />
               <Pin Id="BvOSQuqya8MLtgLU8yNdDv" Name="Name" Kind="InputPin" />
@@ -15567,6 +15964,7 @@
                 <Choice Kind="ProcessAppFlag" Name="Group (Spectral)" />
                 <CategoryReference Kind="Category" Name="Stride" NeedsToBeDirectParent="true" />
               </p:NodeReference>
+              <Pin Id="TfoTXAr0IYMNEhkBHahtz0" Name="Node Context" Kind="InputPin" IsHidden="true" />
               <Pin Id="SA1xQETCaDJNQgp0yb85Cx" Name="Transformation" Kind="InputPin" />
               <Pin Id="PQ1MTsDeTGDLccn03er1pe" Name="Children" Kind="InputPin" />
               <Pin Id="K2JQrnK8HvpP72SBK6bDwW" Name="Name" Kind="InputPin" />
@@ -15588,6 +15986,7 @@
                 <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                 <Choice Kind="ProcessAppFlag" Name="FromSequence (Sustain)" />
               </p:NodeReference>
+              <Pin Id="VxFNVpFB4KZPhdFDekplsj" Name="Node Context" Kind="InputPin" IsHidden="true" />
               <Pin Id="ESl1Flks2arMoH7kRzIlz4" Name="Input" Kind="InputPin" />
               <Pin Id="MXn7atFvI1gOqNpKR3BfiB" Name="Result" Kind="OutputPin" />
             </Node>
@@ -15748,6 +16147,7 @@
                 <CategoryReference Kind="RecordType" Name="Int2" NeedsToBeDirectParent="true" />
               </p:NodeReference>
               <Pin Id="LEpkW49SsHmLSbtjeJFyqn" Name="Input" Kind="StateInputPin" />
+              <Pin Id="ShccXRwH0x1Mw6iodlmTOz" Name="Output" Kind="OutputPin" IsHidden="true" />
               <Pin Id="BmXhqMRcOihOuqzAy8DmnF" Name="X" Kind="OutputPin" />
             </Node>
             <Node Bounds="401,519,31,26" Id="C4m2Ua3WFoELwoptANpM0X">
@@ -15757,6 +16157,7 @@
                 <CategoryReference Kind="RecordType" Name="Int2" NeedsToBeDirectParent="true" />
               </p:NodeReference>
               <Pin Id="UjKcMYLO7Q3MUF6cCdtSfL" Name="Input" Kind="StateInputPin" />
+              <Pin Id="Smv8xLS8C2IM8YggNaNxjI" Name="Output" Kind="OutputPin" IsHidden="true" />
               <Pin Id="AD9R7dh97KpORANCUlHysE" Name="Y" Kind="OutputPin" />
             </Node>
             <ControlPoint Id="SiA8GvGoHBsNDBHfL8hwbe" Bounds="371,489" />
@@ -16157,6 +16558,7 @@
                 <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                 <Choice Kind="ProcessAppFlag" Name="LinearSpread (Range)" />
               </p:NodeReference>
+              <Pin Id="RmMmJDjJMeNLRBMxREBbpa" Name="Node Context" Kind="InputPin" IsHidden="true" />
               <Pin Id="SCf5dyrEnv1NiFEp3bL1MH" Name="Range" Kind="InputPin" />
               <Pin Id="ADC65BG1IJpOyj5h2OW1RC" Name="Alignment" Kind="InputPin" DefaultValue="Block">
                 <p:TypeAnnotation LastCategoryFullName="Collections.Spread" LastDependency="VL.CoreLib.vl">
@@ -16175,6 +16577,7 @@
                 <CategoryReference Kind="RecordType" Name="Int2" NeedsToBeDirectParent="true" />
               </p:NodeReference>
               <Pin Id="VRHXRAW8pimL3E8BiNXr8w" Name="Input" Kind="StateInputPin" />
+              <Pin Id="O05dTu1DVJJMBcG0RJKI4v" Name="Output" Kind="OutputPin" IsHidden="true" />
               <Pin Id="GfCwefRseSpNyO2RDdnCnL" Name="X" Kind="OutputPin" />
             </Node>
             <Node Bounds="1423,1472,31,26" Id="OXD21wvvGSgNNmAA2IYMdz">
@@ -16184,6 +16587,7 @@
                 <CategoryReference Kind="RecordType" Name="Int2" NeedsToBeDirectParent="true" />
               </p:NodeReference>
               <Pin Id="DWOk2d5mLLzNsaVrNWPII7" Name="Input" Kind="StateInputPin" />
+              <Pin Id="THIRipxkQVnNgEKyni4Yvk" Name="Output" Kind="OutputPin" IsHidden="true" />
               <Pin Id="EftAZBZdoHtQZxLOt9aVKb" Name="Y" Kind="OutputPin" />
             </Node>
             <Node Bounds="1047,1801,209,183" Id="AdbPpfg1CdBN3DkRbDBTQo">
@@ -16312,6 +16716,7 @@
                 <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                 <Choice Kind="ProcessAppFlag" Name="LinearSpread (Range)" />
               </p:NodeReference>
+              <Pin Id="OGggBj5CLHNM49jDZxqi3X" Name="Node Context" Kind="InputPin" IsHidden="true" />
               <Pin Id="CUoSOnXm7nQOFpOWRmhNXa" Name="Range" Kind="InputPin" />
               <Pin Id="D2L32w1r9q3OzW63NoRbQz" Name="Alignment" Kind="InputPin" DefaultValue="Block">
                 <p:TypeAnnotation LastCategoryFullName="Collections.Spread" LastDependency="VL.CoreLib.vl">
@@ -16420,7 +16825,9 @@
               <Patch Id="NuW9ycjlkyUNbviaSITBUX" ManuallySortedPins="true">
                 <Patch Id="QGYbaBa0wTJPjb0mINaIT2" Name="Create" ManuallySortedPins="true" />
                 <Patch Id="MmDwpUqyAB0OijVaF3U7cR" Name="Update" ManuallySortedPins="true" />
+                <Patch Id="EOy9QxHhV2WLWC6D9fx6HU" Name="Dispose" />
               </Patch>
+              <Pin Id="M3FIZHrqflYQG9DdVFwI0k" Name="Node Context" Kind="InputPin" IsHidden="true" />
             </Node>
             <Pad Id="IEB0IedlzriMgdHm8MU1t8" Bounds="717,1213,176,19" ShowValueBox="true" isIOBox="true" Value="this patch doesn't get called">
               <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
@@ -16642,6 +17049,7 @@
                 <CategoryReference Kind="RecordType" Name="Int2" NeedsToBeDirectParent="true" />
               </p:NodeReference>
               <Pin Id="KCQU2kPCTlkLGvHKiame3v" Name="Input" Kind="StateInputPin" />
+              <Pin Id="UTjMh6t3HZENOu26KtsoAS" Name="Output" Kind="OutputPin" IsHidden="true" />
               <Pin Id="DwzmQ5dnjNYPtQ8gb3jFk1" Name="X" Kind="OutputPin" />
             </Node>
             <Node Bounds="192,570,31,26" Id="OAfcjGzKF3DMc8v0wO09Ou">
@@ -16651,6 +17059,7 @@
                 <CategoryReference Kind="RecordType" Name="Int2" NeedsToBeDirectParent="true" />
               </p:NodeReference>
               <Pin Id="AUCLnHbPmdKLOkm7kY5rM2" Name="Input" Kind="StateInputPin" />
+              <Pin Id="LNHqq2eFI0aOahWuqNVp8M" Name="Output" Kind="OutputPin" IsHidden="true" />
               <Pin Id="LVcp6zZgGEPQNht6AGsrZb" Name="Y" Kind="OutputPin" />
             </Node>
             <ControlPoint Id="DsKtz7GMPRMQGrRqUFDFrj" Bounds="162,540" />
@@ -16837,6 +17246,7 @@
                 <CategoryReference Kind="RecordType" Name="Int2" NeedsToBeDirectParent="true" />
               </p:NodeReference>
               <Pin Id="O5HdOTnch4DPkPw9eN6Fd6" Name="Input" Kind="StateInputPin" />
+              <Pin Id="FXkxFFkJCEwPdBfSSH9dbN" Name="Output" Kind="OutputPin" IsHidden="true" />
               <Pin Id="DwDh3hw8PwkLXOz7sRY1Lq" Name="X" Kind="OutputPin" />
             </Node>
             <Node Bounds="1114,130,31,26" Id="J7JEGK2JAcjPLEjlIThWu7">
@@ -16846,6 +17256,7 @@
                 <CategoryReference Kind="RecordType" Name="Int2" NeedsToBeDirectParent="true" />
               </p:NodeReference>
               <Pin Id="GFvWEWIgYyMOnrs9aF0Axc" Name="Input" Kind="StateInputPin" />
+              <Pin Id="FjkijMYzkjZMLAQoEnD5Yr" Name="Output" Kind="OutputPin" IsHidden="true" />
               <Pin Id="SRpamwpzBPjP02fCRNKFcx" Name="Y" Kind="OutputPin" />
             </Node>
             <Node Bounds="735,260,366,185" Id="PtbAcmVa3bhQduekdzXGw0">
@@ -16986,6 +17397,7 @@
                 <CategoryReference Kind="RecordType" Name="Range" NeedsToBeDirectParent="true" />
               </p:NodeReference>
               <Pin Id="HgtgnHl5qJPOOeMmP79TsU" Name="Input" Kind="StateInputPin" />
+              <Pin Id="GhA6qwJtRSBOFgPtYJRQL1" Name="Output" Kind="OutputPin" IsHidden="true" />
               <Pin Id="TBXgBb117HfMlV3ePKcorM" Name="From" Kind="OutputPin" />
               <Pin Id="EbQeSuggaZYOKQuCW4OTJL" Name="To" Kind="OutputPin" />
             </Node>
@@ -16996,6 +17408,7 @@
                 <CategoryReference Kind="RecordType" Name="Range" NeedsToBeDirectParent="true" />
               </p:NodeReference>
               <Pin Id="NiADNRHykRTLrgGFVHt4TD" Name="Input" Kind="StateInputPin" />
+              <Pin Id="H77Cfrj2432MhYH16MsqgN" Name="Output" Kind="OutputPin" IsHidden="true" />
               <Pin Id="JIOz2iWupcrNVXqp8CZ58M" Name="From" Kind="OutputPin" />
               <Pin Id="Ij1OsvRtngeQByGtJ90ktk" Name="To" Kind="OutputPin" />
             </Node>
@@ -17170,6 +17583,7 @@
                     <Choice Kind="OperationCallFlag" Name="Split" />
                   </p:NodeReference>
                   <Pin Id="DSBgHeslCfhOrvqYXNrMdr" Name="Input" Kind="StateInputPin" />
+                  <Pin Id="SEHaCGkupZHNMOkA8jzXGG" Name="Output" Kind="OutputPin" IsHidden="true" />
                   <Pin Id="JU7rfURyyA6MYTzpnBfLqi" Name="From" Kind="OutputPin" />
                   <Pin Id="HBHjmhuk3DNMP3DLrfCBf0" Name="To" Kind="OutputPin" />
                 </Node>
@@ -17181,6 +17595,7 @@
                     <Choice Kind="OperationCallFlag" Name="Split" />
                   </p:NodeReference>
                   <Pin Id="TctXj9VxO8iMOiFQwx83UN" Name="Input" Kind="StateInputPin" />
+                  <Pin Id="O2ApFpiYHRJMo522SEYHD9" Name="Output" Kind="OutputPin" IsHidden="true" />
                   <Pin Id="Do4lbFXGbxjLpp8pwJrU4L" Name="From" Kind="OutputPin" />
                   <Pin Id="H84ij2QN3UDOrzKi9gdBdT" Name="To" Kind="OutputPin" />
                 </Node>
@@ -17290,6 +17705,7 @@
                 <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                 <Choice Kind="ProcessAppFlag" Name="I" />
               </p:NodeReference>
+              <Pin Id="Fq4NCV8PM3gPzZmhjdfPZr" Name="Node Context" Kind="InputPin" IsHidden="true" />
               <Pin Id="Hx2NZCpaI9iOu5zdGGyNYh" Name="Start" Kind="InputPin" />
               <Pin Id="G34lImmEB7APeBYaxiEeDq" Name="Count" Kind="InputPin" />
               <Pin Id="Mj7898l8afvNVF7LIeYPS3" Name="Output" Kind="OutputPin" />
@@ -17299,6 +17715,7 @@
                 <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                 <Choice Kind="ProcessAppFlag" Name="I" />
               </p:NodeReference>
+              <Pin Id="OadEgtQ89oeN8azr2rVlub" Name="Node Context" Kind="InputPin" IsHidden="true" />
               <Pin Id="AJDE291hgbWLkTPyNCgbEq" Name="Start" Kind="InputPin" />
               <Pin Id="NHBTnMPsFs3QLFIgyPOcWw" Name="Count" Kind="InputPin" />
               <Pin Id="GFwjEXyi4DFNyPy62IA4WW" Name="Output" Kind="OutputPin" />
@@ -17707,6 +18124,7 @@
                         <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                         <Choice Kind="ProcessAppFlag" Name="ShadingParameters (Single Cell)" />
                       </p:NodeReference>
+                      <Pin Id="UleDHsk3THHObh9JcuMPFJ" Name="Node Context" Kind="InputPin" IsHidden="true" />
                       <Pin Id="SwQEDIYgxNhLMsN5wMxFVD" Name="Name" Kind="InputPin" />
                       <Pin Id="Fnyu4j5R1TuLIzTRV6ad6u" Name="Camera" Kind="InputPin" />
                       <Pin Id="Ejd6rTInF30O6nV6KqCO6G" Name="Compensate Light Falloff" Kind="InputPin" />
@@ -17944,12 +18362,12 @@
       </Patch>
     </Node>
   </Patch>
-  <NugetDependency Id="JKgSg3DJV5hOvXHrZ4IT63" Location="VL.CoreLib" Version="2022.5.0-0573-g50e6e701c2" />
-  <NugetDependency Id="C0BsGvMjxA4OMRkU585rmS" Location="VL.Stride" Version="2022.5.0-0573-g50e6e701c2" />
-  <NugetDependency Id="BQmMRJqWlnwQVVllVL0Iln" Location="VL.Video.MediaFoundation" Version="1.0.12" />
-  <NugetDependency Id="U3CnvNhJ211Pd3iN8u3U5Z" Location="VL.Skia" Version="2022.5.0-0573-g50e6e701c2" />
-  <NugetDependency Id="Ks7POTSIUi4L0amwaOMBJP" Location="VL.EditingFramework" Version="2022.5.0-0573-g50e6e701c2" />
+  <NugetDependency Id="C0BsGvMjxA4OMRkU585rmS" Location="VL.Stride" Version="2025.7.1-0101-ge364e43d33" />
+  <NugetDependency Id="BQmMRJqWlnwQVVllVL0Iln" Location="VL.Video" Version="2025.7.1-0101-ge364e43d33" />
+  <NugetDependency Id="U3CnvNhJ211Pd3iN8u3U5Z" Location="VL.Skia" Version="2025.7.1-0101-ge364e43d33" />
+  <NugetDependency Id="Ks7POTSIUi4L0amwaOMBJP" Location="VL.EditingFramework" Version="2025.7.1-0101-ge364e43d33" />
   <DocumentDependency Id="PfNLP4DnzypNjnx0lrIb4A" Location="./B-Spline.vl" IsForward="true" />
   <DocumentDependency Id="Ns5Kks2Ma3PLMQTH1kUpZC" Location="./VL.ProjectorCalibrator.vl" IsForward="true" />
-  <NugetDependency Id="Bzc6rYHhojCN232qrc0dM0" Location="VL.EditingFramework.Skia" Version="2022.5.0-0573-g50e6e701c2" />
+  <NugetDependency Id="Bzc6rYHhojCN232qrc0dM0" Location="VL.EditingFramework.Skia" Version="2025.7.1-0101-ge364e43d33" />
+  <NugetDependency Id="NW6PwDdqXaDM3W7l0ZnsQz" Location="VL.Stride.TextureFX" Version="2025.7.1-0101-ge364e43d33" />
 </Document>

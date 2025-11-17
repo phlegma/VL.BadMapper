@@ -909,7 +909,7 @@
                 <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                 <Choice Kind="ProcessAppFlag" Name="SceneWindow" />
               </p:NodeReference>
-              <Pin Id="OeaMucRhMIjMrjNKuevLj1" Name="Bounds" Kind="InputPin" DefaultValue="-2566, 778.6667, 1277.3334, 664.6667" />
+              <Pin Id="OeaMucRhMIjMrjNKuevLj1" Name="Bounds" Kind="InputPin" DefaultValue="-2546, 92.666664, 1264, 633.3333" />
               <Pin Id="DADLfz92ikBO3scHlx0Feg" Name="Bound to Document" Kind="InputPin" IsHidden="true" />
               <Pin Id="EU3OkvIamP9N15stqGvkvL" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
               <Pin Id="GKkDljL3mmpOjQChTmvGOk" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
@@ -972,7 +972,7 @@
               <Pin Id="CIhMWPbStPzP17elWGqvBd" Name="Enabled" Kind="InputPin" />
               <Pin Id="Gkxxz04ttgDOoxZlhkO8f5" Name="Output" Kind="OutputPin" />
             </Node>
-            <Node Bounds="516,1091,185,19" Id="Om9RWUEquhaM8zslb150UU">
+            <Node Bounds="306,889,185,19" Id="Om9RWUEquhaM8zslb150UU">
               <p:NodeReference LastCategoryFullName="Stride.Materials" LastDependency="VL.Stride.vl">
                 <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                 <Choice Kind="ProcessAppFlag" Name="TextureMaterial" />
@@ -990,7 +990,7 @@
               <Pin Id="VkYkIzx7ZZFM0OVN3Xr59g" Name="Cull Mode" Kind="InputPin" />
               <Pin Id="NPN0YiGf3FSOLxoo7JMnUR" Name="Output" Kind="OutputPin" />
             </Node>
-            <Node Bounds="517,1060,205,19" Id="NOigkNLCNAVNt1tN59Y8cW">
+            <Node Bounds="306,829,205,19" Id="NOigkNLCNAVNt1tN59Y8cW">
               <p:NodeReference LastCategoryFullName="Stride.Textures.Source" LastDependency="VL.Stride.Windows.vl">
                 <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                 <CategoryReference Kind="Category" Name="Source" />
@@ -1014,7 +1014,7 @@
               <Pin Id="V7jNVa8pLp0LqTuDqZ69KE" Name="Output" Kind="OutputPin" />
               <Pin Id="NGBblGworkdN83N2xUFexg" Name="Output Format" Kind="InputPin" IsHidden="true" />
             </Node>
-            <Node Bounds="476,1143,45,19" Id="A9eUDb8D2vGPT9jWPNIKrh">
+            <Node Bounds="266,929,45,19" Id="A9eUDb8D2vGPT9jWPNIKrh">
               <p:NodeReference LastCategoryFullName="Control" LastDependency="VL.CoreLib.vl">
                 <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
                 <Choice Kind="OperationCallFlag" Name="Switch (Boolean)" />
@@ -1024,7 +1024,7 @@
               <Pin Id="Eq2Y2tM12SWMDRMLUSVBYY" Name="Input 2" Kind="InputPin" />
               <Pin Id="GxsJgqsSwdNMziuloFkdRn" Name="Output" Kind="OutputPin" />
             </Node>
-            <ControlPoint Id="TYsuHBnajzlPfT1zuxpHXa" Bounds="446,831" />
+            <ControlPoint Id="TYsuHBnajzlPfT1zuxpHXa" Bounds="273,701" />
             <Node Bounds="980,1174,45,19" Id="IcvgM0fYtxMOG5BbjuyRck">
               <p:NodeReference LastCategoryFullName="Primitive.Boolean" LastDependency="VL.CoreLib.vl">
                 <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
@@ -1337,6 +1337,25 @@
               <Pin Id="TEcvwqpWfXZNtEOWZjzXl8" Name="Output" Kind="OutputPin" />
             </Node>
             <Pad Id="CjWZaC997LQOWmOtIOTtSy" Comment="" Bounds="997,1210,35,35" ShowValueBox="true" isIOBox="true" />
+            <Node Bounds="294,770,185,19" Id="LCjzzRJphN2PAjeuI9dGWP">
+              <p:NodeReference LastCategoryFullName="Stride.Materials" LastDependency="VL.Stride.vl">
+                <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
+                <Choice Kind="ProcessAppFlag" Name="TextureMaterial" />
+              </p:NodeReference>
+              <Pin Id="QelPmThW3zWLZNZvw0TCfL" Name="Node Context" Kind="InputPin" IsHidden="true" />
+              <Pin Id="PFFqhW5BZ1HNgyvH1e57C1" Name="Texture" Kind="InputPin" />
+              <Pin Id="IeI5duUiTX5MEUODg4v9Xi" Name="Fallback Color" Kind="InputPin" />
+              <Pin Id="ECG97QWzQhHPYa7T3kjKW0" Name="Texcoord Index" Kind="InputPin" />
+              <Pin Id="TLKyDFPpXt3LWbpZflqrrc" Name="Filtering" Kind="InputPin" />
+              <Pin Id="NJNWhZ0hZbCPfYzvJIZy3i" Name="Address Mode U" Kind="InputPin" />
+              <Pin Id="HTbQSGD5uizNt0SkI44I8R" Name="Address Mode V" Kind="InputPin" />
+              <Pin Id="RYl0lEBE2seQLykd583szc" Name="Scale" Kind="InputPin" />
+              <Pin Id="FXAkZ8HtX6VOb9z8CRGwj1" Name="Offset" Kind="InputPin" />
+              <Pin Id="UVxRMPiT3NeMY7HdhJAzcc" Name="Transparency" Kind="InputPin" />
+              <Pin Id="VP9NF1Pt0HfQEXs5cblknH" Name="Cull Mode" Kind="InputPin" />
+              <Pin Id="BZTIfEtnCBxOG1P7d3BLkx" Name="Output" Kind="OutputPin" />
+            </Node>
+            <ControlPoint Id="NMiZQ0WjPLULQ9f5GcCjWi" Bounds="296,730" />
           </Canvas>
           <ProcessDefinition Id="JXZtssGCs7EPVyfQ6Dmbl7">
             <Fragment Id="JU1Q3dHKsy7PkwjaQjPsyF" Patch="QEDYgtIGvgWM0Bd70Gxd4P" Enabled="true" />
@@ -1465,6 +1484,7 @@
             <Pin Id="B7AGeQAa6sAO2PR7m4beUS" Name="Output" Kind="OutputPin" Bounds="663,683" />
             <Pin Id="O80adG6rw80LLJwmPZlKnQ" Name="Reprojection Error" Kind="OutputPin" Bounds="1405,1399" />
             <Pin Id="T1qDA00M0S7NZ9vxIPJts6" Name="Meshes" Kind="InputPin" />
+            <Pin Id="N0A8BuDak09L37jl3Gicds" Name="Texture" Kind="InputPin" />
           </Patch>
           <Link Id="HQ1qHsN2651OvCnPA9Izh2" Ids="SjG16bYWAT8M3CKpqKNtYh,ILYStI4pwY6NtSEnyDkTqf" />
           <Link Id="FT1di4qN1iGLyXVCcUW6Vn" Ids="SjG16bYWAT8M3CKpqKNtYh,MybTWXFKZf9QNdZIudElqR" />
@@ -1509,6 +1529,9 @@
           <Link Id="AC5mRJXVHd9MYlaNLTbIo3" Ids="TEcvwqpWfXZNtEOWZjzXl8,C1H4P9MMf7DPtGbIWYL66x" />
           <Link Id="Kj8Rc3vA3gjLKXy0CNmxBF" Ids="JNx2wL4paALPoF02K0V9Bv,FMisvUlYMJUMSCbFuFebJk" />
           <Link Id="PlAbt3LLNxFNoVaYhjsirE" Ids="QaktNziCqAvN0tznj6c5X5,CjWZaC997LQOWmOtIOTtSy" />
+          <Link Id="A29VuZBRB5QPVakvmNXzCH" Ids="BZTIfEtnCBxOG1P7d3BLkx,Sm2KM7Ia4IjMOycqVEwA8x" />
+          <Link Id="QvhQDOKdDrWMQve2GVtDU1" Ids="NMiZQ0WjPLULQ9f5GcCjWi,PFFqhW5BZ1HNgyvH1e57C1" />
+          <Link Id="TQjIe0m8I4VO3fLWGkVxna" Ids="N0A8BuDak09L37jl3Gicds,NMiZQ0WjPLULQ9f5GcCjWi" IsHidden="true" />
         </Patch>
       </Node>
       <Canvas Id="BloGsYsJqRNOv1NGb2JE7u" Name="Internal" Position="626,-34">

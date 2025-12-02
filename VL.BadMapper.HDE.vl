@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Document xmlns:p="property" xmlns:r="reflection" Id="Oi5Uanl64FQP7D2bx2UVlQ" LanguageVersion="2025.7.1-0101-ge364e43d33" Version="0.128">
-  <NugetDependency Id="M5KjIwXBlsjPW0u3Lyubp6" Location="VL.CoreLib" Version="2025.7.1-0101-ge364e43d33" />
+<Document xmlns:p="property" xmlns:r="reflection" Id="Oi5Uanl64FQP7D2bx2UVlQ" LanguageVersion="2025.7.1-0115-gb28ed9d366" Version="0.128">
+  <NugetDependency Id="M5KjIwXBlsjPW0u3Lyubp6" Location="VL.CoreLib" Version="2025.7.1-0115-gb28ed9d366" />
   <Patch Id="F7bnzPLW06JPZzJNwudf2b">
     <Canvas Id="Bir0z0GB6wqMBKzMwb1Y5m" DefaultCategory="HDE" CanvasType="FullCategory">
       <!--
@@ -151,6 +151,7 @@
               <Pin Id="KcVaDljOlcIPnNDXobJDdO" Name="Output" Kind="OutputPin" />
               <Pin Id="HjMJzsn9OX4MmZV68PO7G7" Name="Reprojection Error" Kind="OutputPin" />
               <Pin Id="SGQ8ttglXGFPr8gWf4XrQc" Name="Meshes" Kind="InputPin" />
+              <Pin Id="HNmIFAA8mR2O5UkNGBfdF8" Name="Texture" Kind="InputPin" />
             </Node>
             <Pad Id="UoxDhInsw0lOADeXHOv4LE" Comment="Reprojection Error" Bounds="511,555,35,15" ShowValueBox="true" isIOBox="true" />
             <ControlPoint Id="QXB0c1qi18AMq8qIHBK3fS" Bounds="337,811" />
@@ -731,10 +732,10 @@
       </Patch>
     </Node>
   </Patch>
-  <NugetDependency Id="RZ1cz496dpgNj0r1GJdwKs" Location="VL.HDE" Version="2025.7.1-0101-ge364e43d33" />
-  <NugetDependency Id="IdDPloCqQavPJlhM5jY3Lb" Location="VL.Skia" Version="2025.7.1-0101-ge364e43d33" />
-  <NugetDependency Id="Na0W7gPmOW9NxMLAmmssN0" Location="VL.Stride" Version="2025.7.1-0101-ge364e43d33" />
+  <NugetDependency Id="RZ1cz496dpgNj0r1GJdwKs" Location="VL.HDE" Version="2025.7.1-0115-gb28ed9d366" />
+  <NugetDependency Id="IdDPloCqQavPJlhM5jY3Lb" Location="VL.Skia" Version="2025.7.1-0115-gb28ed9d366" />
+  <NugetDependency Id="Na0W7gPmOW9NxMLAmmssN0" Location="VL.Stride" Version="2025.7.1-0115-gb28ed9d366" />
   <DocumentDependency Id="MlakILV7N5qL7G9UF7mlQn" Location="./VL.ProjectorCalibrator.vl" />
-  <NugetDependency Id="NDiUCBauRerQNoM4W65LYG" Location="VL.CoreLib.Windows" Version="2025.7.1-0101-ge364e43d33" />
-  <NugetDependency Id="NaMIlr4R3rrNSHUdvVcJKp" Location="VL.Stride.TextureFX" Version="2025.7.1-0101-ge364e43d33" />
+  <NugetDependency Id="NDiUCBauRerQNoM4W65LYG" Location="VL.CoreLib.Windows" Version="2025.7.1-0115-gb28ed9d366" />
+  <NugetDependency Id="NaMIlr4R3rrNSHUdvVcJKp" Location="VL.Stride.TextureFX" Version="2025.7.1-0115-gb28ed9d366" />
 </Document>

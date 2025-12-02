@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Document xmlns:p="property" xmlns:r="reflection" Id="MaDxqKNuJY7PUY24zBBmLL" LanguageVersion="2025.7.1-0101-ge364e43d33" Version="0.128">
-  <NugetDependency Id="QA4D2lN3F0qNBt27TlhCHZ" Location="VL.CoreLib" Version="2025.7.1-0101-ge364e43d33" />
+<Document xmlns:p="property" xmlns:r="reflection" Id="MaDxqKNuJY7PUY24zBBmLL" LanguageVersion="2025.7.1-0115-gb28ed9d366" Version="0.128">
+  <NugetDependency Id="QA4D2lN3F0qNBt27TlhCHZ" Location="VL.CoreLib" Version="2025.7.1-0115-gb28ed9d366" />
   <Patch Id="ShiRHUke2zAPjodcew5xFS">
     <Canvas Id="VxZyHDAjNDOLMxSgu7qBrT" DefaultCategory="Mapping" CanvasType="FullCategory">
       <Canvas Id="Ua5miBhO3F4ND5DhBD2qXr" Name="B-Spline" Position="285,250">
@@ -1872,7 +1872,7 @@
               <Link Id="Htvcp1eQ43ZQYAdglpG0HH" Ids="ErUX5gveok2Pots2WO6puy,H6fBgjiq0a9PEh5E7gSUZD" />
               <Link Id="GAOWL5RrlN6QJFH7BdmzB9" Ids="PKfIyqf5cF4OKPSLYhgmrb,RJ5jeohOGOvNuVJnIbdPkp" IsHidden="true" />
               <Link Id="QTb2PnLHNLUNEW07OEX7JS" Ids="SSldluUYn6dOIyi4HsjOQh,IXQQ6Tttv59OnDkWRxsODV" />
-              <Link Id="VKSha7gzO5zLJo6nfupRmI" Ids="QPyr2rmmuHSNFndWpg2EVY,NTyDtPMbG3ZNc9WV6GSIdT" />
+              <Link Id="VKSha7gzO5zLJo6nfupRmI" Ids="AEZdDLYCNgILeZSSNe6mPO,NTyDtPMbG3ZNc9WV6GSIdT" />
               <Link Id="CwfLGFyvZYFNoozuRxFmCH" Ids="GvkNqOmfPaSNKvfaBeMBxM,PKfIyqf5cF4OKPSLYhgmrb" />
               <Link Id="CYEtz7WCmGIMUWGiWVQrKW" Ids="AR0KeDFIpB9OkTd3fDaSae,AZqL28X5Kc1NUHD6yfAU92" />
               <Link Id="J1K6nClqSOULLYuItzYA4L" Ids="KJVSh1DZYUCMLzTqx36oEL,JyL9abvrFpVOzj33SvSuLm" />
@@ -5252,8 +5252,8 @@
       </Patch>
     </Node>
   </Patch>
-  <NugetDependency Id="Hw5dYDCsRZXPKSE4rA4rrN" Location="VL.Stride" Version="2025.7.1-0101-ge364e43d33" />
-  <NugetDependency Id="S0CQWN9Xya9OGeZq3rRk21" Location="VL.Skia" Version="2025.7.1-0101-ge364e43d33" />
-  <NugetDependency Id="LNZWDoxfiUUNKpbrI6uofo" Location="VL.EditingFramework" Version="2025.7.1-0101-ge364e43d33" />
-  <NugetDependency Id="P5JPG5tmwtfOt0dMekdI8H" Location="VL.Stride.TextureFX" Version="2025.7.1-0101-ge364e43d33" />
+  <NugetDependency Id="Hw5dYDCsRZXPKSE4rA4rrN" Location="VL.Stride" Version="2025.7.1-0115-gb28ed9d366" />
+  <NugetDependency Id="S0CQWN9Xya9OGeZq3rRk21" Location="VL.Skia" Version="2025.7.1-0115-gb28ed9d366" />
+  <NugetDependency Id="LNZWDoxfiUUNKpbrI6uofo" Location="VL.EditingFramework" Version="2025.7.1-0115-gb28ed9d366" />
+  <NugetDependency Id="P5JPG5tmwtfOt0dMekdI8H" Location="VL.Stride.TextureFX" Version="2025.7.1-0115-gb28ed9d366" />
 </Document>

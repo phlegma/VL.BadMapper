@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Document xmlns:p="property" xmlns:r="reflection" Id="EeQBtmQOsEJPBG4x80V4ET" LanguageVersion="2025.7.1-0101-ge364e43d33" Version="0.128">
+<Document xmlns:p="property" xmlns:r="reflection" Id="EeQBtmQOsEJPBG4x80V4ET" LanguageVersion="2025.7.1-0115-gb28ed9d366" Version="0.128">
   <Patch Id="DloFmM9aMz8LxqoWhqGooK">
     <Canvas Id="JFE3xmzoV96Padr6f7hRDL" DefaultCategory="Mapping" CanvasType="FullCategory">
       <!--
@@ -1352,7 +1352,7 @@
               <Pin Id="RYl0lEBE2seQLykd583szc" Name="Scale" Kind="InputPin" />
               <Pin Id="FXAkZ8HtX6VOb9z8CRGwj1" Name="Offset" Kind="InputPin" />
               <Pin Id="UVxRMPiT3NeMY7HdhJAzcc" Name="Transparency" Kind="InputPin" />
-              <Pin Id="VP9NF1Pt0HfQEXs5cblknH" Name="Cull Mode" Kind="InputPin" />
+              <Pin Id="VP9NF1Pt0HfQEXs5cblknH" Name="Cull Mode" Kind="InputPin" DefaultValue="None" />
               <Pin Id="BZTIfEtnCBxOG1P7d3BLkx" Name="Output" Kind="OutputPin" />
             </Node>
             <ControlPoint Id="NMiZQ0WjPLULQ9f5GcCjWi" Bounds="296,730" />
@@ -3745,10 +3745,10 @@
       </Patch>
     </Node>
   </Patch>
-  <NugetDependency Id="NDubhmtX0vAMCIe5m7OfFs" Location="VL.CoreLib" Version="2025.7.1-0101-ge364e43d33" />
+  <NugetDependency Id="NDubhmtX0vAMCIe5m7OfFs" Location="VL.CoreLib" Version="2025.7.1-0115-gb28ed9d366" />
   <PlatformDependency Id="N78V0bkHhGlLrPXaCDElwM" Location="../../vvvv/public-vl/VL.Stride/packages/VL.Stride.Runtime/src/bin/Release/net472/Stride.Rendering.dll" />
-  <NugetDependency Id="Jcx0EKfbMyoLcRNIKOIDhB" Location="VL.Stride" Version="2025.7.1-0101-ge364e43d33" />
-  <NugetDependency Id="Rf36mH429YUNbNbsI6ItzF" Location="VL.Skia" Version="2025.7.1-0101-ge364e43d33" />
-  <NugetDependency Id="SZ2MyZut0GvLawT9vKMeye" Location="VL.Stride.TextureFX" Version="2025.7.1-0101-ge364e43d33" />
+  <NugetDependency Id="Jcx0EKfbMyoLcRNIKOIDhB" Location="VL.Stride" Version="2025.7.1-0115-gb28ed9d366" />
+  <NugetDependency Id="Rf36mH429YUNbNbsI6ItzF" Location="VL.Skia" Version="2025.7.1-0115-gb28ed9d366" />
+  <NugetDependency Id="SZ2MyZut0GvLawT9vKMeye" Location="VL.Stride.TextureFX" Version="2025.7.1-0115-gb28ed9d366" />
   <NugetDependency Id="NxUYqsbc6vsQbnXPUUnqrQ" Location="VL.OpenCV" Version="4.0.2" />
 </Document>

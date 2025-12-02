@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Document xmlns:p="property" xmlns:r="reflection" Id="BH5cr6azPGONp30zsQnZuw" LanguageVersion="2025.7.1-0101-ge364e43d33" Version="0.128">
-  <NugetDependency Id="GzbYazjJ5WNMiNJES4peBP" Location="VL.CoreLib" Version="2025.7.1-0101-ge364e43d33" />
+<Document xmlns:p="property" xmlns:r="reflection" Id="BH5cr6azPGONp30zsQnZuw" LanguageVersion="2025.7.1-0115-gb28ed9d366" Version="0.128">
+  <NugetDependency Id="GzbYazjJ5WNMiNJES4peBP" Location="VL.CoreLib" Version="2025.7.1-0115-gb28ed9d366" />
   <Patch Id="GwoJFsZ1pWmMtcj5qIbVPp">
     <Canvas Id="EYBdsYtxsX8MqjOqPOi7Uy" DefaultCategory="Mapping" CanvasType="FullCategory">
       <!--
@@ -5191,6 +5191,7 @@
                   <Pin Id="CURXZIsfUrMLJUWmCm3wDu" Name="Size" Kind="InputPin" DefaultValue="1300, 2900" />
                   <Pin Id="HaRtzhDbJCxNlGhInef54V" Name="Render View" Kind="InputPin" />
                   <Pin Id="VpVbl8uSdqeO9lFBEOdkFO" Name="Format" Kind="InputPin" />
+                  <Pin Id="CBZ1C6VjWUkMj71TI1B6dY" Name="View Format" Kind="InputPin" />
                   <Pin Id="EJXoaZJ3fjYLKYZIJ9RTUd" Name="Color Shared" Kind="InputPin" IsHidden="true" />
                   <Pin Id="Hjs5XvYf8m3PzIhzaNsIeE" Name="Depth Format" Kind="InputPin" DefaultValue="None" />
                   <Pin Id="DgeAKb5wkfDQaq6rGSobpf" Name="Depth Shared" Kind="InputPin" IsHidden="true" />
@@ -14976,7 +14977,7 @@
               <Pin Id="TzOWLl8aR1YLRtqfn01yGJ" Name="Texture 0" Kind="InputPin" />
               <Pin Id="QJWlI6mHaeyNfpjQ1SnKyl" Name="Texture Transformation" Kind="InputPin" />
               <Pin Id="JRGaP07yGHeLWsnq0bsCwN" Name="Gamma" Kind="InputPin" />
-              <Pin Id="Poiuk2uGh5MQLVBJD22uPD" Name="Compensate Light Falloff" Kind="InputPin" />
+              <Pin Id="Poiuk2uGh5MQLVBJD22uPD" Name="Compensate Light Falloff" Kind="InputPin" DefaultValue="False" />
               <Pin Id="QdoR9O7CiIpOdvcdNrXzag" Name="Global Light Compensation" Kind="InputPin" />
               <Pin Id="B5DLo6Yn5giLbNyJPSaXTp" Name="Global Alpha" Kind="InputPin" />
               <Pin Id="PSNe2UJ1gcUMfGG8tr4Nwi" Name="World" Kind="InputPin" />
@@ -18362,12 +18363,12 @@
       </Patch>
     </Node>
   </Patch>
-  <NugetDependency Id="C0BsGvMjxA4OMRkU585rmS" Location="VL.Stride" Version="2025.7.1-0101-ge364e43d33" />
-  <NugetDependency Id="BQmMRJqWlnwQVVllVL0Iln" Location="VL.Video" Version="2025.7.1-0101-ge364e43d33" />
-  <NugetDependency Id="U3CnvNhJ211Pd3iN8u3U5Z" Location="VL.Skia" Version="2025.7.1-0101-ge364e43d33" />
-  <NugetDependency Id="Ks7POTSIUi4L0amwaOMBJP" Location="VL.EditingFramework" Version="2025.7.1-0101-ge364e43d33" />
+  <NugetDependency Id="C0BsGvMjxA4OMRkU585rmS" Location="VL.Stride" Version="2025.7.1-0115-gb28ed9d366" />
+  <NugetDependency Id="BQmMRJqWlnwQVVllVL0Iln" Location="VL.Video" Version="2025.7.1-0115-gb28ed9d366" />
+  <NugetDependency Id="U3CnvNhJ211Pd3iN8u3U5Z" Location="VL.Skia" Version="2025.7.1-0115-gb28ed9d366" />
+  <NugetDependency Id="Ks7POTSIUi4L0amwaOMBJP" Location="VL.EditingFramework" Version="2025.7.1-0115-gb28ed9d366" />
   <DocumentDependency Id="PfNLP4DnzypNjnx0lrIb4A" Location="./B-Spline.vl" IsForward="true" />
   <DocumentDependency Id="Ns5Kks2Ma3PLMQTH1kUpZC" Location="./VL.ProjectorCalibrator.vl" IsForward="true" />
-  <NugetDependency Id="Bzc6rYHhojCN232qrc0dM0" Location="VL.EditingFramework.Skia" Version="2025.7.1-0101-ge364e43d33" />
-  <NugetDependency Id="NW6PwDdqXaDM3W7l0ZnsQz" Location="VL.Stride.TextureFX" Version="2025.7.1-0101-ge364e43d33" />
+  <NugetDependency Id="Bzc6rYHhojCN232qrc0dM0" Location="VL.EditingFramework.Skia" Version="2025.7.1-0115-gb28ed9d366" />
+  <NugetDependency Id="NW6PwDdqXaDM3W7l0ZnsQz" Location="VL.Stride.TextureFX" Version="2025.7.1-0115-gb28ed9d366" />
 </Document>
